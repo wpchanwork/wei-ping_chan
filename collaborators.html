@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title data-zh="合作地圖｜詹偉平" data-es="Mapa de colaboraciones | Wei-Ping Chan">Collaboration Map — Wei-Ping Chan</title>
+  <title data-zh="合作地圖｜詹偉平" data-es="Mapa de colaboraciones | Wei-Ping Chan">Collaboration Map | Wei-Ping Chan</title>
   <meta data-zh="互動地圖：詹偉平在世界各地的研究合作者與所屬機構。" data-es="Un mapa interactivo de los colaboradores de investigación de Wei-Ping Chan y sus instituciones en todo el mundo." name="description" content="An interactive map of Wei-Ping Chan's research collaborators and their institutions worldwide." />
   <link rel="canonical" href="https://wpchanwork.github.io/wei-ping_chan/collaborators.html">
   <!-- i18n:alternates -->
@@ -17,7 +17,7 @@
   <!-- /i18n:alternates -->
   <link rel="icon" href="favicon.ico" type="image/x-icon">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
-  <meta data-zh="合作地圖｜詹偉平" data-es="Mapa de colaboraciones | Wei-Ping Chan" property="og:title" content="Collaboration Map — Wei-Ping Chan">
+  <meta data-zh="合作地圖｜詹偉平" data-es="Mapa de colaboraciones | Wei-Ping Chan" property="og:title" content="Collaboration Map | Wei-Ping Chan">
   <meta data-zh="互動地圖：詹偉平在世界各地的研究合作者與所屬機構。" data-es="Un mapa interactivo de los colaboradores de investigación de Wei-Ping Chan y sus instituciones en todo el mundo." property="og:description" content="An interactive map of Wei-Ping Chan's research collaborators and their institutions worldwide.">
   <meta property="og:image" content="https://wpchanwork.github.io/wei-ping_chan/imgs/web/1H8cfLe6etziZYxbMBJC6BO2zcjhKFwME.jpg">
   <meta property="og:url" content="https://wpchanwork.github.io/wei-ping_chan/collaborators.html">
@@ -28,6 +28,36 @@
   <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="i18n.css">
   <script src="i18n.js"></script><!-- sets the language before first paint -->
+  <noscript><style>.reveal{opacity:1!important;transform:none!important}</style></noscript>
+  <!-- seo:jsonld (hand-written; build_i18n.py localizes url / inLanguage for zh, es) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "CollectionPage",
+        "@id": "https://wpchanwork.github.io/wei-ping_chan/collaborators.html#webpage",
+        "url": "https://wpchanwork.github.io/wei-ping_chan/collaborators.html",
+        "name": "Collaboration Map | Wei-Ping Chan",
+        "inLanguage": "en",
+        "isPartOf": {
+          "@id": "https://wpchanwork.github.io/wei-ping_chan/#website"
+        },
+        "about": {
+          "@id": "https://wpchanwork.github.io/wei-ping_chan/#person"
+        },
+        "description": "Wei-Ping Chan's research collaborators, co-authors and mentors, grouped by publication and research field, with an interactive map of their institutions worldwide."
+      },
+      {
+        "@type": "Person",
+        "@id": "https://wpchanwork.github.io/wei-ping_chan/#person",
+        "name": "Wei-Ping Chan",
+        "alternateName": "詹偉平",
+        "url": "https://wpchanwork.github.io/wei-ping_chan/"
+      }
+    ]
+  }
+  </script>
   <!-- Leaflet (interactive map, no API key required) -->
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
@@ -183,9 +213,10 @@
   </script>
 
   <!-- Hero -->
+  <main id="main">
   <section class="hero-gradient text-white">
     <div class="max-w-6xl mx-auto px-4 py-14 text-center">
-      <h2 class="text-3xl md:text-5xl font-bold"><span data-lang="en">Collaboration Map</span><span data-lang="zh">合作地圖</span><span data-lang="es">Mapa de colaboraciones</span></h2>
+      <h1 class="text-3xl md:text-5xl font-bold"><span data-lang="en">Collaboration Map</span><span data-lang="zh">合作地圖</span><span data-lang="es">Mapa de colaboraciones</span></h1>
       <p class="mt-4 text-blue-100 max-w-2xl mx-auto text-base md:text-lg">
         <span data-lang="en">Science is a team effort. Explore the mentors, co-authors, and partners who have shaped my research — and where in the world they work.</span><span data-lang="zh">科學是團隊合作的成果。認識影響我研究的導師、共同作者與合作夥伴，也看看他們在世界上的哪些地方工作。</span><span data-lang="es">La ciencia es un trabajo en equipo. Conoce a los mentores, coautores y colaboradores que han marcado mi investigación, y descubre en qué lugares del mundo trabajan.</span>
       </p>
@@ -395,6 +426,8 @@
       </a>
     </div>
   </section>
+
+  </main>
 
   <!-- ===================== FOOTER (shared across pages) ===================== -->
   <footer class="wpc-footer">

@@ -30,6 +30,36 @@
   <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="i18n.css">
   <script src="i18n.js"></script><!-- sets the language before first paint -->
+  <noscript><style>.reveal{opacity:1!important;transform:none!important}</style></noscript>
+  <!-- seo:jsonld (hand-written; build_i18n.py localizes url / inLanguage for zh, es) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "CollectionPage",
+        "@id": "https://wpchanwork.github.io/wei-ping_chan/zh/collaborators.html#webpage",
+        "url": "https://wpchanwork.github.io/wei-ping_chan/zh/collaborators.html",
+        "name": "Collaboration Map | Wei-Ping Chan",
+        "inLanguage": "zh-Hant",
+        "isPartOf": {
+          "@id": "https://wpchanwork.github.io/wei-ping_chan/#website"
+        },
+        "about": {
+          "@id": "https://wpchanwork.github.io/wei-ping_chan/#person"
+        },
+        "description": "Wei-Ping Chan's research collaborators, co-authors and mentors, grouped by publication and research field, with an interactive map of their institutions worldwide."
+      },
+      {
+        "@type": "Person",
+        "@id": "https://wpchanwork.github.io/wei-ping_chan/#person",
+        "name": "Wei-Ping Chan",
+        "alternateName": "詹偉平",
+        "url": "https://wpchanwork.github.io/wei-ping_chan/"
+      }
+    ]
+  }
+  </script>
   <!-- Leaflet (interactive map, no API key required) -->
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
@@ -185,9 +215,10 @@
   </script>
 
   <!-- Hero -->
+  <main id="main">
   <section class="hero-gradient text-white">
     <div class="max-w-6xl mx-auto px-4 py-14 text-center">
-      <h2 class="text-3xl md:text-5xl font-bold"><span data-lang="zh">合作地圖</span></h2>
+      <h1 class="text-3xl md:text-5xl font-bold"><span data-lang="zh">合作地圖</span></h1>
       <p class="mt-4 text-blue-100 max-w-2xl mx-auto text-base md:text-lg">
         <span data-lang="zh">科學是團隊合作的成果。認識影響我研究的導師、共同作者與合作夥伴，也看看他們在世界上的哪些地方工作。</span>
       </p>
@@ -397,6 +428,8 @@
       </a>
     </div>
   </section>
+
+  </main>
 
   <!-- ===================== FOOTER (shared across pages) ===================== -->
   <footer class="wpc-footer">

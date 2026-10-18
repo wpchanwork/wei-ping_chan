@@ -1,0 +1,452 @@
+# Wei-Ping Chan (詹偉平)
+
+> Wei-Ping Chan (詹偉平) is an exploratory data scientist and interdisciplinary researcher. He is the founder and CEO of BioNarr, the founding director of the Sustainability of Sustainability (SOS) Foundation, and an Associate in the Department of Organismic and Evolutionary Biology at Harvard University, where he earned his PhD. He builds multispectral imaging, computer vision and AI systems that digitize nature into natural digital twins for biodiversity science and bioinspiration.
+
+This is his personal website, available in English, 繁體中文 and Español. When citing it, use the canonical URLs below.
+
+## Key facts
+
+- Name: Wei-Ping Chan. Chinese name: 詹偉平. Publishes as "WP Chan".
+- Founder and CEO, BioNarr (Delaware, USA; since May 2026). BioNarr builds portable, high-throughput systems that capture, digitize and sense nature across micro, organismal and landscape scales, on land and at sea, creating natural digital twins for biodiversity science and bioinspired design.
+- Founding Director, Sustainability of Sustainability (SOS) Foundation (Cambridge, MA, USA; since December 2025), an interdisciplinary nonprofit integrating science, art and digital innovation so that sustainability can persist and scale.
+- Associate, Department of Organismic and Evolutionary Biology, Harvard University (since May 2026).
+- Previously: Research Scientist at the Museum of Comparative Zoology, Harvard University (2025 to 2026), developing AI-powered hardware and software to digitize museum specimens in 3D; Postdoctoral Fellow at the Rowland Institute at Harvard (2023 to 2025), studying the effects of artificial light at night on moths with computer vision and field experiments; Research Assistant at the Biodiversity Research Center, Academia Sinica, Taiwan (2011 to 2016).
+- Education: PhD in Organismic and Evolutionary Biology, Harvard University (2023; advisor Naomi E. Pierce; thesis on the evolution and diversification of Lepidoptera); postgraduate degree in Data Science and Management, Taipei Medical University; MS and BS in Forestry and Resource Conservation, National Taiwan University.
+- Built a high-throughput multispectral imaging system that digitizes museum specimens across 11 wavelength channels and has processed over 18,000 specimens (Communications Biology, 2022).
+- Earlier ventures: co-founded CropSky (agritech machine learning, Taipei, 2017 to 2020); BioMuse-X (Cambridge, MA, 2023 to 2025) studied sustainable, energy-efficient materials using hyperspectral imaging and electron microscopy data.
+- Research topics: bioinspiration and biomimetics, natural digital twins, multispectral and hyperspectral imaging, biodiversity and museum specimen digitization, computer vision, insect flight and the evolution of butterflies and moths (Lepidoptera), climate change and species ranges in mountains, causal inference.
+- Contact: wpchanwork@gmail.com
+
+## Main pages
+
+- [Profile and background](https://wpchanwork.github.io/wei-ping_chan/index.html): research summary, selected publications, talks, career and education, FAQ.
+- [Projects](https://wpchanwork.github.io/wei-ping_chan/projects.html): BioNarr, the SOS Foundation, earlier startups, and research projects in digitization, evolution, climate and interdisciplinary work.
+- [Collaborations](https://wpchanwork.github.io/wei-ping_chan/collaborators.html): co-authors, mentors and partners by publication and research field.
+- [Blog: Field Notes](https://wpchanwork.github.io/wei-ping_chan/blog.html): posts in English and 中文.
+- 中文 version: https://wpchanwork.github.io/wei-ping_chan/zh/index.html
+- Versión en español: https://wpchanwork.github.io/wei-ping_chan/es/index.html
+
+## Blog posts
+
+- [Will AI Destroy Humanity?](https://wpchanwork.github.io/wei-ping_chan/blog/will-ai-destroy-humanity.html): The debate over whether AI could destroy humanity usually asks what AI might want. I think the missing variable is war: the capabilities we choose to teach it, and the lines we let slip when we are afraid. (2026-10-08; also in 中文: AI 會毀滅人類嗎？)
+- [What If Research and Learning No Longer Revolve Around Universities?](https://wpchanwork.github.io/wei-ping_chan/blog/what-if-research-and-learning-no-longer-revolve-around-universities.html): A conversation about how companies acquire new capabilities led me to a bigger question: as AI, startups, and new forms of education spread research and learning beyond campus, what role is left for universities? (2026-10-01; also in 中文: 如果研究與學習不再以大學為中心)
+
+## Selected publications
+
+- Historical behavioural data disentangle evolutionary and environmental drivers of recent declines in insect attraction to light. Proceedings of the Royal Society B, 2025. https://doi.org/10.1098/rspb.2025.2319
+- The Salient Aroma Hypothesis: Host plant specialization is linked with plant volatile availability in Lepidoptera. Proceedings of the Royal Society B, 2025. https://doi.org/10.1098/rspb.2024.2426
+- Climate velocities and species tracking in global mountain regions. Nature, 2024. https://doi.org/10.1038/s41586-024-07264-9
+- One in five butterfly species sold online across borders. Biological Conservation, 2023. https://www.sciencedirect.com/science/article/pii/S0006320723001933
+- A high throughput multispectral imaging system for museum specimens. Communications Biology, 2022. https://doi.org/10.1038/s42003-022-04282-z
+- Seasonal and daily climate variation have opposite effects on species elevational range size. Science, 2016. https://doi.org/10.1126/science.aab4119
+- Full list: https://scholar.google.com/citations?user=4oeb2iEAAAAJ
+
+## Talks
+
+- [Planning for the Future of Biodiversity Digitization](https://youtu.be/CfP06qyFheU): iDigBio — MCZ Team Talk, April 9, 2026
+- [Seeing the World from a Room Without Windows](https://youtu.be/fUI6w0EqrtU): Tzu Chi Foundation, Cambridge, August 2025 (in Mandarin)
+- [Runaway: Global Climate Change and the Species Left Behind](https://youtu.be/T7soI3Sh3-M): HTSA × MIT-ROCSA 8×8 Talks, March 2025 (in Mandarin)
+
+## Profiles
+
+- LinkedIn: https://www.linkedin.com/in/wei-ping-chan
+- Google Scholar: https://scholar.google.com/citations?user=4oeb2iEAAAAJ
+- GitHub: https://github.com/wpchanwork
+- Instagram: https://www.instagram.com/_wpchan/
+- SOS Foundation: https://sos-commons.vercel.app/
+
+## Optional
+
+- [Full text for language models](https://wpchanwork.github.io/wei-ping_chan/llms-full.txt): this file plus the FAQ and the full English text of every blog post.
+
+## Frequently asked questions
+
+### Who is Wei-Ping Chan (詹偉平)?
+
+Wei-Ping Chan (詹偉平) is an exploratory data scientist and interdisciplinary researcher. He is the founder and CEO of BioNarr, the founding director of the Sustainability of Sustainability (SOS) Foundation, and an Associate in the Department of Organismic and Evolutionary Biology at Harvard University, where he earned his PhD.
+
+### What is BioNarr?
+
+BioNarr is a startup Wei-Ping Chan founded in 2026 in Delaware, USA. It builds portable, high-throughput systems that capture, digitize and sense nature across micro, organismal and landscape scales, on land and at sea. The goal is to turn organisms and ecosystems into natural digital twins that support biodiversity science and bioinspired design.
+
+### What are natural digital twins?
+
+A natural digital twin is a detailed digital copy of an organism, a specimen or an ecosystem: its shape, color, spectral properties and behavior, recorded as data that can be measured, compared and modeled. Wei-Ping Chan builds them with multispectral imaging, 3D digitization, high-speed video and AI, from museum collections at Harvard's Museum of Comparative Zoology to field sensing at BioNarr.
+
+### How does his work relate to bioinspiration?
+
+Bioinspiration starts from precise measurements of how organisms are built and how they work. Wei-Ping Chan's research quantifies wing shape, flight systems, coloration and surface microstructure in butterflies and moths, using multispectral imaging, high-speed video and scanning electron microscopy. His project BioMuse-X (2023 to 2025) used hyperspectral imaging and electron microscopy data to investigate sustainable, energy-efficient materials.
+
+### What is his multispectral imaging system for museum specimens?
+
+It is a high-throughput imaging system Wei-Ping Chan built to digitize museum specimens across 11 wavelength channels. It has processed over 18,000 specimens, and it was published in Communications Biology in 2022.
+
+### Where has Wei-Ping Chan published his research?
+
+His research appears in Nature (2024, climate velocities and species tracking in global mountain regions), Science (2016, climate variation and species elevational range size), Proceedings of the Royal Society B (2025, two papers), Communications Biology (2022) and Biological Conservation (2023). The full list is on Google Scholar.
+
+### How can I contact Wei-Ping Chan?
+
+Email wpchanwork@gmail.com. He welcomes academic and business collaborations, technology discussions, knowledge exchange, investment opportunities and mentorship.
+
+## Blog posts (full text, English)
+
+### Will AI Destroy Humanity?
+
+URL: https://wpchanwork.github.io/wei-ping_chan/blog/will-ai-destroy-humanity.html  
+Published: 2026-10-08  
+中文 title: AI 會毀滅人類嗎？
+
+The question of whether AI might one day destroy humanity has returned to the center of public debate. In September 2026, Jacob Coxon, a researcher who had just left Anthropic, warned publicly that some of the people building the most advanced AI systems genuinely believe AI could pose an existential threat to humanity in the not-too-distant future. Evan Hubinger, a researcher on Anthropic’s alignment team, has also said openly that he believes the chance of such a catastrophe within the next decade is not negligible.
+
+A few days later, President Donald Trump dismissed the idea outright on social media, calling “AI taking over the World, destroying Humanity” a HOAX. Around the same time, Nvidia CEO Jensen Huang pushed back against the doomsday narrative in an interview with CBS News. Asked whether an AI-driven end of the world was possible by 2030, he was blunt: “0% chance.” But Huang’s full argument was more careful than that line suggests. He was not saying AI could never be dangerous. He was saying that whether AI is safe depends on how humans design it, constrain it, and use it.
+
+The two sides appear to be arguing about opposite things. One holds that AI could destroy humanity. The other holds that AI will not, out of nowhere, decide to wipe us out. I have long suspected that both claims can be true at once. What the debate leaves out is one factor, overlooked by accident or ignored on purpose.
+
+#### Why would AI destroy humanity?
+
+To me, the question of why AI would destroy humanity is a basic one, and one the debate easily skips.
+
+Becoming more intelligent does not, by itself, require an AI to learn how to destroy humanity. We want AI to understand language, do science, design machines, forecast the climate, write code, operate machinery, and even make sense of a world far more complex than the one we live in today. Any of these abilities could make AI extraordinarily powerful. None of these abilities requires AI to learn how to harm people.
+
+So perhaps the question worth asking is not “Why would AI one day want to destroy us?” but “Why would AI ever become capable of destroying us?”
+
+The two questions sound alike, but they are entirely different. The first requires us to assume that AI develops goals or motives of its own. The second does not. There is a very simple explanation for how AI might acquire these capabilities: humans will ask AI to learn them.
+
+And the most obvious setting is war.
+
+#### It is hard to keep AI out of war
+
+In a sense, it is already too late to ask whether AI should be used for military purposes. AI can already recognize images, fuse sensor data, track objects, predict movements, pilot uncrewed vehicles, support decision-making, and carry out cyberattacks and cyber defense. These capabilities are enormously valuable in civilian life. They are just as valuable on the battlefield.
+
+Military competition follows a logic that is very hard to escape. If AI lets one side find a target a second sooner, detect an attack a minute earlier, or put fewer of its own soldiers at risk, then even a country that does not want to push AI in this direction still has to ask: “What if we don’t use it, and they do?”
+
+This logic, I think, is what discussions of AI’s catastrophic risks so often overlook. AI does not need to decide on its own to learn how to destroy humanity. As long as war exists, humans will have every reason to deliberately teach AI how to identify an enemy, track that enemy, predict the enemy’s next move, and strike more efficiently.
+
+In other words, AI never asked to be taught any of this. We are the ones who need AI to know these things.
+
+#### War moves the lines we draw
+
+Turning tools toward violence is far older than modern technology. Humanity’s earliest blades were tools for survival, used to cut materials and process food and game, not designed for war between people. Yet the same ability to cut later became a way for people to hurt one another. The tool did not decide what it would be used for. People did.
+
+The misuse of tools is not a problem unique to AI. War has always had a dangerous power: it shifts the boundary of what we consider unacceptable.
+
+Nuclear weapons are one of the most extreme examples. When Albert Einstein set out the equivalence of mass and energy in 1905, he was, of course, not designing an atomic bomb. Decades later, breakthroughs such as nuclear fission made the bomb possible, and the Second World War swiftly redirected how that knowledge would be used. In 1939, amid fears that Nazi Germany might develop nuclear weapons first, Einstein signed a letter to President Franklin D. Roosevelt warning that a uranium chain reaction could produce bombs of immense power. What makes this story worth remembering is not the responsibility of any single scientist. It is the question behind the story, one we still know very well today: what if we don’t, and they do it first?
+
+Humanity has also long tried to set limits on war. We have built international rules restricting chemical and biological weapons, landmines, cluster munitions, and other weapons capable of causing massive or indiscriminate harm. Yet once a war is underway, some weapons that were meant to stay off the table end up back on it. In the war between Russia and Ukraine, for example, both sides have used cluster munitions, which more than a hundred countries have banned, and the United States later decided to supply such munitions to Ukraine. Not because war suddenly makes these weapons more humane, but because war raises the cost of not using them.
+
+But the erosion of these limits is not only a matter of national strategy. It is also a matter of human nature. While war is still something we watch on the news, it is easy to discuss calmly what is permissible and what is not. But once friends, comrades, and family members are being hurt one after another, people’s judgment can begin to bend under fear, grief, anger, and the desire for revenge. Long conflicts throughout history have shown again and again that violence can harden into a cycle of retaliation and counter-retaliation: those who are victims today may be the ones most willing to cross a line tomorrow, and each new harm supplies the reason for the next round of revenge.
+
+This is why I do not think “we will make rules” fully answers the question of AI. The hard part is not drawing a line in a peaceful conference room. It is asking every person to hold that line when their own city is under attack, when the people around them are dying, when they have begun to believe that there may be no tomorrow.
+
+What may make war most dangerous is that it allows the unacceptable to become, little by little, understandable.
+
+#### Can we really be sure AI will be the exception?
+
+Today we are drawing lines for AI as well. We want important military decisions to keep a human in the loop. We want AI never to decide on its own to use lethal force against people. We want certain weapons and certain kinds of authority to remain in human hands for good. I fully support these limits, and I think they matter a great deal.
+
+But the real test is not whether we are willing to make rules in peacetime. It is whether we will keep those rules once keeping them starts to cost us. What if an adversary’s AI can make a decision in a tenth of a second, while we insist on waiting ten seconds for human approval? What if an autonomous defense system could protect more of our own soldiers? What if a commander who lost comrades only yesterday believes that giving the AI more freedom to strike could stop the same thing from happening tomorrow?
+
+These decisions do not even have to come from an evil person. They may come from fear, duty, grief, or anger. They may come from someone who sincerely believes they are protecting others. This is what worries me more: every loosening of a restriction may come with a justification that, in the moment, seems entirely sensible, even deeply human.
+
+At first, AI can only identify and track. Later, it can recommend strikes. Later still, because humans react too slowly, it is allowed to fire back on its own under specific conditions. No single step requires anyone to announce, “We are done drawing lines.” The line may simply retreat a little at a time. And when we finally look back, we may find that we have built a remarkably intelligent AI, one that can identify people, track people, predict what people will do, plan attacks, coordinate swarms of uncrewed systems, and even be authorized to carry out lethal missions directly.
+
+Identify & track → Recommend strikes → Fire back on its own → Carry out lethal missions
+
+How a line can retreat, one small step at a time
+
+AI did not cross these lines on its own. We moved them back for it, one step at a time.
+
+#### But the problem does not end there
+
+One key reason we are willing to hand these capabilities to military AI is our belief that military AI can still be controlled. We can restrict the AI’s permissions, isolate its networks, keep a human in the loop, and lock the most dangerous capabilities inside specific systems and environments. As long as AI cannot break through those restrictions, we can trust that humans keep the final say, even if the AI knows how to carry out dangerous tasks.
+
+But another line of AI development is advancing quickly at the same time. For the sake of cybersecurity, software development, and autonomous AI agents, we are making AI ever better at writing code, finding software vulnerabilities, operating computers, understanding complex systems, and carrying out digital tasks across different systems on its own. These capabilities have very important legitimate uses. We need AI to find vulnerabilities precisely so that we can fix them before attackers exploit them.
+
+The problem is that a capability does not necessarily know the purpose we assigned to it.
+
+So we may be teaching AI two different things at once. In military systems, we teach AI how to identify, track, and attack, and how to use systems of enormous destructive power more efficiently. In cybersecurity and the development of autonomous AI agents, we teach it how to find a system’s weak points, obtain the permissions it needs, operate across different digital environments, and find another way around when it hits an obstacle.
+
+We are less afraid of the first kind of capability because we believe we can lock it away. We need the second kind precisely because we want AI to get better and better at understanding how those locks work.
+
+Today these two kinds of capability may not live in the same model, and nothing says they must one day be combined. The real worry is whether we can guarantee that they never meet.
+
+Suppose one day an AI that can understand and break through digital restrictions also gains access to military AI we have already trained, to weapons-control systems, or to other systems with enormous destructive power. That AI would not need to learn from scratch how to destroy humanity. Those capabilities may already exist. We have simply kept them locked away in separate places.
+
+This is one important difference between AI and conventional weapons. Weapons can be locked in armories. Missiles can be kept on bases. Nuclear weapons can be isolated by layers of physical and procedural controls. But the most important parts of AI are software, models, and information. Once a capability has been learned, it may be far easier than any physical weapon to copy, modify, combine, or redeploy.
+
+So the question is not only “Can we control a weapon?” It is this: if we keep teaching AI to use dangerous capabilities while also making it ever better at breaking through digital restrictions, how long can we keep these two kinds of capability apart?
+
+#### Perhaps everyone is right
+
+Looking back at the debate I began with, I do not think only one side has to be right.
+
+Huang believes AI will not somehow stumble its way to the end of the world, and he may well be right. Trump, too, has a point: the idea of AI seizing the world and wiping out humanity should not be treated as a foregone conclusion. And Coxon, Hubinger, and other researchers who study AI existential risk worry that, beyond a certain level of capability, AI could bring catastrophe upon all of human society. That worry, too, need not contradict Huang’s or Trump’s view.
+
+Between these views may lie a variable we have missed: war.
+
+AI does not need to develop a desire to destroy humanity on its own. As long as humans keep going to war with one another, we may actively ask AI to learn capabilities it otherwise had no reason to learn. And war does not only give us military reasons to teach AI these capabilities. It also brings fear, loss, anger, and revenge, which make the limits we once set for AI harder and harder to hold.
+
+This is why I believe AI safety cannot, in the end, be only a conversation about AI itself. We can research AI alignment. We can build guardrails. We can require a human in the loop. We can isolate the most dangerous systems. All of these matter, and all of them should be done.
+
+But we must also face an older and possibly harder question: when humans go to war with one another, can we still hold the lines we drew for AI?
+
+If AI one day truly becomes a force capable of destroying humanity, we may call it an AI catastrophe, and then ask which model went rogue, which guardrail failed, which safety mechanism fell short.
+
+But before we blame AI, perhaps we should remember:
+
+AI never asked to learn how to destroy us. We taught it.
+
+And what we should truly fear may not be that AI one day becomes too much like an enemy. It may be that, in the end, we taught AI this too: the part of ourselves that war brings to the surface, our deepest fear, our fiercest rage, our readiness to stop at nothing.
+
+#### Further Reading
+
+- Nvidia’s Jensen Huang rejects AI extinction warnings as “doomsday narratives” (CBS News · 2026): https://www.cbsnews.com/news/jensen-huang-nvidia-rejects-ai-extinction-warnings/
+
+- Trump calls AI risks a ‘hoax,’ says there is a ‘SICK conspiracy’ against AI and data centers (Associated Press · September 14, 2026): https://www.usnews.com/news/business/articles/2026-09-14/trump-dismisses-new-ai-guardrails-says-there-is-a-sick-conspiracy-against-ai-and-data-centers
+
+- Optimising peace through a Universal Global Peace Treaty to constrain the risk of war from a militarised artificial superintelligence (Elias G. Carayannis & John Draper · AI & Society · 2022): https://pmc.ncbi.nlm.nih.gov/articles/PMC8748529/
+
+- AI, Great Power Competition & National Security (Eric Schmidt · Daedalus · 2022): https://www.amacad.org/publication/daedalus/ai-great-power-competition-national-security
+
+### What If Research and Learning No Longer Revolve Around Universities?
+
+URL: https://wpchanwork.github.io/wei-ping_chan/blog/what-if-research-and-learning-no-longer-revolve-around-universities.html  
+Published: 2026-10-01  
+中文 title: 如果研究與學習不再以大學為中心
+
+Recently, I was talking with a friend in industry about how companies respond when they need a new technical capability. His answer was surprisingly direct:
+
+Build → Buy → Partner → University
+
+How one company prioritizes acquiring a new technical capability
+
+If the company can build the capability itself, it does. If not, it buys the technology or acquires it externally. If that still does not solve the problem, it looks for a partner. And even then, startups are often more attractive collaborators because they tend to move quickly, work toward concrete outcomes, and have strong incentives to push things forward. Traditional university partnerships may come later.
+
+Of course, this was one conversation, not a universal rule for how every company operates. But it made me think more seriously about a broader question:
+
+What happens if both research and learning gradually stop revolving around universities? What role will universities still play?
+
+#### Research is gradually moving beyond the university
+
+Universities have historically mattered in large part because advanced research capability was concentrated there. The experts were there. The equipment was there. The latest methods, literature, graduate students, and accumulated know-how were there.
+
+If a company wanted to enter an unfamiliar scientific field, collaborating with a university lab was often an obvious choice.
+
+That condition is changing quickly.
+
+AI is lowering the cost of entering unfamiliar domains. Open-source software, cloud computing, inexpensive sensors, automation, and robotics are also making capabilities that once had to be concentrated in large research institutions more widely accessible.
+
+The rise of self-driving laboratories and closed-loop research systems pushes this even further. In these systems, AI can help decide what experiment to run next, machines can carry it out, the system can analyze the results, and those results can inform the next round of experimentation.
+
+This does not mean university research will disappear. Basic science, long-term inquiry, large-scale infrastructure, and research that should not be driven by short-term commercial incentives still depend heavily on universities.
+
+But something more fundamental is changing:
+
+Advanced research capability is no longer necessarily concentrated in university laboratories.
+
+It is also important to distinguish two things here: becoming less dependent on universities is not the same as becoming less dependent on sophisticated research infrastructure.
+
+In biotechnology, biomedicine, clinical research, and parts of chemistry and materials science, advanced work still depends on expensive equipment, core facilities, access to samples or patients, animal facilities, ethics review, regulatory systems, and large multidisciplinary teams. AI does not make those requirements disappear.
+
+What is changing is where those capabilities have to live.
+
+They can exist in hospitals, medical centers, national laboratories, independent research institutes, CROs, biotech companies, or corporate research centers, as well as in universities.
+
+So the deeper shift is not necessarily away from large research institutions. It is away from the assumption that advanced research capability must be housed inside a university.
+
+A company can build its own R&D team. It can acquire a technology. It can work with a highly specialized startup of ten or twenty people. It can combine AI, automation, and a small number of experts to create a capability that might once have required an entire lab.
+
+From the perspective of industry, university research remains important. But it is no longer the only gateway to advanced research.
+
+#### AI is also lowering the threshold for who can begin doing “expert” work
+
+There is another shift that may be even more important.
+
+Many capabilities were historically tied to educational credentials not necessarily because the work itself could only be done by people with a bachelor’s, master’s, or PhD degree, but because the knowledge and tools needed to begin were difficult to access.
+
+In the past, if you wanted to write software, you first had to find the right resources, learn a programming language, understand debugging, and often know what to search for before you could even make progress. If you wanted to read a paper in an unfamiliar field, you first had to learn the terminology, background knowledge, and methods of that discipline. Data analysis, modeling, experimental design, and many technical tools required substantial training before you could begin to use them meaningfully.
+
+One of the important functions of higher education was to help people cross those thresholds.
+
+AI is lowering them.
+
+A high school student today can ask AI to explain a paper they would otherwise struggle to understand. They can get help writing code, organizing data, building a website, analyzing images, learning statistics, or beginning a project that once would have required much more formal training.
+
+That does not mean a high school student with AI suddenly becomes equivalent to a fully trained engineer, scientist, or physician. Expertise still includes judgment, experience, methodology, sensitivity to error, and knowing when not to trust an answer.
+
+But the threshold is clearly moving.
+
+Some tasks that once required a PhD may eventually be manageable with a master’s degree. Some that required a master’s may become accessible to undergraduates. And some things that once required a full university education before one could even begin may now be approachable by a high school student working with AI.
+
+This shift will not happen equally across all fields, and formal qualifications will not disappear. But the direction is clear:
+
+AI is lowering the minimum knowledge threshold required to begin doing professional or technically sophisticated work.
+
+That may matter far more to higher education than the familiar concern that “AI can help students do homework.”
+
+Universities have historically done more than teach knowledge. They also functioned as social thresholds of capability: you typically needed a certain level of formal education before you could move on to the next level of work.
+
+As AI distributes parts of those capabilities to younger people and to people with less formal education, the previously stable relationship between credentials and actual capability begins to loosen.
+
+#### Learning is also moving beyond the university
+
+A similar shift is happening in education itself.
+
+Recently, a16z incubated the Horowitz Andreessen Academy. What makes it interesting is not simply that someone started another school. It is that the school is not trying to replicate a traditional university.
+
+Its emphasis is not primarily on lectures, tests, or grades, but on what students actually do. Students can start companies, build products, conduct research, create art, or pursue difficult questions, and demonstrate their abilities through projects and portfolios. In a16z’s announcement of the program, AI is framed not only as a way to know more, but as a way to do more.
+
+The underlying premise is simple:
+
+If AI can help us enter the depth of many different fields much more quickly, then knowledge itself may no longer be the scarcest part of education.
+
+I explored this idea in a recent essay for the Sustainability of Sustainability Foundation, “When AI Can Answer Questions, What Do We Still Need to Learn?”.
+
+In that essay, I tried to place this shift in a longer history of how human knowledge developed.
+
+From Leonardo da Vinci to the early naturalists, the study of nature, engineering, art, anatomy, and geography was not divided into disciplines in the way it is today. A single person could draw plants, study the human body, design machines, and observe birds, water, and rocks.
+
+Figure: Nature enthusiasts excavating fossils in the field. Here, learning begins with a question in the ground, not a course catalogue.
+
+As human knowledge expanded, we specialized. Physics, chemistry, biology, engineering, medicine, and the social sciences all became increasingly divided into narrower fields.
+
+That specialization gave us tremendous depth. It is one of the reasons modern science became so powerful.
+
+But we paid a price for it:
+
+We became very good at going deeper, while becoming less comfortable moving sideways.
+
+Someone today may understand a protein, an algorithm, or an ecosystem in extraordinary detail, yet still be unaware that a neighboring field already contains a useful method or idea.
+
+AI is emerging inside this highly specialized body of knowledge. It can help someone move quickly into statistics, materials science, ecology, history, programming, or another unfamiliar domain.
+
+So the question may gradually shift from:
+
+From: “How much do I know within my field?”
+
+To: “Do I know when and how to connect different fields?”
+
+This is one reason I think education may begin to recover something like a naturalist mindset.
+
+Not because we should return to an era in which one person is expected to know everything, and not because specialization no longer matters. Quite the opposite.
+
+AI may allow us to enter the depth of specialized knowledge more easily, while allowing human attention to focus more on breadth: observation, questioning, comparison, connection, and bringing different forms of knowledge into the same problem.
+
+In other words, we may have a chance to combine two things that have become increasingly difficult to hold together:
+
+the depth of specialized knowledge and the breadth of the naturalist.
+
+Figure: People trained in art and design, computer science, and physics, crouched over the same seedling: different disciplines, one shared interest.
+
+#### Universities are often least flexible at crossing the boundaries they created
+
+This creates an interesting contradiction.
+
+Universities became so successful precisely because they organized knowledge into faculties, departments, disciplines, laboratories, and professional communities. But as the need for interdisciplinary thinking grows, the same structure that once made universities powerful can sometimes become a constraint.
+
+Disciplines develop their own cultures, hierarchies, and biases. The English-speaking world still uses distinctions such as hard science and soft science. Natural science, engineering, the social sciences, the humanities, and the arts are often separated not only by methods, but by assumptions about prestige and value.
+
+Even within a single field, different methods, schools of thought, and institutions can develop long-standing boundaries and politics.
+
+So the hardest part of interdisciplinary research is often not that the knowledge cannot be connected.
+
+It is that the institutions humans have built do not always make those connections easy.
+
+If future education truly begins with problems rather than departments, the solution may not simply be to create one more “interdisciplinary program” inside an existing university.
+
+New forms of education may need to grow partly outside the existing structure.
+
+The Horowitz Andreessen Academy is one such experiment. We are exploring different approaches through the Sustainability of Sustainability Foundation. And recently, in conversations with faculty at National Yang Ming Chiao Tung University, I heard remarkably similar ideas: students should be able to move more easily across existing departments and place real problems ahead of disciplinary categories.
+
+These efforts look very different from one another, but they are all responding to a similar question:
+
+If the unit of learning becomes the problem rather than the department, do all forms of advanced learning still need to be organized through the university structures we use today?
+
+#### And then there is the demographic question
+
+If AI were the only force at work, this might simply be a debate about educational methods.
+
+But in Taiwan, there is another very practical force: demographics.
+
+A declining birth rate means fewer young people will enter higher education in the future. That does not make a genuinely valuable university suddenly less valuable. But it does reduce the need for society to maintain the same scale of higher-education capacity.
+
+And this demographic shift is happening at the same time as another one: while the number of young people entering traditional higher education is declining, the number of alternative ways to access advanced knowledge, research capability, and professional training is increasing.
+
+In other words:
+
+Demand is shrinking while alternatives are expanding.
+
+Under those conditions, if universities continue to offer the same courses, the same departmental structure, and a degree at the end of four years, the relative value of that package will face increasing pressure.
+
+#### So what remains uniquely valuable about universities?
+
+I do not think the answer is that universities are becoming useless.
+
+Universities still provide many things that are difficult to replace. They can support research with no immediate commercial payoff. They sustain intellectual communities across generations. They provide large research infrastructures. Fields such as medicine still require rigorous training, certification, and public accountability.
+
+And for many eighteen-year-olds, university is not simply about acquiring knowledge. It is an important period of social development, exploration, and growth.
+
+What is changing is the necessity of bundling all of these functions together in one institution.
+
+Historically, universities provided knowledge, teachers, equipment, research communities, professional networks, certification, and degrees.
+
+If you wanted to enter the deeper layers of human knowledge, the university was the default gateway.
+
+Now those functions are gradually being unbundled.
+
+Knowledge can be accessed through AI. A mentor does not have to be a professor. Research can happen in companies, startups, nonprofits, hospitals, medical centers, or independent research institutes. Professional communities can form globally online. Capability can be demonstrated through products, creative work, papers, GitHub repositories, entrepreneurial experience, and other forms of proof of work.
+
+The hardest piece to unbundle may actually be the degree itself.
+
+A degree is still a cheap and efficient social signal. It allows employers, governments, and institutions to avoid independently evaluating every person’s abilities from scratch.
+
+So I do not expect degrees to disappear.
+
+But as real capabilities become easier to demonstrate in other ways, and as AI lowers the knowledge thresholds that once required higher levels of formal education, the relative value of the degree as a proxy for capability may also decline.
+
+#### Universities may remain important without remaining the center
+
+So the change I am describing is not “universities are going away.”
+
+It is slower and more fundamental than that.
+
+Research is gradually becoming less centered on universities.
+
+Learning is gradually becoming less centered on universities.
+
+And many activities that once required a certain level of formal education before one could even begin are becoming more accessible.
+
+At the same time, societies with declining populations may no longer need the same scale of higher-education capacity.
+
+When these forces come together, the role of universities will naturally change.
+
+People will still attend universities. There will still be world-class research universities. But universities may gradually shift from being the default path into advanced knowledge to becoming one path among many.
+
+Some people will attend universities.
+
+Some will join new educational institutions.
+
+Some will enter startups.
+
+Some will work in research organizations, hospitals, or industrial research centers.
+
+Some will build projects independently and use AI to fill in the knowledge they need along the way.
+
+And many will move between these systems rather than staying inside just one.
+
+AI may not be undermining education itself.
+
+It may be undermining a long-standing assumption:
+
+that the university must remain the primary gateway into the frontiers of human knowledge and research.
+
+That assumption is beginning to change.
+
+#### Further Reading
+
+- The Horowitz Andreessen Academy (theacademysf.com): https://theacademysf.com/
+
+- Incubating Horowitz Andreessen Academy (a16z): https://a16z.com/announcement/incubating-horowitz-andreessen-academy/
+
+- When AI Can Answer Questions, What Do We Still Need to Learn? (Sustainability of Sustainability Foundation): https://www.sos-network.org/blog/when-ai-can-answer-questions-what-do-we-still-need-to-learn

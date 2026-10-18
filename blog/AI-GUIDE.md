@@ -34,9 +34,9 @@ Read this first. It covers everything needed to add a bilingual (EN default, 中
      excerpt: { en: '...', zh: '...' }  // 1 to 2 sentences
    },
    ```
-4. **Sitemap and publish**: add a `<url>` for the new page in `sitemap.xml`, then commit and push to `main`. GitHub Pages deploys in 1 to 3 minutes.
+4. **Build and publish**: run `python tools/build.py`. It adds the post to `sitemap.xml`, `llms.txt` and `llms-full.txt`, writes its BlogPosting JSON-LD (between `<!-- seo:jsonld -->` markers in the post), and refreshes the static post list in `blog.html` and the latest-post card on the home page that AI crawlers read. Then commit everything it changed and push to `main`. GitHub Pages deploys in 1 to 3 minutes.
 
-Generated automatically, do not hand-write: post number ("No. 002"), reading time, localized date, TOC, section numbers, "More posts" cards, the home page card, the list card.
+Generated automatically, do not hand-write: post number ("No. 002"), reading time, localized date, TOC, section numbers, "More posts" cards, the home page card, the list card, JSON-LD, sitemap entry, llms.txt entry. Never edit text between `<!-- seo:... -->` and `<!-- /seo:... -->` markers; the build overwrites it.
 
 ## Content blocks (inside each `<article>`)
 

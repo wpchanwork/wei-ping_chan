@@ -1,4 +1,36 @@
+# Search engines and AI assistants are welcome to read and cite this site.
+# The AI crawlers are named explicitly so that the permission is unambiguous.
+# One group, several user agents (RFC 9309): all of them follow the same rules.
+
 User-agent: *
+User-agent: Googlebot
+User-agent: Google-Extended
+User-agent: Bingbot
+User-agent: Applebot
+User-agent: Applebot-Extended
+User-agent: DuckDuckBot
+User-agent: GPTBot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: ClaudeBot
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: anthropic-ai
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: CCBot
+User-agent: Meta-ExternalAgent
+User-agent: cohere-ai
+User-agent: Amazonbot
 Allow: /
+# Working notes and build tools, not site content
+Disallow: /wei-ping_chan/tools/
+Disallow: /wei-ping_chan/index.html.new
+Disallow: /wei-ping_chan/CHANGES_2026-09-08.md
+Disallow: /wei-ping_chan/design_evaluation_2026-09-08.md
+Disallow: /wei-ping_chan/website_audit_2026-09-08.md
+Disallow: /wei-ping_chan/download_images.py
 
 Sitemap: https://wpchanwork.github.io/wei-ping_chan/sitemap.xml
+
+# Summary for language models: https://wpchanwork.github.io/wei-ping_chan/llms.txt
