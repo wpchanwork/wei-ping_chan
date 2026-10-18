@@ -278,76 +278,6 @@
     ]
   }
   </script>
-  <!-- FAQPage data is generated from the visible #faq section by tools/build_i18n.py -->
-  <script type="application/ld+json" id="faq-jsonld">
-  {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "@id": "https://wpchanwork.github.io/wei-ping_chan/zh/index.html#faq",
-    "inLanguage": "zh-Hant",
-    "isPartOf": {
-      "@id": "https://wpchanwork.github.io/wei-ping_chan/zh/index.html#webpage"
-    },
-    "mainEntity": [
-      {
-        "@type": "Question",
-        "name": "詹偉平（Wei-Ping Chan）是誰？",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "詹偉平是探索型資料科學家與跨領域研究者。他是 BioNarr 的創辦人暨執行長、SOS基金會（Sustainability of Sustainability Foundation）的創辦人，也是哈佛大學有機體與演化生物學系的研究專員，並在哈佛取得博士學位。"
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "BioNarr 是什麼？",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "BioNarr 是詹偉平於 2026 年在美國德拉瓦州創立的新創公司。BioNarr 打造可攜式、高通量的系統，在陸域與海洋環境中，從微觀、個體到地景尺度記錄、數位化並感測自然，目標是把生物與生態系轉化為自然數位分身，支援生物多樣性研究與仿生設計。"
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "什麼是自然數位分身（natural digital twin）？",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "自然數位分身是生物、標本或生態系的精細數位副本：把它的形態、色彩、光譜特性與行為記錄成可以測量、比較與建模的資料。詹偉平運用多光譜影像、3D 數位化、高速攝影與 AI 建立自然數位分身，從哈佛大學比較動物學博物館的典藏，延伸到 BioNarr 的野外感測。"
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "他的研究和仿生（bioinspiration）有什麼關係？",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "仿生設計的起點，是精確測量生物的構造與運作方式。詹偉平的研究運用多光譜影像、高速攝影與掃描式電子顯微鏡，量化蝴蝶與蛾的翅形、飛行系統、色彩與表面微結構。他的專案 BioMuse-X（2023 至 2025 年）利用高光譜影像與電子顯微鏡資料，研究永續且節能的材料。"
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "他的博物館標本多光譜影像系統是什麼？",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "這是詹偉平打造的高通量影像系統，以 11 個波段為博物館標本進行數位化，至今已處理超過 18,000 件標本，研究成果於 2022 年發表在《Communications Biology》。"
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "詹偉平的研究發表在哪些期刊？",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "他的研究發表於《Nature》（2024 年，全球山區的氣候變遷速度與物種追蹤）、《Science》（2016 年，氣候變異與物種的海拔分布範圍）、《Proceedings of the Royal Society B》（2025 年，兩篇）、《Communications Biology》（2022 年）與《Biological Conservation》（2023 年）。完整列表請見 Google Scholar。"
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "如何聯絡詹偉平？",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "請寄信到 wpchanwork@gmail.com。歡迎學術或商業合作、技術討論、知識交流、投資機會與指導相關的聯繫。"
-        }
-      }
-    ]
-  }
-  </script>
   <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
   <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@600;700&display=swap" rel="stylesheet">
@@ -401,13 +331,6 @@
     .explore-card { position: relative; overflow: hidden; border-left: 4px solid var(--c-teal); }
     .explore-card:nth-child(2) { border-left-color: var(--c-amber); }
 
-    /* FAQ */
-    .faq-grid { display: grid; gap: 1rem; }
-    @media (min-width: 768px) { .faq-grid { grid-template-columns: 1fr 1fr; } }
-    .faq-item { background: var(--c-surface); border: 1px solid var(--c-border); border-radius: 1rem; padding: 1.4rem 1.5rem; transition: border-color .2s, box-shadow .2s; }
-    .faq-item:hover { border-color: var(--c-teal); box-shadow: 0 8px 24px -14px rgba(13,148,136,.3); }
-    .faq-q { font-family: var(--f-body); font-size: 1.05rem; line-height: 1.4; font-weight: 700; color: var(--c-text); margin-bottom: .55rem; }
-    .faq-a p { font-size: .92rem; line-height: 1.7; color: var(--c-text-2); }
     /* Static copies for crawlers (replaced by JS on load) */
     .seo-static { display: block; padding: 1.25rem 1.4rem; }
     .seo-static h3 { font-family: var(--f-body); font-size: 1rem; font-weight: 700; }
@@ -905,73 +828,6 @@
         <div class="timeline-item reveal"><div class="timeline-dot timeline-dot-alt"></div><p class="font-bold"><span data-lang="zh">研究所：資料科學與管理</span></p><p style="color:var(--c-text-2)"><span data-lang="zh">臺北醫學大學，臺灣臺北</span></p><p class="text-sm" style="color:var(--c-text-3)"><span data-lang="zh">獎項：學業成就獎（第一名）</span></p><p class="text-sm" style="color:var(--c-text-3)"><span data-lang="zh">2016 年 7 月－2017 年 7 月</span></p></div>
         <div class="timeline-item reveal"><div class="timeline-dot timeline-dot-alt"></div><p class="font-bold"><span data-lang="zh">碩士：森林環境暨資源學</span></p><p style="color:var(--c-text-2)"><span data-lang="zh">國立臺灣大學，臺灣臺北</span></p><p class="text-sm" style="color:var(--c-text-3)"><span data-lang="zh">碩士論文：以 MODIS EVI 進行區域尺度高解析度降水 δ18O 預測 · 指導教授：袁孝維、沈聖峰</span></p><p class="text-sm" style="color:var(--c-text-3)"><span data-lang="zh">2009 年 9 月－2011 年 7 月</span></p></div>
         <div class="timeline-item reveal"><div class="timeline-dot timeline-dot-alt"></div><p class="font-bold"><span data-lang="zh">學士：森林環境暨資源學</span></p><p style="color:var(--c-text-2)"><span data-lang="zh">國立臺灣大學，臺灣臺北</span></p><p class="text-sm" style="color:var(--c-text-3)"><span data-lang="zh">2005 年 9 月－2009 年 7 月</span></p></div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ===================== FAQ ===================== -->
-  <!-- Visible Q&A. tools/build_i18n.py turns it into FAQPage JSON-LD for each language. -->
-  <section id="faq" class="py-16">
-    <div class="max-w-5xl mx-auto px-4">
-      <h2 class="section-title reveal"><span data-lang="zh">常見問題</span></h2>
-      <div class="accent-bar mx-auto mt-3 mb-10"></div>
-      <div class="faq-grid">
-        <div class="faq-item reveal">
-          <h3 class="faq-q"><span data-lang="zh">詹偉平（Wei-Ping Chan）是誰？</span></h3>
-          <div class="faq-a">
-            
-            <p data-lang="zh">詹偉平是探索型資料科學家與跨領域研究者。他是 BioNarr 的創辦人暨執行長、SOS基金會（Sustainability of Sustainability Foundation）的創辦人，也是哈佛大學有機體與演化生物學系的研究專員，並在哈佛取得博士學位。</p>
-            
-          </div>
-        </div>
-        <div class="faq-item reveal">
-          <h3 class="faq-q"><span data-lang="zh">BioNarr 是什麼？</span></h3>
-          <div class="faq-a">
-            
-            <p data-lang="zh">BioNarr 是詹偉平於 2026 年在美國德拉瓦州創立的新創公司。BioNarr 打造可攜式、高通量的系統，在陸域與海洋環境中，從微觀、個體到地景尺度記錄、數位化並感測自然，目標是把生物與生態系轉化為自然數位分身，支援生物多樣性研究與仿生設計。</p>
-            
-          </div>
-        </div>
-        <div class="faq-item reveal">
-          <h3 class="faq-q"><span data-lang="zh">什麼是自然數位分身（natural digital twin）？</span></h3>
-          <div class="faq-a">
-            
-            <p data-lang="zh">自然數位分身是生物、標本或生態系的精細數位副本：把它的形態、色彩、光譜特性與行為記錄成可以測量、比較與建模的資料。詹偉平運用多光譜影像、3D 數位化、高速攝影與 AI 建立自然數位分身，從哈佛大學比較動物學博物館的典藏，延伸到 BioNarr 的野外感測。</p>
-            
-          </div>
-        </div>
-        <div class="faq-item reveal">
-          <h3 class="faq-q"><span data-lang="zh">他的研究和仿生（bioinspiration）有什麼關係？</span></h3>
-          <div class="faq-a">
-            
-            <p data-lang="zh">仿生設計的起點，是精確測量生物的構造與運作方式。詹偉平的研究運用多光譜影像、高速攝影與掃描式電子顯微鏡，量化蝴蝶與蛾的翅形、飛行系統、色彩與表面微結構。他的專案 BioMuse-X（2023 至 2025 年）利用高光譜影像與電子顯微鏡資料，研究永續且節能的材料。</p>
-            
-          </div>
-        </div>
-        <div class="faq-item reveal">
-          <h3 class="faq-q"><span data-lang="zh">他的博物館標本多光譜影像系統是什麼？</span></h3>
-          <div class="faq-a">
-            
-            <p data-lang="zh">這是詹偉平打造的高通量影像系統，以 11 個波段為博物館標本進行數位化，至今已處理超過 18,000 件標本，研究成果於 2022 年發表在《Communications Biology》。</p>
-            
-          </div>
-        </div>
-        <div class="faq-item reveal">
-          <h3 class="faq-q"><span data-lang="zh">詹偉平的研究發表在哪些期刊？</span></h3>
-          <div class="faq-a">
-            
-            <p data-lang="zh">他的研究發表於《Nature》（2024 年，全球山區的氣候變遷速度與物種追蹤）、《Science》（2016 年，氣候變異與物種的海拔分布範圍）、《Proceedings of the Royal Society B》（2025 年，兩篇）、《Communications Biology》（2022 年）與《Biological Conservation》（2023 年）。完整列表請見 <a href="https://scholar.google.com/citations?user=4oeb2iEAAAAJ" target="_blank" rel="noopener noreferrer" class="link-teal">Google Scholar</a>。</p>
-            
-          </div>
-        </div>
-        <div class="faq-item reveal">
-          <h3 class="faq-q"><span data-lang="zh">如何聯絡詹偉平？</span></h3>
-          <div class="faq-a">
-            
-            <p data-lang="zh">請寄信到 <a href="mailto:wpchanwork@gmail.com" class="link-teal">wpchanwork@gmail.com</a>。歡迎學術或商業合作、技術討論、知識交流、投資機會與指導相關的聯繫。</p>
-            
-          </div>
-        </div>
       </div>
     </div>
   </section>

@@ -5,7 +5,7 @@
 1. build_seo.py   static copies of JS-rendered content, blog JSON-LD,
                   blog sitemap entries, llms.txt, llms-full.txt
 2. build_i18n.py  zh/ and es/ pages, hreflang, site sitemap entries,
-                  localized JSON-LD and FAQPage data
+                  localized JSON-LD
 Standard library only.
 """
 import pathlib

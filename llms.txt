@@ -19,7 +19,7 @@ This is his personal website, available in English, 繁體中文 and Español. W
 
 ## Main pages
 
-- [Profile and background](https://wpchanwork.github.io/wei-ping_chan/index.html): research summary, selected publications, talks, career and education, FAQ.
+- [Profile and background](https://wpchanwork.github.io/wei-ping_chan/index.html): research summary, selected publications, talks, career and education.
 - [Projects](https://wpchanwork.github.io/wei-ping_chan/projects.html): BioNarr, the SOS Foundation, earlier startups, and research projects in digitization, evolution, climate and interdisciplinary work.
 - [Collaborations](https://wpchanwork.github.io/wei-ping_chan/collaborators.html): co-authors, mentors and partners by publication and research field.
 - [Blog: Field Notes](https://wpchanwork.github.io/wei-ping_chan/blog.html): posts in English and 中文.
@@ -57,4 +57,4 @@ This is his personal website, available in English, 繁體中文 and Español. W
 
 ## Optional
 
-- [Full text for language models](https://wpchanwork.github.io/wei-ping_chan/llms-full.txt): this file plus the FAQ and the full English text of every blog post.
+- [Full text for language models](https://wpchanwork.github.io/wei-ping_chan/llms-full.txt): this file plus the full English text of every blog post.

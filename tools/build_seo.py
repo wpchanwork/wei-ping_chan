@@ -28,8 +28,6 @@ import subprocess
 import sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-sys.path.insert(0, str(ROOT / 'tools'))
-import build_i18n  # noqa: E402  (outside_scripts, strip_other_languages, faq_items)
 
 SITE = 'https://wpchanwork.github.io/wei-ping_chan/'
 PERSON = SITE + '#person'
@@ -400,10 +398,7 @@ def update_llms(posts, talks, pubs):
     short = re.sub(r'<!--.*?-->\n?', '', short, flags=re.S).strip() + '\n'
     write('llms.txt', short)
 
-    en_index = build_i18n.outside_scripts(read('index.html'), lambda p: build_i18n.strip_other_languages(p, 'en'))
-    en_index = re.sub(r'<script\b.*?</script>', '', en_index, flags=re.S)
-    faq = '\n\n'.join(f'### {q}\n\n{a}' for q, a in build_i18n.faq_items(en_index))
-    full = [short.rstrip(), '', '## Frequently asked questions', '', faq, '', '## Blog posts (full text, English)', '']
+    full = [short.rstrip(), '', '## Blog posts (full text, English)', '']
     for p in posts:
         full += [f'### {p["title"]["en"]}', '',
                  f'URL: {p["abs_url"]}  ', f'Published: {p["date"]}  ', f'中文 title: {p["title"].get("zh", "")}', '',

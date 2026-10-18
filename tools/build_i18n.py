@@ -9,14 +9,12 @@ Run it after every edit to index.html, projects.html or collaborators.html
      relative URL still points at the site root;
   2. refreshes the hreflang / og:locale block in all nine pages;
   3. refreshes the site-page entries in sitemap.xml (blog entries are kept);
-  4. points hand-written JSON-LD at each version (url, inLanguage) and fills
-     the FAQPage JSON-LD (#faq-jsonld) from the FAQ that page shows.
+  4. points hand-written JSON-LD at each version (url, inLanguage).
 Usually run through tools/build.py, which runs build_seo.py first.
 Standard library only.
 """
 import datetime
 import html
-import json
 import pathlib
 import re
 import sys
@@ -106,31 +104,6 @@ def localize_jsonld(s, lang, page):
     return re.sub(r'<script type="application/ld\+json"[^>]*>.*?</script>', fix, s, flags=re.S)
 
 
-def faq_items(markup):
-    """(question, answer) pairs from the visible FAQ (.faq-q / .faq-a) of single-language markup."""
-    def text(fragment):
-        t = html.unescape(re.sub(r'<[^>]+>', '', fragment))
-        return re.sub(r'\s+', ' ', t).strip()
-    return [(text(q), text(a)) for q, a in
-            re.findall(r'<h3 class="faq-q">(.*?)</h3>\s*<div class="faq-a">(.*?)</div>', markup, re.S)]
-
-
-def with_faq_jsonld(s, markup, lang, page):
-    """Fill <script type="application/ld+json" id="faq-jsonld"> from the FAQ the page shows."""
-    if 'id="faq-jsonld"' not in s:
-        return s
-    items = faq_items(re.sub(r'<script\b.*?</script>', '', markup, flags=re.S))
-    if not items:
-        sys.exit(f'{lang}/{page}: faq-jsonld present but no .faq-q / .faq-a items')
-    data = {'@context': 'https://schema.org', '@type': 'FAQPage', '@id': url(lang, page) + '#faq',
-            'inLanguage': HTML_LANG[lang], 'isPartOf': {'@id': url(lang, page) + '#webpage'},
-            'mainEntity': [{'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': a}}
-                           for q, a in items]}
-    txt = json.dumps(data, ensure_ascii=False, indent=2).replace('</', '<\\/')
-    txt = '\n'.join('  ' + line for line in txt.split('\n'))
-    return re.sub(r'(<script type="application/ld\+json" id="faq-jsonld">).*?(</script>)',
-                  lambda m: m.group(1) + '\n' + txt + '\n  ' + m.group(2), s, count=1, flags=re.S)
-
 
 def localize_links(s, lang, page):
     """Links between the site pages stay in this language (resolved against <base href="../">)."""
@@ -178,11 +151,9 @@ def main():
         src_path = ROOT / page
         src = src_path.read_text(encoding='utf-8')
         src = with_alternates(src, 'en', page)
-        src = with_faq_jsonld(src, outside_scripts(src, lambda p: strip_other_languages(p, 'en')), 'en', page)
         src_path.write_text(src, encoding='utf-8', newline='\n')
         for lang in ('zh', 'es'):
             out = with_alternates(build_page(src, lang, page), lang, page)
-            out = with_faq_jsonld(out, out, lang, page)
             dest = ROOT / lang / page
             dest.parent.mkdir(exist_ok=True)
             dest.write_text(out, encoding='utf-8', newline='\n')

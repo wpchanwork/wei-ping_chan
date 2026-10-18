@@ -11,7 +11,6 @@ Run `python tools/build.py` after any content change. It keeps everything below 
 | Title, description, Open Graph, Twitter, keywords | `<head>` of each source page (`data-zh` / `data-es` for the other languages) | hand-written |
 | Person, Organization (BioNarr, SOS), WebSite, ProfilePage, ScholarlyArticle JSON-LD | `index.html` `#site-jsonld` | hand-written |
 | CollectionPage JSON-LD | `projects.html`, `collaborators.html` | hand-written |
-| FAQPage JSON-LD (per language) | `#faq-jsonld` in `index.html`, `zh/`, `es/` | generated from the visible FAQ section (`#faq`) |
 | BlogPosting JSON-LD | each `blog/<slug>.html` | generated from `blog-posts.js` |
 | Blog JSON-LD | `blog.html` | generated from `blog-posts.js` |
 | Static copies of JS-rendered content (Talks, latest post, blog list) | between `<!-- seo:... -->` markers | generated from `VIDEOS` in `index.html` and `blog-posts.js` |
@@ -27,8 +26,7 @@ AI crawlers read raw HTML and generally do not run JavaScript. That is why anyth
 - **New blog post**: follow `blog/AI-GUIDE.md`; the build does the rest.
 - **New talk**: add it to `VIDEOS` in `index.html`, run the build.
 - **New publication**: add it to the Publications list in `index.html` **and** as a `ScholarlyArticle` in `#site-jsonld` (llms.txt reads the JSON-LD).
-- **Career or bio change**: update the Background section, the Person entry in `#site-jsonld`, the FAQ answer if affected, and `tools/llms-template.md`.
-- **FAQ**: edit the visible `#faq` section (all three languages); the JSON-LD follows.
+- **Career or bio change**: update the Background section, the Person entry in `#site-jsonld`, and `tools/llms-template.md`.
 
 ## Limits worth knowing
 

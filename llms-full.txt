@@ -19,7 +19,7 @@ This is his personal website, available in English, 繁體中文 and Español. W
 
 ## Main pages
 
-- [Profile and background](https://wpchanwork.github.io/wei-ping_chan/index.html): research summary, selected publications, talks, career and education, FAQ.
+- [Profile and background](https://wpchanwork.github.io/wei-ping_chan/index.html): research summary, selected publications, talks, career and education.
 - [Projects](https://wpchanwork.github.io/wei-ping_chan/projects.html): BioNarr, the SOS Foundation, earlier startups, and research projects in digitization, evolution, climate and interdisciplinary work.
 - [Collaborations](https://wpchanwork.github.io/wei-ping_chan/collaborators.html): co-authors, mentors and partners by publication and research field.
 - [Blog: Field Notes](https://wpchanwork.github.io/wei-ping_chan/blog.html): posts in English and 中文.
@@ -57,37 +57,7 @@ This is his personal website, available in English, 繁體中文 and Español. W
 
 ## Optional
 
-- [Full text for language models](https://wpchanwork.github.io/wei-ping_chan/llms-full.txt): this file plus the FAQ and the full English text of every blog post.
-
-## Frequently asked questions
-
-### Who is Wei-Ping Chan (詹偉平)?
-
-Wei-Ping Chan (詹偉平) is an exploratory data scientist and interdisciplinary researcher. He is the founder and CEO of BioNarr, the founding director of the Sustainability of Sustainability (SOS) Foundation, and an Associate in the Department of Organismic and Evolutionary Biology at Harvard University, where he earned his PhD.
-
-### What is BioNarr?
-
-BioNarr is a startup Wei-Ping Chan founded in 2026 in Delaware, USA. It builds portable, high-throughput systems that capture, digitize and sense nature across micro, organismal and landscape scales, on land and at sea. The goal is to turn organisms and ecosystems into natural digital twins that support biodiversity science and bioinspired design.
-
-### What are natural digital twins?
-
-A natural digital twin is a detailed digital copy of an organism, a specimen or an ecosystem: its shape, color, spectral properties and behavior, recorded as data that can be measured, compared and modeled. Wei-Ping Chan builds them with multispectral imaging, 3D digitization, high-speed video and AI, from museum collections at Harvard's Museum of Comparative Zoology to field sensing at BioNarr.
-
-### How does his work relate to bioinspiration?
-
-Bioinspiration starts from precise measurements of how organisms are built and how they work. Wei-Ping Chan's research quantifies wing shape, flight systems, coloration and surface microstructure in butterflies and moths, using multispectral imaging, high-speed video and scanning electron microscopy. His project BioMuse-X (2023 to 2025) used hyperspectral imaging and electron microscopy data to investigate sustainable, energy-efficient materials.
-
-### What is his multispectral imaging system for museum specimens?
-
-It is a high-throughput imaging system Wei-Ping Chan built to digitize museum specimens across 11 wavelength channels. It has processed over 18,000 specimens, and it was published in Communications Biology in 2022.
-
-### Where has Wei-Ping Chan published his research?
-
-His research appears in Nature (2024, climate velocities and species tracking in global mountain regions), Science (2016, climate variation and species elevational range size), Proceedings of the Royal Society B (2025, two papers), Communications Biology (2022) and Biological Conservation (2023). The full list is on Google Scholar.
-
-### How can I contact Wei-Ping Chan?
-
-Email wpchanwork@gmail.com. He welcomes academic and business collaborations, technology discussions, knowledge exchange, investment opportunities and mentorship.
+- [Full text for language models](https://wpchanwork.github.io/wei-ping_chan/llms-full.txt): this file plus the full English text of every blog post.
 
 ## Blog posts (full text, English)
 
