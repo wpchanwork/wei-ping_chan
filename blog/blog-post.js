@@ -20,11 +20,26 @@
 
   /* ---------- one-time enhancement of the markup ---------- */
 
+  // Chinese punctuation must never sit alone at the start of a line:
+  // glue closing marks to the character before, opening marks to the character after.
+  function zhParts(text) {
+    const CLOSE = '，。、；：？！）」』〉》】〕…％,.;:?!)%', OPEN = '（「『〈《【〔(';
+    const out = [];
+    let pending = '';
+    for (const ch of Array.from(text)) {
+      if (CLOSE.includes(ch) && out.length) out[out.length - 1] += ch;
+      else if (OPEN.includes(ch)) pending += ch;
+      else { out.push(pending + ch); pending = ''; }
+    }
+    if (pending) out.push(pending);
+    return out;
+  }
+
   // Split text into spans for staggered animation (words in English, characters in Chinese).
   function split(el, cls) {
     const text = el.textContent.trim();
     const zh = /[一-鿿]/.test(text);
-    const parts = zh ? Array.from(text) : text.split(/\s+/);
+    const parts = zh ? zhParts(text) : text.split(/\s+/);
     el.setAttribute('aria-label', text);
     el.innerHTML = parts.map((w, i) => '<span class="' + cls + '" aria-hidden="true" style="--i:' + i + '">' + esc(w) + '</span>').join(zh ? '' : ' ');
   }

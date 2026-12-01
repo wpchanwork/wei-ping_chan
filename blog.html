@@ -359,10 +359,23 @@
     const bi = (en, zh) => `<span data-lang="en">${esc(en)}</span><span data-lang="zh">${esc(zh ?? en)}</span>`;
     const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
+    // Chinese punctuation must never sit alone at the start of a line.
+    function zhParts(text) {
+      const CLOSE = '，。、；：？！）」』〉》】〕…％,.;:?!)%', OPEN = '（「『〈《【〔(';
+      const out = []; let pending = '';
+      for (const ch of Array.from(text)) {
+        if (CLOSE.includes(ch) && out.length) out[out.length - 1] += ch;
+        else if (OPEN.includes(ch)) pending += ch;
+        else { out.push(pending + ch); pending = ''; }
+      }
+      if (pending) out.push(pending);
+      return out;
+    }
+
     // Hero title: word / character entrance
     document.querySelectorAll('[data-split]').forEach(el => {
       const text = el.textContent.trim(), zh = /[一-鿿]/.test(text);
-      const parts = zh ? Array.from(text) : text.split(/\s+/);
+      const parts = zh ? zhParts(text) : text.split(/\s+/);
       el.setAttribute('aria-label', text);
       el.innerHTML = parts.map((w, i) => `<span class="w" aria-hidden="true" style="--i:${i}">${esc(w)}</span>`).join(zh ? '' : ' ');
     });

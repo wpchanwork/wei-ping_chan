@@ -427,3 +427,6 @@ html[data-reading="zh"] .lang-toggle::before { transform: translateX(100%); }
   .post-figure img { transform: none !important; transition: none; }
   .prose-post h2 .h-idx::after { flex-basis: 4.5rem; transition: none; }
 }
+
+/* Chinese punctuation never starts a line (kinsoku). */
+:lang(zh), :lang(zh-Hant) { line-break: strict; }

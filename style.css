@@ -370,3 +370,6 @@ a.link-teal:hover { border-bottom-color: var(--c-teal); }
   document.querySelectorAll('.reveal').forEach(el => ro.observe(el));
   </script>
 */
+
+/* Chinese punctuation never starts a line (kinsoku). */
+:lang(zh) { line-break: strict; }
