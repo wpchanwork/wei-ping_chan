@@ -428,5 +428,16 @@ html[data-reading="zh"] .lang-toggle::before { transform: translateX(100%); }
   .prose-post h2 .h-idx::after { flex-basis: 4.5rem; transition: none; }
 }
 
-/* Chinese punctuation never starts a line (kinsoku). */
-:lang(zh), :lang(zh-Hant) { line-break: strict; }
+/* 中文 line breaking (see AI-GUIDE.md): no punctuation mark may start a line.
+   Body text: strict kinsoku and no very short last line.
+   Short lines (titles, headings, key lines, quotes, boxes, captions): break only after
+   punctuation or at hand-placed U+200B marks, with balanced line lengths. */
+:lang(zh) { line-break: strict; text-wrap: pretty; }
+.post-excerpt:lang(zh) { text-wrap: balance; }
+.post-title:lang(zh),
+.prose-post:lang(zh) h2, .prose-post:lang(zh) .key, .prose-post:lang(zh) .pull p,
+.prose-post:lang(zh) .flow-step, .prose-post:lang(zh) .flow-caption,
+.prose-post:lang(zh) .contrast-item, .prose-post:lang(zh) figcaption {
+  word-break: keep-all; overflow-wrap: anywhere; text-wrap: balance;
+}
+.zg { display: inline-block; }

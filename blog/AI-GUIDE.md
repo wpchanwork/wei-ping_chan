@@ -69,13 +69,17 @@ These apply to captions, alt text, excerpts, meta descriptions, labels and any o
 - Use the author's text verbatim, except for the 中文 translation rules below. Only decide which lines become `lead`, `key`, `pull` or `h2`. If one language is missing, ask; do not translate silently.
 - Captions describe only what is known. Do not invent names, places, species or affiliations. Tie the caption to the post's argument in one sentence.
 
-## 中文 punctuation never stands alone on a line (important)
+## 中文 line breaks: punctuation never starts a line (important)
 
-A 中文 punctuation mark (，。、；：？！「」（）…) must never start a line or sit alone on a line, anywhere on the site: titles, excerpts, body text, key lines, pull quotes, boxes, captions, cards.
+A 中文 punctuation mark (，。、；：？！「」（）…) must never start a line or sit alone on a line, anywhere on the site. The fix is **not** to drag the last character down onto the punctuation's line. The punctuation must stay at the end of the line above, and lines should break at sensible places.
 
-- Already handled in code, keep it that way: `:lang(zh) { line-break: strict; }` in `style.css` and `blog/blog-post.css`, and `zhParts()` in `blog/blog-post.js` and `blog.html`, which glues closing marks to the character before and opening marks to the character after when a 中文 title or pull quote is split into animated spans. Any new code that splits 中文 text into spans must use the same grouping, never `Array.from(text)` alone.
-- When writing short 中文 lines (titles, key lines, pull quotes, flow steps, contrast boxes), avoid ending with a lone mark after a very short phrase, and do not insert manual `<br>` right before a punctuation mark.
-- Check it: on `?lang=zh`, at 375 px, 768 px and desktop width, look at the hero title, every key line and pull quote, and the boxes. No line may begin with or consist only of a punctuation mark.
+How it works (keep it this way):
+- **Short lines** (hero title, `h2`, key lines, pull quotes, flow steps, contrast boxes, captions): `word-break: keep-all` plus `text-wrap: balance` in `blog/blog-post.css`. A 中文 line can then break only **after** a punctuation mark or at a hand-placed break mark, and the browser makes the lines about equal in length. In the hero title and pull quotes, `zhGroups()` in `blog/blog-post.js` turns the same break points into unbreakable phrase groups for the animation.
+- **Break marks**: in those short lines, put a zero-width space `U+200B` (type it as the real character, or `&#8203;` in HTML) at each sensible break inside a long phrase, between words and never inside one, for example `當成功成為限制：從台積電看&#8203;產業成功的悖論&#8203;與全球機會`. Rule of thumb: no stretch longer than about 10 characters without a punctuation mark or a break mark. **Never** put a break mark right before a punctuation mark. Use a no-break space (`&nbsp;`) inside units such as `約&nbsp;12.5&nbsp;萬美元`. The build strips break marks from `llms.txt` and `llms-full.txt`.
+- **Body text**: `line-break: strict` and `text-wrap: pretty` (no punctuation at line start, no one-character last line). If a paragraph still ends with a very short last line, rewrite the sentence slightly.
+- **Pull quotes and key lines**: when splitting lines, aim for lines of similar length that break at a comma, a clause or a phrase boundary. If no clean split exists, shorten or reword the line.
+
+Check it: open `?lang=zh` at 375 px, 768 px and desktop width. Look at the hero title, every `h2`, key line, pull quote, box and caption. No line may begin with, or consist only of, a punctuation mark. Lines in a quote should be roughly even and break at natural points. Any new code that splits 中文 text into spans must use `zhGroups()`, never `Array.from(text)` alone.
 
 ## 中文 translation rules (check every post)
 
@@ -116,5 +120,5 @@ Glossary (use these for consistency; extend it when new terms come up):
 - No console errors. The EN / 中文 toggle switches title, body and TOC. No horizontal scroll at 375 px width.
 - **中文 English-word scan**: in the browser console on `?lang=zh` run `[...new Set(document.querySelector('.prose-post[data-lang=zh]').innerText.match(/[A-Za-z][A-Za-z.\-]*/g))]`. Every word left must be a proper noun, brand, abbreviation, or an original term inside （） allowed by the rules above.
 - **Writing-rule scan**: no `—` / `——` in text you wrote; no "essay".
-- **中文 punctuation scan**: on `?lang=zh` at 375 px and desktop width, no line starts with or consists only of a 中文 punctuation mark (see the rule above).
+- **中文 line-break scan**: on `?lang=zh` at 375 px, 768 px and desktop width, no line starts with or consists only of a 中文 punctuation mark, and quote lines are balanced and break at natural points (see the rule above).
 - After deploying, check the live site in a **private / incognito window**. GitHub Pages lets browsers cache pages for up to 10 minutes, so a normal window may still show the old version.

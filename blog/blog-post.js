@@ -20,28 +20,36 @@
 
   /* ---------- one-time enhancement of the markup ---------- */
 
-  // Chinese punctuation must never sit alone at the start of a line:
-  // glue closing marks to the character before, opening marks to the character after.
-  function zhParts(text) {
+  // 中文 line breaking (see blog/AI-GUIDE.md): a punctuation mark must never start a line.
+  // Text is cut into phrase groups that only end after punctuation or at a U+200B mark
+  // placed by hand at a sensible break. Lines then break only between groups, so a mark
+  // always stays at the end of its line, and CSS text-wrap: balance evens out line lengths.
+  function zhGroups(text) {
     const CLOSE = '，。、；：？！）」』〉》】〕…％,.;:?!)%', OPEN = '（「『〈《【〔(';
-    const out = [];
-    let pending = '';
+    const groups = [];
+    let cur = '';
     for (const ch of Array.from(text)) {
-      if (CLOSE.includes(ch) && out.length) out[out.length - 1] += ch;
-      else if (OPEN.includes(ch)) pending += ch;
-      else { out.push(pending + ch); pending = ''; }
+      if (ch === '\u200B') { if (cur) groups.push(cur); cur = ''; }
+      else if (OPEN.includes(ch)) { if (cur) groups.push(cur); cur = ch; }
+      else if (CLOSE.includes(ch)) { cur += ch; groups.push(cur); cur = ''; }
+      else cur += ch;
     }
-    if (pending) out.push(pending);
-    return out;
+    if (cur) groups.push(cur);
+    return groups;
   }
 
   // Split text into spans for staggered animation (words in English, characters in Chinese).
   function split(el, cls) {
-    const text = el.textContent.trim();
-    const zh = /[一-鿿]/.test(text);
-    const parts = zh ? zhParts(text) : text.split(/\s+/);
-    el.setAttribute('aria-label', text);
-    el.innerHTML = parts.map((w, i) => '<span class="' + cls + '" aria-hidden="true" style="--i:' + i + '">' + esc(w) + '</span>').join(zh ? '' : ' ');
+    const raw = el.textContent.trim();
+    const zh = /[一-鿿]/.test(raw);
+    el.setAttribute('aria-label', raw.replace(/\u200B/g, ''));
+    if (!zh) {
+      el.innerHTML = raw.split(/\s+/).map((w, i) => '<span class="' + cls + '" aria-hidden="true" style="--i:' + i + '">' + esc(w) + '</span>').join(' ');
+      return;
+    }
+    let i = 0;
+    el.innerHTML = zhGroups(raw).map(g => '<span class="zg" aria-hidden="true">' +
+      Array.from(g).map(c => '<span class="' + cls + '" style="--i:' + (i++) + '">' + esc(c) + '</span>').join('') + '</span>').join('');
   }
   $$('[data-split]').forEach(el => split(el, 'w'));
 

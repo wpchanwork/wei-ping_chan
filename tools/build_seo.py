@@ -196,7 +196,7 @@ def jsonld_script(obj, indent='  '):
 
 def text_of(fragment):
     t = re.sub(r'<br\s*/?>', '\n', fragment)
-    t = html.unescape(re.sub(r'<[^>]+>', '', t))
+    t = html.unescape(re.sub(r'<[^>]+>', '', t)).replace('\u200b', '')  # drop hand-placed 中文 break marks
     return '\n'.join(re.sub(r'[ \t\r]+', ' ', line).strip() for line in t.split('\n')).strip()
 
 
