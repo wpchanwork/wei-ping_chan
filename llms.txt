@@ -28,6 +28,7 @@ This is his personal website, available in English, 繁體中文 and Español. W
 
 ## Blog posts
 
+- [When Success Becomes a Constraint: What TSMC Reveals About Industrial Success and Global Opportunity](https://wpchanwork.github.io/wei-ping_chan/blog/when-success-becomes-a-constraint.html): Taiwan’s semiconductor success created the capital, talent, and know-how to build new industries, yet it may also weaken the incentive to explore. For the rest of the world, that constraint could be an opportunity. (2026-12-01; also in 中文: 當成功成為限制：從台積電看產業成功的悖論與全球機會)
 - [Will AI Destroy Humanity?](https://wpchanwork.github.io/wei-ping_chan/blog/will-ai-destroy-humanity.html): The debate over whether AI could destroy humanity usually asks what AI might want. I think the missing variable is war: the capabilities we choose to teach it, and the lines we let slip when we are afraid. (2026-10-08; also in 中文: AI 會毀滅人類嗎？)
 - [What If Research and Learning No Longer Revolve Around Universities?](https://wpchanwork.github.io/wei-ping_chan/blog/what-if-research-and-learning-no-longer-revolve-around-universities.html): A conversation about how companies acquire new capabilities led me to a bigger question: as AI, startups, and new forms of education spread research and learning beyond campus, what role is left for universities? (2026-10-01; also in 中文: 如果研究與學習不再以大學為中心)
 

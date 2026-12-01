@@ -28,6 +28,7 @@ This is his personal website, available in English, 繁體中文 and Español. W
 
 ## Blog posts
 
+- [When Success Becomes a Constraint: What TSMC Reveals About Industrial Success and Global Opportunity](https://wpchanwork.github.io/wei-ping_chan/blog/when-success-becomes-a-constraint.html): Taiwan’s semiconductor success created the capital, talent, and know-how to build new industries, yet it may also weaken the incentive to explore. For the rest of the world, that constraint could be an opportunity. (2026-12-01; also in 中文: 當成功成為限制：從台積電看產業成功的悖論與全球機會)
 - [Will AI Destroy Humanity?](https://wpchanwork.github.io/wei-ping_chan/blog/will-ai-destroy-humanity.html): The debate over whether AI could destroy humanity usually asks what AI might want. I think the missing variable is war: the capabilities we choose to teach it, and the lines we let slip when we are afraid. (2026-10-08; also in 中文: AI 會毀滅人類嗎？)
 - [What If Research and Learning No Longer Revolve Around Universities?](https://wpchanwork.github.io/wei-ping_chan/blog/what-if-research-and-learning-no-longer-revolve-around-universities.html): A conversation about how companies acquire new capabilities led me to a bigger question: as AI, startups, and new forms of education spread research and learning beyond campus, what role is left for universities? (2026-10-01; also in 中文: 如果研究與學習不再以大學為中心)
 
@@ -60,6 +61,178 @@ This is his personal website, available in English, 繁體中文 and Español. W
 - [Full text for language models](https://wpchanwork.github.io/wei-ping_chan/llms-full.txt): this file plus the full English text of every blog post.
 
 ## Blog posts (full text, English)
+
+### When Success Becomes a Constraint: What TSMC Reveals About Industrial Success and Global Opportunity
+
+URL: https://wpchanwork.github.io/wei-ping_chan/blog/when-success-becomes-a-constraint.html  
+Published: 2026-12-01  
+中文 title: 當成功成為限制：從台積電看產業成功的悖論與全球機會
+
+#### From the United States to Taiwan: why might resource-rich economies struggle to build new industries?
+
+During my time as a researcher in the United States, I began exploring how scientific research and technology could be translated into commercial applications. Along the way, I had opportunities to engage with venture capital firms, investors, and startup accelerators. After returning to Taiwan and continuing these efforts, I began to notice differences between the two entrepreneurial environments. The differences were not simply about the availability of capital. They were also about how people assess the value of technology, envision emerging industries, and think about the time required to build them.
+
+Some of the investors I encountered in the United States were willing to consider what an industry might look like five or ten years from now and explore the markets, applications, and commercial value a technology could create. Of course, many American investors also prioritize short-term returns. What stood out to me, however, was the coexistence of capital with different investment horizons and risk preferences. In Taiwan, by contrast, my conversations suggested that investment institutions, regardless of their size, tended to operate within a narrower range of time horizons, placing greater emphasis on near-term outcomes and returns.
+
+I found this somewhat counterintuitive. Taiwan possesses exceptional engineering talent, comprehensive technological supply chains, and substantial wealth accumulated through decades of industrial development. Compared with economies that lack these resources, Taiwan should, in principle, be better positioned to support startups from their earliest stages and take on the risks of developing new industries. Yet resource abundance does not necessarily translate into a greater capacity for industrial exploration. Under certain circumstances, it may even make developing new industries relatively more difficult.
+
+Why might this be the case? And when an economy concentrates its resources in a particular industry, what does that mean for investors and entrepreneurs elsewhere in the world?
+
+These questions led me to reconsider Taiwan’s most successful industry and its most prominent company: Taiwan Semiconductor Manufacturing Company (TSMC).
+
+#### Taiwan has capital, but capital has attractive alternatives
+
+TSMC is undoubtedly one of the most successful companies in Taiwan’s industrial history. Its economic contribution extends far beyond its revenue, profits, and market capitalization. Decades of semiconductor development have enabled Taiwan to build a sophisticated technological ecosystem spanning materials science, chemistry, optics, precision machinery, sensing technologies, automation, and information technology, while generating substantial corporate and individual wealth.
+
+Creating resources, however, is not the same as allocating them.
+
+For investors, if buying shares in TSMC or other leading technology companies provides exposure to global technological growth while preserving the liquidity of public markets, why commit capital to an early-stage startup that involves greater technological and market uncertainty and a longer period of illiquidity? The pursuit of returns is, after all, fundamental to how capital markets operate.
+
+According to Taiwan’s central bank, electronics companies accounted for approximately 70% of Taiwan’s stock market capitalization at the end of 2024, with the semiconductor industry alone accounting for nearly half. Although market concentration does not directly establish that funding has been diverted away from startups, the expected returns, risk profiles, and liquidity of established technology companies create a benchmark against which alternative investments must compete.
+
+This is the paradox:
+
+The success of Taiwan’s semiconductor industry has generated enormous wealth, yet that very success may weaken the incentives to deploy capital toward other emerging industries.
+
+#### The imbalance of capital across investment horizons
+
+The success of the semiconductor industry may have influenced not only how capital is distributed across industries, but also how it is distributed across time.
+
+Short-term investments are often sensitive to market sentiment and price fluctuations, while longer-term investments can realize value through business growth, technological maturation, and market expansion. Differences in risk, return, and liquidity create incentives to allocate capital across multiple investment horizons. This diversity, in turn, allows industries with different development cycles to access funding.
+
+TSMC’s success may have altered these incentives. The company combines strong long-term growth prospects with earnings that give investors a relatively clear basis for assessing its near-term performance. Predictable corporate earnings do not, of course, guarantee stable short-term stock returns. Nevertheless, when public markets offer attractive near-term return expectations, long-term growth potential, and considerable liquidity, investors have less incentive to commit capital to emerging industries over longer periods.
+
+If investors can reasonably expect substantial returns within one to three years, why commit their money to a startup that may require four or five years to deliver comparable returns, particularly when the investment is considerably less liquid? Even a startup with a sound business model and promising market prospects must offer sufficiently attractive returns to compensate for the additional risk and waiting time.
+
+When attractive returns are available over shorter horizons, waiting itself becomes more expensive.
+
+This may help explain the preference for what is sometimes described in Taiwan as “quick money.” Yet industries operate on fundamentally different development cycles. Achieving profitability within two or three years may be a reasonable objective for some startups. For businesses involving hardware development, scientific research, data accumulation, or regulatory approval, reaching profitability within four or five years can be an equally sound commercial strategy. These companies can still demonstrate their commercial potential through early revenue, partnerships, and measurable milestones.
+
+Similar preferences may also be reflected in some government startup support programs. When institutional performance is assessed primarily through short-term, quantifiable outcomes, technologies approaching commercialization may have an advantage over those at earlier stages. The time horizons of private capital and public funding can consequently reinforce one another.
+
+The relative scarcity of patient capital in Taiwan, therefore, may not simply reflect a shortage of money. It may also result from the success of existing industries reducing the incentive to commit capital over longer periods. Taiwan does not need every investor to become a long-term investor. What it needs is greater diversity in the time horizons over which capital is deployed.
+
+#### Why pursue a PhD when a master’s degree can lead to a US$125,000 (NT$4 million) annual salary?
+
+Another issue that struck me after returning to Taiwan was the influence of its industrial structure on education. Through conversations with students from different universities and backgrounds, particularly outside the leading research institutions, I noticed that many viewed higher education primarily as a pathway to stable, well-paying employment. Decisions about what to study and whether to pursue an advanced degree were often driven more by career prospects than by intellectual curiosity. This phenomenon is hardly unique to Taiwan, but its distinctive industrial structure may amplify it.
+
+I recently heard of someone with a master’s degree and AI development skills who entered the semiconductor industry and earned an annual salary of approximately US$125,000 (NT$4 million). This is an individual case, not a representative salary. Nevertheless, placing it in the context of Taiwan’s broader income structure reveals the extraordinary appeal of such opportunities.
+
+According to Taiwan’s official 2025 wage statistics, the median annual compensation of Taiwanese full-time employees in industry and services was approximately US$18,750 (NT$600,000). Even setting aside the individual case above, newly hired engineers with master’s degrees at TSMC’s Taiwan sites receive average total compensation exceeding US$62,500 (NT$2 million), while the median annual compensation of its full-time, non-managerial employees exceeds US$93,750 (NT$3 million).
+
+By comparison, someone who spends years completing a PhD, undertaking postdoctoral research, and eventually securing a university faculty position may still earn substantially less than a master’s degree holder working in the semiconductor industry. The gap may widen further as the latter advances into management or gains opportunities to work in the United States under a local compensation package.
+
+Under these circumstances, spending five to seven years pursuing a PhD carries a substantial economic opportunity cost. I do not believe everyone should pursue a doctoral degree. But when someone with both the ability and the curiosity to conduct research decides against doing so because of income disparities, society may lose more than a potential researcher. It may also lose opportunities to develop new knowledge, technologies, and industries.
+
+The longer-term consequence is a potential shift in the purpose of education itself, away from exploring knowledge, developing intellectual interests, and cultivating expertise, and toward acquiring the qualifications needed to enter particular industries. I understand the choices made by students and their families. Seeking financial security is entirely reasonable. The real question is whether society offers a sufficiently diverse range of viable career paths.
+
+Universities should prepare people not only to serve existing industries, but also to discover new problems, generate new knowledge, and create entirely new industries.
+
+The former improves what a society already does; the latter determines what it may become capable of doing.
+
+#### When diverse talent converges on the same industry
+
+The semiconductor industry’s ability to attract talent extends well beyond semiconductor technology itself. People trained in physics, chemistry, materials science, computer science, life sciences, pharmaceutical sciences, and even ecology and evolutionary biology may find opportunities within major technology companies through their expertise in data analysis, AI development, scientific research, or environmental, social, and governance (ESG) initiatives.
+
+From a corporate perspective, this is an efficient way to recruit talent. For positions unrelated to a candidate’s doctoral research, employers may be less interested in the specific subject investigated during the PhD than in the candidate’s ability to think independently, formulate hypotheses, evaluate evidence, solve complex problems, and acquire new knowledge. The value of doctoral training, in these circumstances, lies primarily in its transferable capabilities rather than its subject-specific expertise.
+
+I think of this as a form of flattening in the valuation of human capital.
+
+Researchers studying ecological and evolutionary processes, the mechanisms of drug action, or the properties of advanced materials possess fundamentally different bodies of knowledge, each with the potential to generate different technologies and industries. Yet within the same labor market, their expertise may be assessed primarily through a common set of transferable competencies.
+
+Interdisciplinary employment is undoubtedly valuable. However, an industry’s ability to absorb talent from diverse disciplines is not the same as those disciplines’ ability to give rise to industries of their own.
+
+Figure: Many fields, one channel. When different kinds of expertise all flow toward the same industry, each stream adds to it, but fewer new rivers form elsewhere.
+
+Consider ecology, the field with which I am most familiar. An ecologist may contribute valuable expertise to the sustainability division of a major technology company. Alternatively, that person might apply their knowledge to establish a business in ecological monitoring, biodiversity data, bio-inspired engineering, or environmental technology. The former applies specialized expertise to an established industry; the latter may transform that expertise into an emerging industry. When established companies offer considerably better compensation, resources, and career stability, while emerging industries face greater barriers to capital, it is entirely understandable that talent gravitates toward the former.
+
+The concentration of capital and talent can therefore become mutually reinforcing. Emerging industries with limited funding struggle to attract talent. Without talent, they struggle to become competitive. Without successful examples, investors become less willing to commit capital.
+
+Less capital → Less talent → Weaker competitiveness → Fewer success stories
+
+A loop for emerging industries: fewer success stories mean even less capital next time.
+
+Individually rational decisions can collectively produce an increasingly concentrated industrial landscape.
+
+It is relatively easy to measure the jobs and economic value created by a successful industry. It is far more difficult to measure the companies, technologies, and industries that never came into existence because resources were allocated elsewhere.
+
+#### The cost of success through the lens of evolutionary biology: lessons from Taiwan for the world
+
+As a scientist working in ecology and evolutionary biology, I naturally approach this question through concepts familiar to my own field. One particularly relevant concept in animal behavior, evolution, and complex systems research is the exploration-exploitation trade-off.
+
+Imagine an animal that has discovered an exceptionally resource-rich environment. It can continue exploiting this known resource and improving its foraging efficiency, or it can devote some of its time and energy to exploring other locations where resources might exist. Exploitation generally offers more predictable returns, while exploration introduces uncertainty but also the possibility of discovering new opportunities.
+
+Figure: Exploit or explore. The richer the patch you already know, the more it costs to fly off and look for the next one.
+
+The more rewarding a known resource becomes, the weaker the incentive to explore alternatives may be. This is not because the individual has lost its capacity to explore, but because the opportunity cost of exploration has increased.
+
+Taiwan’s semiconductor development represents an extraordinarily successful process of specialization and resource accumulation. Yet the more rewarding this strategy becomes, the higher the relative opportunity cost of exploring other industries may be. Capital gravitates toward established technology companies and shorter investment horizons; talent gravitates toward well-paying careers; and education responds to existing labor market demands. These individually rational choices collectively create a self-reinforcing form of path dependence.
+
+An important distinction here is one of scale. At the corporate level, recruiting people from diverse disciplines can increase organizational diversity and innovative capacity. At the national level, however, concentrating that talent within similar industries may constrain the diversity of the broader economy. Likewise, the sophistication and diversity of a particular industry’s supply chain should not be confused with the industrial diversity of an economy as a whole.
+
+The value of industrial diversity, however, extends beyond risk mitigation. Even if TSMC continues to thrive for decades, there are still compelling reasons to explore other industries. Exploration is not merely preparation for potential disruptions; it is also a means of creating opportunities that would otherwise never exist.
+
+Nor is this phenomenon unique to Taiwan. Whether in technology, finance, energy, or automotive manufacturing, any country with a dominant company or flagship industry may experience similar shifts in capital allocation, talent flows, and educational priorities. Countries seeking to emulate Taiwan’s semiconductor success should also consider the structural constraints that may emerge after achieving such success. Building a globally competitive industry and preserving the capacity for further exploration and industrial diversification deserve equal attention.
+
+More interestingly, the exploration-exploitation trade-off does not have to be resolved within a closed system. Countries possess different resources, industrial expertise, and types of capital. External participants can introduce new incentives and capabilities for exploration where domestic ones may be limited.
+
+What constitutes a structural constraint within one economy may represent an untapped opportunity from the perspective of another.
+
+#### Taiwan’s constraints, the world’s opportunities: from red oceans to blue oceans
+
+When we shift our perspective from Taiwan’s domestic economy to the global investment landscape, the same industrial structure takes on a different meaning.
+
+Companies, investors, and governments around the world are paying considerable attention to Taiwan’s semiconductor industry. As domestic and international participants compete for similar technologies, talent, and commercial opportunities within the same ecosystem, parts of the industry increasingly exhibit the characteristics of a red ocean: intense competition for established sources of value.
+
+Could international investors instead direct some of their attention toward sectors that have not received comparable levels of capital and talent?
+
+#### Finding untapped opportunities in resource concentration
+
+In ecology, different species can reduce direct competition by exploiting different resources and occupying distinct ecological niches. When many individuals concentrate on the same resources, those with different capabilities may gain an advantage by exploring alternatives. A similar principle underlies blue ocean strategy in business: rather than competing exclusively for existing value, companies can create new markets and sources of value through different combinations of resources.
+
+Figure: One tree, many niches. The more birds crowd onto the same branch, the easier life gets for the ones that feed on something else.
+
+The capital and talent constraints facing Taiwan’s non-semiconductor industries may therefore offer opportunities worth exploring. Taiwan already possesses much of the foundational technology, engineering expertise, and scientific talent required by emerging industries. What may be less developed are the investment networks, commercial infrastructure, and market opportunities needed to turn those capabilities into independent industries.
+
+For international investors with specialized industry knowledge, longer investment horizons, and established global networks, this asymmetry in resource allocation may provide a competitive advantage. A technology that appears highly uncertain to investors unfamiliar with its market may look quite different to those who already understand its potential customers and commercial applications. Similarly, an investment requiring four or five years to realize returns may be relatively unattractive in a market accustomed to two- or three-year horizons, yet fit comfortably within the strategy of an international venture capital fund.
+
+Red ocean: Competing in the most sought-after industry for the same technologies, talent, and deals
+
+Blue ocean: Bringing different industry knowledge, time horizons, and market networks to help new industries form
+
+International capital need not compete exclusively within Taiwan’s most sought-after industries. By investing in promising early-stage companies, building interdisciplinary teams, and opening access to international markets, investors can participate in the formation of emerging industries and capture value from their growth.
+
+#### Building industries beyond semiconductors on Taiwan’s existing strengths
+
+For many international companies, establishing reliable capabilities in hardware development, precision manufacturing, sensing technologies, and automation from scratch requires considerable time and capital. Taiwan has already developed much of this infrastructure through decades of industrial growth. Biotechnology, environmental monitoring, agricultural technology, bio-inspired engineering, robotics, and space technology serve different markets, yet all may draw upon foundational capabilities in optics, sensors, materials science, precision manufacturing, data processing, and artificial intelligence.
+
+For international companies and entrepreneurs, Taiwan can therefore be understood not merely as a critical component of the semiconductor supply chain, but as a technological platform capable of supporting a much broader range of emerging industries.
+
+An overseas biotechnology company may possess advanced biological technologies and established distribution channels but require expertise in precision manufacturing or sensing equipment. A Taiwanese science-based startup may possess promising technology but need access to international customers and industry networks. International companies can also establish R&D teams in Taiwan, creating competitive career opportunities that allow people from diverse disciplines to develop their own expertise while building new technological and commercial advantages for their employers.
+
+Of course, insufficient investment does not automatically signal commercial potential, and industries outside semiconductors are not inherently blue oceans. The opportunity lies in identifying areas with genuine market demand and growth potential, then combining complementary resources across economies to reduce barriers to development.
+
+What Taiwan could benefit from is not simply more money, but more diverse forms of capital, industry expertise, commercialization capabilities, and global market access. International companies and investors, in turn, can draw upon Taiwan’s established scientific and manufacturing capabilities to pursue new commercial opportunities.
+
+This is more than an international exchange of resources. It is an opportunity to build new industries together.
+
+#### How can success generate further success?
+
+I do not believe TSMC should be held responsible for these developments. On the contrary, the capital, talent, and technological capabilities accumulated through TSMC and the broader semiconductor industry may constitute the most valuable foundation for Taiwan’s next generation of industries.
+
+For Taiwan, the challenge is to continue benefiting from established strengths while preserving the capacity to explore the unknown. For international investors and companies, the opportunity lies in recognizing underutilized capabilities and unrealized industrial potential within an already successful economy. These objectives can reinforce one another through international collaboration, offering valuable lessons for other countries pursuing industrial success.
+
+TSMC has already demonstrated that Taiwan can build a world-class industry. The next question is whether Taiwan and the rest of the world can build upon the resources generated by that success to create many other forms of success.
+
+Taiwan can be more than a cornerstone of the world’s existing technology industries. It can also be a starting point for discovering the industries of the future.
+
+Note: Currency conversions throughout this post are based on an approximate exchange rate of US$1 = NT$32. Observations regarding entrepreneurial environments and investment culture are drawn primarily from personal experiences and conversations and are not intended to characterize all investment institutions or companies.
+
+#### Further Reading
+
+- Financial Stability Report, May 2025 (in Chinese) (Central Bank of the Republic of China (Taiwan) · 2025): https://www.cbc.gov.tw/tw/cp-899-182554-5fef0-1.html
+
+- Earnings and productivity statistics releases (in Chinese) (Directorate-General of Budget, Accounting and Statistics · 2026): https://www.stat.gov.tw/News.aspx?n=2724&sms=10980
 
 ### Will AI Destroy Humanity?
 

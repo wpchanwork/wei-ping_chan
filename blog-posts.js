@@ -13,6 +13,22 @@
 
 window.BLOG_POSTS = [
   {
+    slug: 'when-success-becomes-a-constraint',
+    url: 'blog/when-success-becomes-a-constraint.html',
+    date: '2026-12-01',
+    cover: 'imgs/web/blog-taiwan-semiconductor-cover.jpg',
+    coverPosition: '70% 40%',
+    tags: ['Taiwan', 'Industry', 'Education'],
+    title: {
+      en: 'When Success Becomes a Constraint: What TSMC Reveals About Industrial Success and Global Opportunity',
+      zh: '當成功成為限制：從台積電看產業成功的悖論與全球機會'
+    },
+    excerpt: {
+      en: 'Taiwan’s semiconductor success created the capital, talent, and know-how to build new industries, yet it may also weaken the incentive to explore. For the rest of the world, that constraint could be an opportunity.',
+      zh: '半導體產業的成功，讓台灣累積了發展新產業所需的資本、人才與技術，卻也可能讓這些資源失去探索的誘因。對世界而言，這樣的限制也可能是一個機會。'
+    }
+  },
+  {
     slug: 'will-ai-destroy-humanity',
     url: 'blog/will-ai-destroy-humanity.html',
     date: '2026-10-08',
@@ -52,7 +68,9 @@ window.BLOG_TAG_ZH = {
   'AI': 'AI',
   'Research': '研究',
   'Society': '社會',
-  'Ethics': '倫理'
+  'Ethics': '倫理',
+  'Taiwan': '台灣',
+  'Industry': '產業'
 };
 
 /* Shared helpers ------------------------------------------------ */
