@@ -1,89 +1,264 @@
 {
- "_comment": "Site facts used by tools/build.py for <head> tags, JSON-LD, sitemap.xml and llms*.txt. Edit here, then run: python tools/build.py",
- "site": "https://wpchanwork.github.io/wei-ping_chan/",
- "name": "Wei-Ping Chan",
- "nameZh": "詹偉平",
- "email": "wpchanwork@gmail.com",
- "image": "imgs/web/1H8cfLe6etziZYxbMBJC6BO2zcjhKFwME.jpg",
- "pages": {
-  "index.html": {
-   "title": {"en": "Wei-Ping Chan 詹偉平 | Multispectral imaging, AI and natural digital twins", "zh": "詹偉平 Wei-Ping Chan｜多光譜影像、AI 與自然數位分身"},
-   "description": {"en": "Wei-Ping Chan (詹偉平): Founder & CEO of BioNarr, Co-founder of the SOS Foundation and Harvard OEB Associate. Multispectral imaging, computer vision and AI systems that digitize nature into natural digital twins.", "zh": "詹偉平（Wei-Ping Chan）：BioNarr 創辦人暨執行長、SOS基金會共同創辦人、哈佛大學 OEB 研究專員。以多光譜影像、電腦視覺與 AI 系統，把自然數位化成自然數位分身。"},
-   "image": "imgs/web/1H8cfLe6etziZYxbMBJC6BO2zcjhKFwME.jpg",
-   "type": "ProfilePage",
-   "priority": "1.0"
+  "_comment": "Site facts used by tools/build.py for <head> tags, JSON-LD, sitemap.xml and llms*.txt. Edit here, then run: python tools/build.py",
+  "site": "https://wpchanwork.github.io/wei-ping_chan/",
+  "name": "Wei-Ping Chan",
+  "nameZh": "詹偉平",
+  "email": "wpchanwork@gmail.com",
+  "image": "imgs/web/1H8cfLe6etziZYxbMBJC6BO2zcjhKFwME.jpg",
+  "pages": {
+    "index.html": {
+      "title": {
+        "en": "Wei-Ping Chan 詹偉平 | Multispectral imaging, AI and natural digital twins",
+        "zh": "詹偉平 Wei-Ping Chan｜多光譜影像、AI 與自然數位分身"
+      },
+      "description": {
+        "en": "Wei-Ping Chan (詹偉平): Founder & CEO of BioNarr, Co-founder of the SOS Foundation and Harvard OEB Associate. Multispectral imaging, computer vision and AI systems that digitize nature into natural digital twins.",
+        "zh": "詹偉平（Wei-Ping Chan）：BioNarr 創辦人暨執行長、SOS基金會共同創辦人、哈佛大學 OEB 研究專員。以多光譜影像、電腦視覺與 AI 系統，把自然數位化成自然數位分身。"
+      },
+      "image": "imgs/web/1H8cfLe6etziZYxbMBJC6BO2zcjhKFwME.jpg",
+      "type": "ProfilePage",
+      "priority": "1.0"
+    },
+    "about.html": {
+      "title": {
+        "en": "About me | Wei-Ping Chan 詹偉平",
+        "zh": "關於我 | 詹偉平 Wei-Ping Chan"
+      },
+      "description": {
+        "en": "About Wei-Ping Chan (詹偉平): Founder & CEO of BioNarr, Co-founder of the SOS Foundation and Harvard OEB Associate. Career, education, technical skills, datasets and photos from the field.",
+        "zh": "關於詹偉平（Wei-Ping Chan）：BioNarr 創辦人暨執行長、SOS基金會共同創辦人、哈佛大學 OEB 研究專員。經歷、學歷、技術能力、資料類型與野外照片。"
+      },
+      "image": "imgs/web/portrait-field.jpg",
+      "type": "AboutPage",
+      "priority": "0.9"
+    },
+    "projects.html": {
+      "title": {
+        "en": "Projects | Wei-Ping Chan 詹偉平",
+        "zh": "專案 | 詹偉平 Wei-Ping Chan"
+      },
+      "description": {
+        "en": "Projects by Wei-Ping Chan (詹偉平): BioNarr, SOS Foundation, earlier ventures and research on digitization, evolution and behavior, climate and interdisciplinary topics.",
+        "zh": "詹偉平（Wei-Ping Chan）的專案：BioNarr、SOS基金會、過去的創業，以及數位化、演化與行為、氣候與跨領域研究。"
+      },
+      "image": "imgs/web/multispectral-specimens.jpg",
+      "type": "CollectionPage",
+      "priority": "0.8"
+    },
+    "collaborators.html": {
+      "title": {
+        "en": "Collaborations | Wei-Ping Chan 詹偉平",
+        "zh": "合作 | 詹偉平 Wei-Ping Chan"
+      },
+      "description": {
+        "en": "Collaboration map of Wei-Ping Chan (詹偉平): mentors, co-authors and partners in ecology, evolution, entomology, conservation, botany, physics and sustainability, and where in the world they work.",
+        "zh": "詹偉平（Wei-Ping Chan）的合作地圖：生態、演化、昆蟲、保育、植物、物理與永續領域的導師、共同作者與夥伴，以及他們在世界各地的位置。"
+      },
+      "image": "imgs/web/madre-de-dios-canopy-2026.jpg",
+      "type": "CollectionPage",
+      "priority": "0.8"
+    },
+    "blog.html": {
+      "title": {
+        "en": "Blog | Wei-Ping Chan 詹偉平",
+        "zh": "部落格 | 詹偉平 Wei-Ping Chan"
+      },
+      "description": {
+        "en": "Field Notes: posts by Wei-Ping Chan (詹偉平) on research, learning and AI, in English and 中文.",
+        "zh": "田野筆記：詹偉平（Wei-Ping Chan）關於研究、學習與 AI 的文章，中英雙語。"
+      },
+      "image": "",
+      "type": "Blog",
+      "priority": "0.8"
+    }
   },
-  "about.html": {
-   "title": {"en": "About me | Wei-Ping Chan 詹偉平", "zh": "關於我 | 詹偉平 Wei-Ping Chan"},
-   "description": {"en": "About Wei-Ping Chan (詹偉平): Founder & CEO of BioNarr, Co-founder of the SOS Foundation and Harvard OEB Associate. Career, education, technical skills, datasets and photos from the field.", "zh": "關於詹偉平（Wei-Ping Chan）：BioNarr 創辦人暨執行長、SOS基金會共同創辦人、哈佛大學 OEB 研究專員。經歷、學歷、技術能力、資料類型與野外照片。"},
-   "image": "imgs/web/portrait-field.jpg",
-   "type": "AboutPage",
-   "priority": "0.9"
+  "person": {
+    "alternateName": [
+      "詹偉平",
+      "WP Chan",
+      "Wei Ping Chan"
+    ],
+    "jobTitle": [
+      "Founder & CEO, BioNarr",
+      "Co-founder, SOS Foundation",
+      "Associate, Department of Organismic and Evolutionary Biology, Harvard University"
+    ],
+    "description": "Wei-Ping Chan (詹偉平) is an exploratory data scientist and interdisciplinary researcher. He is the Founder & CEO of BioNarr, a Co-founder of the SOS Foundation (Sustainability of Sustainability Foundation, a 501(c)(3) public charity in Cambridge, MA) and an Associate in the Department of Organismic and Evolutionary Biology (OEB) at Harvard University, where he earned his PhD. He builds multispectral imaging, computer vision and AI systems that digitize nature into natural digital twins for biodiversity science and bioinspiration.",
+    "alumniOf": [
+      {
+        "name": "Harvard University",
+        "sameAs": "https://en.wikipedia.org/wiki/Harvard_University",
+        "description": "PhD, Organismic and Evolutionary Biology (2023)"
+      },
+      {
+        "name": "Taipei Medical University",
+        "description": "Postgraduate degree, Data Science and Management (2017)"
+      },
+      {
+        "name": "National Taiwan University",
+        "description": "MS and BS, Forestry and Resource Conservation (2011)"
+      }
+    ],
+    "award": [
+      "Kao Fellowship (2018)",
+      "Peirce Fellowship (2017)"
+    ],
+    "knowsAbout": [
+      "Bioinspiration",
+      "Biomimetics",
+      "Natural digital twins",
+      "Multispectral imaging",
+      "Hyperspectral imaging",
+      "Biodiversity digitization",
+      "Museum specimen digitization",
+      "Computer vision",
+      "Machine learning",
+      "Data science",
+      "Causal inference",
+      "Spatiotemporal analysis",
+      "Climate change ecology",
+      "Evolutionary biology",
+      "Lepidoptera",
+      "Insect flight"
+    ],
+    "sameAs": [
+      "https://www.linkedin.com/in/wei-ping-chan",
+      "https://github.com/wpchanwork",
+      "https://scholar.google.com/citations?user=4oeb2iEAAAAJ",
+      "https://www.instagram.com/_wpchan/"
+    ]
   },
-  "projects.html": {
-   "title": {"en": "Projects | Wei-Ping Chan 詹偉平", "zh": "專案 | 詹偉平 Wei-Ping Chan"},
-   "description": {"en": "Projects by Wei-Ping Chan (詹偉平): BioNarr, SOS Foundation, earlier ventures and research on digitization, evolution and behavior, climate and interdisciplinary topics.", "zh": "詹偉平（Wei-Ping Chan）的專案：BioNarr、SOS基金會、過去的創業，以及數位化、演化與行為、氣候與跨領域研究。"},
-   "image": "imgs/web/multispectral-specimens.jpg",
-   "type": "CollectionPage",
-   "priority": "0.8"
-  },
-  "collaborators.html": {
-   "title": {"en": "Collaborations | Wei-Ping Chan 詹偉平", "zh": "合作 | 詹偉平 Wei-Ping Chan"},
-   "description": {"en": "Collaboration map of Wei-Ping Chan (詹偉平): mentors, co-authors and partners in ecology, evolution, entomology, conservation, botany, physics and sustainability, and where in the world they work.", "zh": "詹偉平（Wei-Ping Chan）的合作地圖：生態、演化、昆蟲、保育、植物、物理與永續領域的導師、共同作者與夥伴，以及他們在世界各地的位置。"},
-   "image": "imgs/web/madre-de-dios-canopy-2026.jpg",
-   "type": "CollectionPage",
-   "priority": "0.8"
-  },
-  "blog.html": {
-   "title": {"en": "Blog | Wei-Ping Chan 詹偉平", "zh": "部落格 | 詹偉平 Wei-Ping Chan"},
-   "description": {"en": "Field Notes: posts by Wei-Ping Chan (詹偉平) on research, learning and AI, in English and 中文.", "zh": "田野筆記：詹偉平（Wei-Ping Chan）關於研究、學習與 AI 的文章，中英雙語。"},
-   "image": "",
-   "type": "Blog",
-   "priority": "0.8"
-  }
- },
- "person": {
-  "alternateName": ["詹偉平", "WP Chan", "Wei Ping Chan"],
-  "jobTitle": ["Founder & CEO, BioNarr", "Co-founder, SOS Foundation", "Associate, Department of Organismic and Evolutionary Biology, Harvard University"],
-  "description": "Wei-Ping Chan (詹偉平) is an exploratory data scientist and interdisciplinary researcher. He is the Founder & CEO of BioNarr, a Co-founder of the SOS Foundation (Sustainability of Sustainability Foundation, a 501(c)(3) public charity in Cambridge, MA) and an Associate in the Department of Organismic and Evolutionary Biology (OEB) at Harvard University, where he earned his PhD. He builds multispectral imaging, computer vision and AI systems that digitize nature into natural digital twins for biodiversity science and bioinspiration.",
-  "alumniOf": [
-   {"name": "Harvard University", "sameAs": "https://en.wikipedia.org/wiki/Harvard_University", "description": "PhD, Organismic and Evolutionary Biology (2023)"},
-   {"name": "Taipei Medical University", "description": "Postgraduate degree, Data Science and Management (2017)"},
-   {"name": "National Taiwan University", "description": "MS and BS, Forestry and Resource Conservation (2011)"}
+  "organizations": [
+    {
+      "id": "bionarr",
+      "type": "Organization",
+      "name": "BioNarr",
+      "foundingDate": "2026-05",
+      "role": "Founder & CEO",
+      "location": "Delaware, USA",
+      "description": "BioNarr builds portable, high-throughput systems that capture, digitize and sense nature across micro, organismal and landscape scales, on land and at sea, creating natural digital twins for biodiversity science and bioinspired design."
+    },
+    {
+      "id": "sos",
+      "type": "NGO",
+      "name": "Sustainability of Sustainability (SOS) Foundation",
+      "alternateName": [
+        "SOS Foundation",
+        "SOS基金會"
+      ],
+      "url": "https://www.sos-network.org/",
+      "foundingDate": "2025-12",
+      "role": "Co-founder",
+      "nonprofitStatus": "Nonprofit501c3",
+      "location": "Cambridge, MA, USA",
+      "description": "A 501(c)(3) public charity in Cambridge, MA: an interdisciplinary nonprofit integrating science, art and digital innovation so that sustainability can persist and scale."
+    },
+    {
+      "id": "harvard-oeb",
+      "type": "Organization",
+      "name": "Department of Organismic and Evolutionary Biology, Harvard University",
+      "url": "https://oeb.harvard.edu/",
+      "role": "Associate",
+      "parent": {
+        "name": "Harvard University",
+        "sameAs": "https://en.wikipedia.org/wiki/Harvard_University"
+      }
+    }
   ],
-  "award": ["Kao Fellowship (2018)", "Peirce Fellowship (2017)"],
-  "knowsAbout": ["Bioinspiration", "Biomimetics", "Natural digital twins", "Multispectral imaging", "Hyperspectral imaging", "Biodiversity digitization", "Museum specimen digitization", "Computer vision", "Machine learning", "Data science", "Causal inference", "Spatiotemporal analysis", "Climate change ecology", "Evolutionary biology", "Lepidoptera", "Insect flight"],
-  "sameAs": ["https://www.linkedin.com/in/wei-ping-chan", "https://github.com/wpchanwork", "https://scholar.google.com/citations?user=4oeb2iEAAAAJ", "https://www.instagram.com/_wpchan/"]
- },
- "organizations": [
-  {"id": "bionarr", "type": "Organization", "name": "BioNarr", "foundingDate": "2026-05", "role": "Founder & CEO", "location": "Delaware, USA",
-   "description": "BioNarr builds portable, high-throughput systems that capture, digitize and sense nature across micro, organismal and landscape scales, on land and at sea, creating natural digital twins for biodiversity science and bioinspired design."},
-  {"id": "sos", "type": "NGO", "name": "Sustainability of Sustainability (SOS) Foundation", "alternateName": ["SOS Foundation", "SOS基金會"], "url": "https://www.sos-network.org/", "foundingDate": "2025-12", "role": "Co-founder",
-   "nonprofitStatus": "Nonprofit501c3", "location": "Cambridge, MA, USA",
-   "description": "A 501(c)(3) public charity in Cambridge, MA: an interdisciplinary nonprofit integrating science, art and digital innovation so that sustainability can persist and scale."},
-  {"id": "harvard-oeb", "type": "Organization", "name": "Department of Organismic and Evolutionary Biology, Harvard University", "url": "https://oeb.harvard.edu/", "role": "Associate",
-   "parent": {"name": "Harvard University", "sameAs": "https://en.wikipedia.org/wiki/Harvard_University"}}
- ],
- "publications": [
-  {"n": 1, "year": "2025", "title": "Historical behavioural data disentangle evolutionary and environmental drivers of recent declines in insect attraction to light", "authors": "WP Chan et al.", "journal": "Proceedings of the Royal Society B", "citation": "Proc. R. Soc. B 292: 20252319", "url": "https://doi.org/10.1098/rspb.2025.2319"},
-  {"n": 2, "year": "2025", "title": "The Salient Aroma Hypothesis: Host plant specialization is linked with plant volatile availability in Lepidoptera", "authors": "PA Lin, WP Chan (co-first) et al.", "journal": "Proceedings of the Royal Society B", "citation": "Proc. R. Soc. B 292: 20242426", "url": "https://doi.org/10.1098/rspb.2024.2426"},
-  {"n": 3, "year": "2024", "title": "Climate velocities and species tracking in global mountain regions", "authors": "WP Chan et al.", "journal": "Nature", "citation": "Nature 629, 114–120", "url": "https://doi.org/10.1038/s41586-024-07264-9"},
-  {"n": 4, "year": "2023", "title": "One in five butterfly species sold online across borders", "authors": "Z Wang, WP Chan (co-first) et al.", "journal": "Biological Conservation", "citation": "Biological Conservation 283: 110092", "url": "https://www.sciencedirect.com/science/article/pii/S0006320723001933"},
-  {"n": 5, "year": "2022", "title": "A high throughput multispectral imaging system for museum specimens", "authors": "WP Chan et al.", "journal": "Communications Biology", "citation": "Communications Biology 5(1), 1318", "url": "https://doi.org/10.1038/s42003-022-04282-z"},
-  {"n": 6, "year": "2016", "title": "Seasonal and daily climate variation have opposite effects on species elevational range size", "authors": "WP Chan et al.", "journal": "Science", "citation": "Science 351, 1437–1439", "url": "https://doi.org/10.1126/science.aab4119"}
- ],
- "scholar": "https://scholar.google.com/citations?user=4oeb2iEAAAAJ",
- "videos": [
-  {"id": "qbZAigQ1pSA", "name": "Why Nature Needs Better Data Infrastructure", "nameZh": "為什麼自然需要更好的資料基礎建設", "description": "A one-minute film on why nature needs better data infrastructure. English, with English and 中文 captions.", "contentUrl": "assets/video/intro-720.mp4", "thumbnail": "assets/video/intro-poster.jpg", "duration": "PT60S", "inLanguage": "en", "page": "index.html"},
-  {"id": "KIPXeXCH_yo", "name": "When Green Meets Blue: The Hidden Trade-offs of Saving Our Planet", "nameZh": "當綠遇見藍：拯救地球背後的隱藏取捨", "description": "Film, new project. English.", "thumbnail": "assets/video/green-blue-poster.jpg", "inLanguage": "en", "page": "index.html"},
-  {"id": "kWCWdwaD0Ts", "name": "What Sustainability Means to Different People | SOS Nature Salon Boston Interviews", "description": "Completed interview series. English.", "inLanguage": "en", "page": "index.html"}
- ],
- "redirects": {
-  "es/index.html": "index.html",
-  "es/projects.html": "projects.html",
-  "es/collaborators.html": "collaborators.html",
-  "colleberators.html": "collaborators.html",
-  "home.html": "index.html",
-  "illustrations.html": "index.html"
- }
+  "publications": [
+    {
+      "n": 1,
+      "year": "2025",
+      "title": "Historical behavioural data disentangle evolutionary and environmental drivers of recent declines in insect attraction to light",
+      "authors": "WP Chan et al.",
+      "journal": "Proceedings of the Royal Society B",
+      "citation": "Proc. R. Soc. B 292: 20252319",
+      "url": "https://doi.org/10.1098/rspb.2025.2319"
+    },
+    {
+      "n": 2,
+      "year": "2025",
+      "title": "The Salient Aroma Hypothesis: Host plant specialization is linked with plant volatile availability in Lepidoptera",
+      "authors": "PA Lin, WP Chan (co-first) et al.",
+      "journal": "Proceedings of the Royal Society B",
+      "citation": "Proc. R. Soc. B 292: 20242426",
+      "url": "https://doi.org/10.1098/rspb.2024.2426"
+    },
+    {
+      "n": 3,
+      "year": "2024",
+      "title": "Climate velocities and species tracking in global mountain regions",
+      "authors": "WP Chan et al.",
+      "journal": "Nature",
+      "citation": "Nature 629, 114–120",
+      "url": "https://doi.org/10.1038/s41586-024-07264-9"
+    },
+    {
+      "n": 4,
+      "year": "2023",
+      "title": "One in five butterfly species sold online across borders",
+      "authors": "Z Wang, WP Chan (co-first) et al.",
+      "journal": "Biological Conservation",
+      "citation": "Biological Conservation 283: 110092",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0006320723001933"
+    },
+    {
+      "n": 5,
+      "year": "2022",
+      "title": "A high throughput multispectral imaging system for museum specimens",
+      "authors": "WP Chan et al.",
+      "journal": "Communications Biology",
+      "citation": "Communications Biology 5(1), 1318",
+      "url": "https://doi.org/10.1038/s42003-022-04282-z"
+    },
+    {
+      "n": 6,
+      "year": "2016",
+      "title": "Seasonal and daily climate variation have opposite effects on species elevational range size",
+      "authors": "WP Chan et al.",
+      "journal": "Science",
+      "citation": "Science 351, 1437–1439",
+      "url": "https://doi.org/10.1126/science.aab4119"
+    }
+  ],
+  "scholar": "https://scholar.google.com/citations?user=4oeb2iEAAAAJ",
+  "videos": [
+    {
+      "id": "qbZAigQ1pSA",
+      "name": "Why Nature Needs Better Data Infrastructure",
+      "nameZh": "為什麼自然需要更好的資料基礎建設",
+      "description": "A one-minute film on why nature needs better data infrastructure. English, with English and 中文 captions.",
+      "contentUrl": "assets/video/intro-720.mp4",
+      "thumbnail": "assets/video/intro-poster.jpg",
+      "duration": "PT60S",
+      "inLanguage": "en",
+      "page": "index.html"
+    },
+    {
+      "id": "KIPXeXCH_yo",
+      "name": "When Green Meets Blue: The Hidden Trade-offs of Saving Our Planet",
+      "nameZh": "當綠遇見藍：拯救地球背後的隱藏取捨",
+      "description": "Film, new project. English.",
+      "thumbnail": "assets/video/green-blue-poster.jpg",
+      "inLanguage": "en",
+      "page": "index.html"
+    },
+    {
+      "id": "kWCWdwaD0Ts",
+      "name": "What Sustainability Means to Different People | SOS Nature Salon Boston Interviews",
+      "description": "Completed interview series. English.",
+      "inLanguage": "en",
+      "page": "index.html"
+    }
+  ],
+  "redirects": {
+    "es/index.html": "index.html",
+    "es/projects.html": "projects.html",
+    "es/collaborators.html": "collaborators.html",
+    "colleberators.html": "collaborators.html",
+    "home.html": "index.html",
+    "illustrations.html": "index.html",
+    "main.html": "index.html",
+    "splash.html": "index.html"
+  }
 }

@@ -89,6 +89,8 @@ image alt text), and the full text of every post in both languages. JavaScript o
 
 ## 6. Checklist after a change
 
+- Old URLs: `data/permanent-urls.txt` must still all resolve (the build checks it). Never change a blog slug; redirect instead of deleting.
+
 1. `python tools/build.py` → `OK, all checks passed.` (`--check` in CI-like use).
 2. View source of the changed page (not the rendered page) and find the new text.
 3. Structured data: https://search.google.com/test/rich-results and https://validator.schema.org/

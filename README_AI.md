@@ -10,14 +10,26 @@ colour, image and video rules. Humans: see `README.md`. Search details: `SEO.md`
    linked source. Never invent numbers, dates, names, places, species, affiliations, quotes or
    captions. If a fact is missing, leave the field out and ask.
 2. **Edit sources, never generated output.** Never hand-edit `zh/`, the redirect stubs
-   (`es/*.html`, `home.html`, `colleberators.html`, `illustrations.html`), `sitemap.xml`,
+   (`es/*.html`, `home.html`, `main.html`, `splash.html`, `colleberators.html`, `illustrations.html`), `sitemap.xml`,
    `llms.txt`, `llms-full.txt`, or anything between `<!-- build:NAME -->` and
    `<!-- /build:NAME -->`. The build overwrites them.
 3. **Always finish with** `python tools/build.py`. It must end with `OK, all checks passed.`
    Then run the self-check in section 7.
 4. **Never lose files.** Do not delete; if something must go, move it into `_archive/` (gitignored)
    and say so. Do not touch `.git/`. Do not commit or push unless Ping asks.
+   In a sandbox that cannot delete files (e.g. Cowork), plain `git status` leaves a stale
+   `.git/index.lock` that blocks Ping's next commit: use `git --no-optional-locks status` /
+   `git --no-optional-locks diff` only, and never run git commands that write to `.git/`.
 5. Standard library Python only; no frameworks, no npm, no external JS libraries.
+6. **Old addresses must keep working, forever.** Every URL this site has ever published (pages,
+   blog posts, `zh/` copies, old Spanish and legacy pages) is listed in `data/permanent-urls.txt`.
+   Never remove a line from it. You may never rename, move or delete a published page or blog post
+   without keeping its old address alive: either keep the file at the same path, or add
+   `"old/path.html": "new/path.html"` to `redirects` in `data/site.json` (the build writes a redirect
+   stub). Blog post slugs (`blog/<slug>.html`) never change, even if the title changes. Query
+   strings that were shared (`?lang=zh`, `?theme=`) must keep working. A redesign must keep all of
+   these paths. The build adds new pages to the list automatically and fails if any listed URL
+   no longer resolves.
 
 ## 1. Add a talk
 

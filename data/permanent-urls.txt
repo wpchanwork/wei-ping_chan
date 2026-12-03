@@ -1,0 +1,28 @@
+# Permanent URLs: every address this site has ever published (relative to https://wpchanwork.github.io/wei-ping_chan/).
+# RULE: never remove a line. Every URL here must keep working forever: either the page itself exists,
+# or data/site.json "redirects" sends it to its new home. tools/build.py fails if any of these is missing.
+# When you publish a new page or blog post, the build adds its URL here automatically.
+about.html
+blog.html
+blog/what-if-research-and-learning-no-longer-revolve-around-universities.html
+blog/when-success-becomes-a-constraint.html
+blog/will-ai-destroy-humanity.html
+collaborators.html
+colleberators.html
+es/collaborators.html
+es/index.html
+es/projects.html
+home.html
+illustrations.html
+index.html
+main.html
+projects.html
+splash.html
+zh/about.html
+zh/blog.html
+zh/blog/what-if-research-and-learning-no-longer-revolve-around-universities.html
+zh/blog/when-success-becomes-a-constraint.html
+zh/blog/will-ai-destroy-humanity.html
+zh/collaborators.html
+zh/index.html
+zh/projects.html

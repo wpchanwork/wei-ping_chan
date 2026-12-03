@@ -906,6 +906,19 @@ def main():
         problems.append(f'sitemap.xml does not parse: {e}')
     if 'Sitemap: ' + SITE + 'sitemap.xml' not in read('robots.txt'):
         problems.append('robots.txt: no Sitemap line')
+    # permanent URLs: every address ever published must keep working (page or redirect stub)
+    perm_path = ROOT / 'data' / 'permanent-urls.txt'
+    perm = [l.strip() for l in perm_path.read_text(encoding='utf-8').splitlines() if l.strip() and not l.startswith('#')]
+    current = PAGES + ['zh/' + p for p in PAGES] + [p['url'] for p in POSTS] + ['zh/' + p['url'] for p in POSTS]
+    new_urls = [u for u in current if u not in perm]
+    if new_urls and not CHECK_ONLY:
+        with perm_path.open('a', encoding='utf-8') as f:
+            f.write(''.join(u + '\n' for u in new_urls))
+        written.append('data/permanent-urls.txt')
+    for u in perm:
+        target = u if u.endswith('.html') else (u.rstrip('/') + '/index.html' if u else 'index.html')
+        if not (ROOT / target).exists():
+            problems.append(f'permanent URL {u!r} no longer works: keep the page or add it to data/site.json "redirects"')
     check_data()
     check_sizes()
     stale = [w for w in re.findall(r'17,000|17000|\b1427\b|6\+ countries|50\+ years|founding director|Founding Director|sos-commons', read('llms.txt') + read('llms-full.txt'))]

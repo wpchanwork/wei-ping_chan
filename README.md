@@ -66,6 +66,15 @@ and `sitemap.xml` `lastmod` equal its publish `date` until you set `updated: 'YY
 build changes), then run the build. Check in a private window
 (Pages lets browsers cache for up to 10 minutes).
 
+## Permanent addresses
+
+Links people have shared must never break. `data/permanent-urls.txt` lists every address the site has
+ever published (all pages, every blog post, the `zh/` copies, old Spanish and legacy pages). Lines are
+never removed. If a page moves or a design changes, keep the old path or add a redirect in
+`data/site.json` → `redirects`; blog post addresses (`blog/<slug>.html`, also with `?lang=zh`) never
+change. `python tools/build.py` adds newly published pages to the list and fails if any listed address
+no longer works.
+
 ## Palettes: Night and Day
 
 Two palettes, chosen with the "Palette / 配色" button at the bottom left of every page:
