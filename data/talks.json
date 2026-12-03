@@ -1,0 +1,421 @@
+[
+ {
+  "id": "talk-ecotone-2026",
+  "title": {
+   "en": "Repeating a 50-Year-Old Experiment: How Light at Night Affects Moths’ Attraction to Light",
+   "zh": "再現 50 年前的實驗，​夜間光源​對蛾類​趨光性的影響"
+  },
+  "event": {
+   "en": "Ecotone 兼容並續 Vol. 01 · Sustainable Urbanization? Rewilding? · Talk 2",
+   "zh": "Ecotone｜兼容並續 Vol. 01・城市與自然，如何共享同一片土地・第 2 講"
+  },
+  "eventLink": {
+   "en": "https://sustainable-ecotone.vercel.app/en/events/sustainable-urbanization-rewilding-2026",
+   "zh": "https://sustainable-ecotone.vercel.app/events/sustainable-urbanization-rewilding-2026"
+  },
+  "date": "2026-11-16",
+  "sessions": [
+   {
+    "date": "2026-11-16",
+    "time": "18:30–21:00",
+    "place": {
+     "en": "NTU Gongguan campus",
+     "zh": "臺大公館校區"
+    }
+   },
+   {
+    "date": "2026-11-17",
+    "time": "13:30–16:30",
+    "place": {
+     "en": "NYCU Hsinchu campus",
+     "zh": "陽明交大新竹校區"
+    }
+   }
+  ],
+  "lang": "mix",
+  "video": "https://youtu.be/Efm3Bb0Nysc",
+  "videoTitle": "Ecotone-v01_Sustainable Urbanization? Rewilding? 城市與自然，如何共享同一片土地",
+  "eventShot": {
+   "src": "imgs/web/ecotone-vol01-en.jpg",
+   "alt": {
+    "en": "Screenshot of the Ecotone Vol. 01 event page: Sustainable Urbanization? Rewilding?",
+    "zh": "Ecotone Vol. 01 活動網頁截圖：城市與自然，如何共享同一片土地"
+   },
+   "wh": [
+    1440,
+    900
+   ]
+  },
+  "photos": [
+   {
+    "src": "imgs/web/talk-ecotone-2026-1.jpg",
+    "wh": [
+     1600,
+     1066
+    ],
+    "cap": {
+     "en": "Ecotone Vol. 01, NTU | 2026 (1 of 2)",
+     "zh": "Ecotone Vol. 01，臺大｜2026（1/2）"
+    },
+    "alt": {
+     "en": "Wei-Ping Chan speaking in front of the slides, Ecotone Vol. 01, NTU, 2026",
+     "zh": "詹偉平在投影片前演講，Ecotone Vol. 01，臺大，2026"
+    }
+   },
+   {
+    "src": "imgs/web/talk-ecotone-2026-2.jpg",
+    "wh": [
+     1600,
+     1066
+    ],
+    "cap": {
+     "en": "Ecotone Vol. 01, NTU | 2026 (2 of 2)",
+     "zh": "Ecotone Vol. 01，臺大｜2026（2/2）"
+    },
+    "alt": {
+     "en": "Speakers and audience in conversation, Ecotone Vol. 01, NTU, 2026",
+     "zh": "講者與聽眾交流，Ecotone Vol. 01，臺大，2026"
+    }
+   }
+  ]
+ },
+ {
+  "id": "talk-env-edu-2026",
+  "title": {
+   "en": "Observing Nature: Exploring Life, the Environment and the Future",
+   "zh": "觀察自然：探索生命、環境與未來"
+  },
+  "original": "zh",
+  "event": {
+   "en": "2026 to 2027 Environmental Education Lecture, HSNU (National Taiwan Normal University Affiliated Senior High School)",
+   "zh": "115 學年度環境教育講座｜師大附中"
+  },
+  "date": "2026-11-04",
+  "time": "14:00–16:00",
+  "lang": "zh",
+  "poster": "imgs/web/talk-hs-env-2026-poster.jpg",
+  "posterWh": [
+   1200,
+   675
+  ],
+  "posterRatio": "16 / 9",
+  "posterAlt": {
+   "en": "Poster for the Environmental Education Lecture, November 4, 2026",
+   "zh": "環境教育講座海報，2026 年 11 月 4 日"
+  },
+  "photos": [
+   {
+    "src": "imgs/web/talk-hs-env-2026-1.jpg",
+    "cap": {
+     "en": "HSNU | 2026 (1 of 2)",
+     "zh": "師大附中｜2026（1/2）"
+    },
+    "wh": [
+     1327,
+     675
+    ]
+   },
+   {
+    "src": "imgs/web/talk-hs-env-2026-2.jpg",
+    "cap": {
+     "en": "HSNU | 2026 (2 of 2)",
+     "zh": "師大附中｜2026（2/2）"
+    },
+    "wh": [
+     1400,
+     625
+    ]
+   }
+  ]
+ },
+ {
+  "id": "talk-nsysu-2026",
+  "title": {
+   "en": "From Butterfly Forests to the Code of the Universe: Why Should Curiosity Have Boundaries?",
+   "zh": "從蝴蝶森林​到宇宙原始碼：​誰說好奇心​要分科系？"
+  },
+  "original": "zh",
+  "event": {
+   "en": "National Sun Yat-sen University, Kaohsiung",
+   "zh": "國立中山大學，高雄"
+  },
+  "date": "2026-10-30",
+  "lang": "mix",
+  "video": "https://youtu.be/F52XOctMNZQ",
+  "slide": {
+   "src": "imgs/web/talk-nsysu-2026-title.jpg",
+   "wh": [
+    990,
+    700
+   ],
+   "alt": {
+    "en": "Title slide “From Butterfly Forests to the Code of the Universe: Why Should Curiosity Have Boundaries?”, Wei-Ping Chan",
+    "zh": "標題投影片「從蝴蝶森林到宇宙原始碼：誰說好奇心要分科系？」，詹偉平"
+   }
+  },
+  "photos": [
+   {
+    "src": "imgs/web/talk-nsysu-2026-1.jpg",
+    "wh": [
+     1400,
+     1050
+    ],
+    "cap": {
+     "en": "National Sun Yat-sen University | 2026 (1 of 3)",
+     "zh": "國立中山大學｜2026（1/3）"
+    },
+    "alt": {
+     "en": "Wei-Ping Chan speaking in front of the title slide, National Sun Yat-sen University, 2026",
+     "zh": "詹偉平在標題投影片前演講，國立中山大學，2026"
+    }
+   },
+   {
+    "src": "imgs/web/talk-nsysu-2026-2.jpg",
+    "wh": [
+     1400,
+     1050
+    ],
+    "cap": {
+     "en": "National Sun Yat-sen University | 2026 (2 of 3)",
+     "zh": "國立中山大學｜2026（2/3）"
+    },
+    "alt": {
+     "en": "Wei-Ping Chan speaking next to the slide “The Horowitz Andreessen Academy”, National Sun Yat-sen University, 2026",
+     "zh": "詹偉平演講，投影片為「The Horowitz Andreessen Academy」，國立中山大學，2026"
+    }
+   },
+   {
+    "src": "imgs/web/talk-nsysu-2026-3.jpg",
+    "wh": [
+     1400,
+     1050
+    ],
+    "cap": {
+     "en": "National Sun Yat-sen University | 2026 (3 of 3)",
+     "zh": "國立中山大學｜2026（3/3）"
+    },
+    "alt": {
+     "en": "Three people in front of the screen after the talk, National Sun Yat-sen University, 2026",
+     "zh": "三人在投影幕前合影，國立中山大學，2026"
+    }
+   }
+  ]
+ },
+ {
+  "id": "talk-harvard-table-2026",
+  "title": {
+   "en": "Taiwan’s Next Opportunity in Manufacturing: Nature Databases as an Innovation Engine for Bioinspired Technology",
+   "zh": "臺灣製造的下一個機會：自然資料庫​作為仿生科技的​創新引擎"
+  },
+  "original": "zh",
+  "event": {
+   "en": "Harvard Table, Harvard Club of the Republic of China · Saguhan Tea House, Taipei",
+   "zh": "Harvard Table｜中華民國哈佛大學校友會・三口半茶館，臺北"
+  },
+  "date": "2026-10-07",
+  "lang": "zh",
+  "video": "https://youtu.be/L9nuXZJBTzE",
+  "poster": "imgs/web/talk-harvard-table-2026-poster.jpg",
+  "posterWh": [
+   1000,
+   986
+  ],
+  "posterAlt": {
+   "en": "Poster for the Harvard Table talk, October 7, 2026, Saguhan Tea House, Taipei",
+   "zh": "Harvard Table 演講海報，2026年10月7日，臺北三口半茶館"
+  },
+  "photos": [
+   {
+    "src": "imgs/web/talk-harvard-table-2026-1.jpg",
+    "cap": {
+     "en": "Harvard Table, Saguhan Tea House, Taipei | 2026 (1 of 2)",
+     "zh": "Harvard Table，臺北三口半茶館｜2026（1/2）"
+    },
+    "wh": [
+     1600,
+     900
+    ]
+   },
+   {
+    "src": "imgs/web/talk-harvard-table-2026-2.jpg",
+    "cap": {
+     "en": "Harvard Table, Saguhan Tea House, Taipei | 2026 (2 of 2)",
+     "zh": "Harvard Table，臺北三口半茶館｜2026（2/2）"
+    },
+    "wh": [
+     1600,
+     900
+    ]
+   }
+  ]
+ },
+ {
+  "id": "talk-mcz-2026",
+  "title": {
+   "en": "Planning for the Future of Biodiversity Digitization",
+   "zh": "規劃生物多樣性數位化的未來"
+  },
+  "event": {
+   "en": "iDigBio · MCZ Team Talk",
+   "zh": "iDigBio｜MCZ 團隊演講"
+  },
+  "date": "2026-04-09",
+  "tag": "team",
+  "lang": "en",
+  "speakers": [
+   "Breda Zimkus",
+   "Jon Woodward",
+   "Richard A. Rabideau Childers",
+   "Wei-Ping Chan"
+  ],
+  "speakersAffil": {
+   "en": "Museum of Comparative Zoology, Harvard University",
+   "zh": "哈佛大學比較動物學博物館"
+  },
+  "video": "https://youtu.be/CfP06qyFheU",
+  "clips": [
+   {
+    "id": "https://youtu.be/hBzUoz5cXuk",
+    "label": {
+     "en": "Animation shown in the talk",
+     "zh": "演講中播放的動畫"
+    }
+   }
+  ],
+  "poster": "imgs/web/talk-mcz-poster.jpg",
+  "posterWh": [
+   731,
+   767
+  ],
+  "posterAlt": {
+   "en": "Poster for the talk Planning for the Future of Biodiversity Digitization",
+   "zh": "「規劃生物多樣性數位化的未來」演講海報"
+  }
+ },
+ {
+  "id": "talk-tzuchi-2025",
+  "title": {
+   "en": "Seeing the World from a Room Without Windows",
+   "zh": "從沒有窗的房間看見世界｜在博物館的地下室，我把歷史拼成了未來藍圖"
+  },
+  "original": "zh",
+  "event": {
+   "en": "Tzu Chi Foundation, Cambridge",
+   "zh": "慈濟基金會，美國劍橋"
+  },
+  "date": "2025-08",
+  "tag": "public",
+  "lang": "zh",
+  "video": "https://youtu.be/fUI6w0EqrtU",
+  "poster": "imgs/web/talk-tzuchi-poster.jpg",
+  "posterWh": [
+   800,
+   1072
+  ],
+  "posterAlt": {
+   "en": "Poster for the talk Seeing the World from a Room Without Windows",
+   "zh": "「從沒有窗的房間看見世界」演講海報"
+  },
+  "photos": [
+   {
+    "src": "imgs/web/talk-tzuchi-2025-1.jpg",
+    "wh": [
+     1400,
+     1050
+    ],
+    "cap": {
+     "en": "Tzu Chi Foundation, Cambridge | 2025 (1 of 3)",
+     "zh": "慈濟基金會，美國劍橋｜2025（1/3）"
+    },
+    "alt": {
+     "en": "Circle discussion with the audience, Tzu Chi Foundation, Cambridge, 2025",
+     "zh": "與聽眾圍坐討論，慈濟基金會，美國劍橋，2025"
+    }
+   },
+   {
+    "src": "imgs/web/talk-tzuchi-2025-2.jpg",
+    "wh": [
+     1400,
+     1050
+    ],
+    "cap": {
+     "en": "Tzu Chi Foundation, Cambridge | 2025 (2 of 3)",
+     "zh": "慈濟基金會，美國劍橋｜2025（2/3）"
+    },
+    "alt": {
+     "en": "Wei-Ping Chan speaking next to a slide of a specimen table, Tzu Chi Foundation, Cambridge, 2025",
+     "zh": "詹偉平演講，投影片為標本桌，慈濟基金會，美國劍橋，2025"
+    }
+   },
+   {
+    "src": "imgs/web/talk-tzuchi-2025-3.jpg",
+    "wh": [
+     1400,
+     1050
+    ],
+    "cap": {
+     "en": "Tzu Chi Foundation, Cambridge | 2025 (3 of 3)",
+     "zh": "慈濟基金會，美國劍橋｜2025（3/3）"
+    },
+    "alt": {
+     "en": "Group photo after the talk, Tzu Chi Foundation, Cambridge, 2025",
+     "zh": "演講後的合照，慈濟基金會，美國劍橋，2025"
+    }
+   }
+  ]
+ },
+ {
+  "id": "talk-htsa-2025",
+  "title": {
+   "en": "Runaway: Global Climate Change and the Species Left Behind",
+   "zh": "全球氣候變遷｜Runaway"
+  },
+  "original": "zh",
+  "event": "HTSA × MIT-ROCSA 8×8 Talks",
+  "date": "2025-03",
+  "tag": "invited",
+  "lang": "zh",
+  "video": "https://youtu.be/T7soI3Sh3-M",
+  "poster": "imgs/web/talk-htsa-poster.jpg",
+  "posterWh": [
+   800,
+   1143
+  ],
+  "posterAlt": {
+   "en": "Poster for the talk Runaway: Global Climate Change and the Species Left Behind",
+   "zh": "「全球氣候變遷 Runaway」演講海報"
+  },
+  "photos": [
+   {
+    "src": "imgs/web/talk-htsa-2025-1.jpg",
+    "wh": [
+     1400,
+     1050
+    ],
+    "cap": {
+     "en": "HTSA × MIT-ROCSA 8×8 Talks | 2025 (1 of 2)",
+     "zh": "HTSA × MIT-ROCSA 8×8 Talks｜2025（1/2）"
+    },
+    "alt": {
+     "en": "Wei-Ping Chan speaking in front of a climate slide, HTSA × MIT-ROCSA 8×8 Talks, 2025",
+     "zh": "詹偉平在氣候主題投影片前演講，HTSA × MIT-ROCSA 8×8 Talks，2025"
+    }
+   },
+   {
+    "src": "imgs/web/talk-htsa-2025-2.jpg",
+    "wh": [
+     1400,
+     1050
+    ],
+    "cap": {
+     "en": "HTSA × MIT-ROCSA 8×8 Talks | 2025 (2 of 2)",
+     "zh": "HTSA × MIT-ROCSA 8×8 Talks｜2025（2/2）"
+    },
+    "alt": {
+     "en": "Title slide “全球氣候變遷 Run away” and the audience, HTSA × MIT-ROCSA 8×8 Talks, 2025",
+     "zh": "標題投影片「全球氣候變遷 Run away」與聽眾，HTSA × MIT-ROCSA 8×8 Talks，2025"
+    }
+   }
+  ]
+ }
+]

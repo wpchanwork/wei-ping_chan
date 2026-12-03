@@ -2,103 +2,130 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://wpchanwork.github.io/wei-ping_chan/index.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://wpchanwork.github.io/wei-ping_chan/index.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://wpchanwork.github.io/wei-ping_chan/zh/index.html"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://wpchanwork.github.io/wei-ping_chan/es/index.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://wpchanwork.github.io/wei-ping_chan/index.html"/>
   </url>
   <url>
     <loc>https://wpchanwork.github.io/wei-ping_chan/zh/index.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://wpchanwork.github.io/wei-ping_chan/index.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://wpchanwork.github.io/wei-ping_chan/zh/index.html"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://wpchanwork.github.io/wei-ping_chan/es/index.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://wpchanwork.github.io/wei-ping_chan/index.html"/>
   </url>
   <url>
-    <loc>https://wpchanwork.github.io/wei-ping_chan/es/index.html</loc>
-    <lastmod>2026-12-02</lastmod>
-    <priority>1.0</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://wpchanwork.github.io/wei-ping_chan/index.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://wpchanwork.github.io/wei-ping_chan/zh/index.html"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://wpchanwork.github.io/wei-ping_chan/es/index.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://wpchanwork.github.io/wei-ping_chan/index.html"/>
+    <loc>https://wpchanwork.github.io/wei-ping_chan/about.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wpchanwork.github.io/wei-ping_chan/about.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://wpchanwork.github.io/wei-ping_chan/zh/about.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wpchanwork.github.io/wei-ping_chan/about.html"/>
+  </url>
+  <url>
+    <loc>https://wpchanwork.github.io/wei-ping_chan/zh/about.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wpchanwork.github.io/wei-ping_chan/about.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://wpchanwork.github.io/wei-ping_chan/zh/about.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wpchanwork.github.io/wei-ping_chan/about.html"/>
   </url>
   <url>
     <loc>https://wpchanwork.github.io/wei-ping_chan/projects.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://wpchanwork.github.io/wei-ping_chan/projects.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://wpchanwork.github.io/wei-ping_chan/zh/projects.html"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://wpchanwork.github.io/wei-ping_chan/es/projects.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://wpchanwork.github.io/wei-ping_chan/projects.html"/>
   </url>
   <url>
     <loc>https://wpchanwork.github.io/wei-ping_chan/zh/projects.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://wpchanwork.github.io/wei-ping_chan/projects.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://wpchanwork.github.io/wei-ping_chan/zh/projects.html"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://wpchanwork.github.io/wei-ping_chan/es/projects.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://wpchanwork.github.io/wei-ping_chan/projects.html"/>
-  </url>
-  <url>
-    <loc>https://wpchanwork.github.io/wei-ping_chan/es/projects.html</loc>
-    <lastmod>2026-12-02</lastmod>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://wpchanwork.github.io/wei-ping_chan/projects.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://wpchanwork.github.io/wei-ping_chan/zh/projects.html"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://wpchanwork.github.io/wei-ping_chan/es/projects.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://wpchanwork.github.io/wei-ping_chan/projects.html"/>
   </url>
   <url>
     <loc>https://wpchanwork.github.io/wei-ping_chan/collaborators.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://wpchanwork.github.io/wei-ping_chan/collaborators.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://wpchanwork.github.io/wei-ping_chan/zh/collaborators.html"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://wpchanwork.github.io/wei-ping_chan/es/collaborators.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://wpchanwork.github.io/wei-ping_chan/collaborators.html"/>
   </url>
   <url>
     <loc>https://wpchanwork.github.io/wei-ping_chan/zh/collaborators.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://wpchanwork.github.io/wei-ping_chan/collaborators.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://wpchanwork.github.io/wei-ping_chan/zh/collaborators.html"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://wpchanwork.github.io/wei-ping_chan/es/collaborators.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://wpchanwork.github.io/wei-ping_chan/collaborators.html"/>
-  </url>
-  <url>
-    <loc>https://wpchanwork.github.io/wei-ping_chan/es/collaborators.html</loc>
-    <lastmod>2026-12-02</lastmod>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://wpchanwork.github.io/wei-ping_chan/collaborators.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://wpchanwork.github.io/wei-ping_chan/zh/collaborators.html"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://wpchanwork.github.io/wei-ping_chan/es/collaborators.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://wpchanwork.github.io/wei-ping_chan/collaborators.html"/>
   </url>
   <url>
     <loc>https://wpchanwork.github.io/wei-ping_chan/blog.html</loc>
-    <lastmod>2026-12-02</lastmod>
-    <priority>0.7</priority>
+    <lastmod>2026-12-03</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wpchanwork.github.io/wei-ping_chan/blog.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://wpchanwork.github.io/wei-ping_chan/zh/blog.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wpchanwork.github.io/wei-ping_chan/blog.html"/>
+  </url>
+  <url>
+    <loc>https://wpchanwork.github.io/wei-ping_chan/zh/blog.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wpchanwork.github.io/wei-ping_chan/blog.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://wpchanwork.github.io/wei-ping_chan/zh/blog.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wpchanwork.github.io/wei-ping_chan/blog.html"/>
   </url>
   <url>
     <loc>https://wpchanwork.github.io/wei-ping_chan/blog/when-success-becomes-a-constraint.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wpchanwork.github.io/wei-ping_chan/blog/when-success-becomes-a-constraint.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://wpchanwork.github.io/wei-ping_chan/zh/blog/when-success-becomes-a-constraint.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wpchanwork.github.io/wei-ping_chan/blog/when-success-becomes-a-constraint.html"/>
+  </url>
+  <url>
+    <loc>https://wpchanwork.github.io/wei-ping_chan/zh/blog/when-success-becomes-a-constraint.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wpchanwork.github.io/wei-ping_chan/blog/when-success-becomes-a-constraint.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://wpchanwork.github.io/wei-ping_chan/zh/blog/when-success-becomes-a-constraint.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wpchanwork.github.io/wei-ping_chan/blog/when-success-becomes-a-constraint.html"/>
   </url>
   <url>
     <loc>https://wpchanwork.github.io/wei-ping_chan/blog/will-ai-destroy-humanity.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wpchanwork.github.io/wei-ping_chan/blog/will-ai-destroy-humanity.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://wpchanwork.github.io/wei-ping_chan/zh/blog/will-ai-destroy-humanity.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wpchanwork.github.io/wei-ping_chan/blog/will-ai-destroy-humanity.html"/>
+  </url>
+  <url>
+    <loc>https://wpchanwork.github.io/wei-ping_chan/zh/blog/will-ai-destroy-humanity.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wpchanwork.github.io/wei-ping_chan/blog/will-ai-destroy-humanity.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://wpchanwork.github.io/wei-ping_chan/zh/blog/will-ai-destroy-humanity.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wpchanwork.github.io/wei-ping_chan/blog/will-ai-destroy-humanity.html"/>
   </url>
   <url>
     <loc>https://wpchanwork.github.io/wei-ping_chan/blog/what-if-research-and-learning-no-longer-revolve-around-universities.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wpchanwork.github.io/wei-ping_chan/blog/what-if-research-and-learning-no-longer-revolve-around-universities.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://wpchanwork.github.io/wei-ping_chan/zh/blog/what-if-research-and-learning-no-longer-revolve-around-universities.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wpchanwork.github.io/wei-ping_chan/blog/what-if-research-and-learning-no-longer-revolve-around-universities.html"/>
+  </url>
+  <url>
+    <loc>https://wpchanwork.github.io/wei-ping_chan/zh/blog/what-if-research-and-learning-no-longer-revolve-around-universities.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wpchanwork.github.io/wei-ping_chan/blog/what-if-research-and-learning-no-longer-revolve-around-universities.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://wpchanwork.github.io/wei-ping_chan/zh/blog/what-if-research-and-learning-no-longer-revolve-around-universities.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wpchanwork.github.io/wei-ping_chan/blog/what-if-research-and-learning-no-longer-revolve-around-universities.html"/>
   </url>
 </urlset>

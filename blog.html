@@ -1,178 +1,81 @@
 <!DOCTYPE html>
-<html lang="en" data-reading="en">
+<html data-title-zh="部落格 | 詹偉平 Wei-Ping Chan" lang="en" data-reading="en" data-theme="amber" class="no-js">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Blog | Wei-Ping Chan</title>
-  <meta name="description" content="Field Notes, the blog of Wei-Ping Chan (詹偉平), founder of BioNarr and Harvard-trained data scientist: posts on research, learning, AI and how knowledge is changing, in English and 中文." />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- build:head -->
+  <title>Blog | Wei-Ping Chan 詹偉平</title>
+  <meta name="description" content="Field Notes: posts by Wei-Ping Chan (詹偉平) on research, learning and AI, in English and 中文.">
   <link rel="canonical" href="https://wpchanwork.github.io/wei-ping_chan/blog.html">
-  <link rel="icon" href="favicon.ico" type="image/x-icon">
+  <link rel="alternate" hreflang="en" href="https://wpchanwork.github.io/wei-ping_chan/blog.html">
+  <link rel="alternate" hreflang="zh-Hant" href="https://wpchanwork.github.io/wei-ping_chan/zh/blog.html">
+  <link rel="alternate" hreflang="x-default" href="https://wpchanwork.github.io/wei-ping_chan/blog.html">
+  <link rel="icon" href="favicon.ico" sizes="any">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
-  <meta property="og:title" content="Blog | Wei-Ping Chan">
-  <meta property="og:site_name" content="Wei-Ping Chan">
-  <meta name="author" content="Wei-Ping Chan (詹偉平)">
-  <meta property="og:description" content="Field Notes, the blog of Wei-Ping Chan (詹偉平), founder of BioNarr and Harvard-trained data scientist: posts on research, learning, AI and how knowledge is changing, in English and 中文.">
-  <meta property="og:image" content="https://wpchanwork.github.io/wei-ping_chan/imgs/web/splash-bg.jpg">
-  <meta property="og:url" content="https://wpchanwork.github.io/wei-ping_chan/blog.html">
+  <meta name="author" content="Wei-Ping Chan">
   <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Wei-Ping Chan 詹偉平">
+  <meta property="og:title" content="Blog | Wei-Ping Chan 詹偉平">
+  <meta property="og:description" content="Field Notes: posts by Wei-Ping Chan (詹偉平) on research, learning and AI, in English and 中文.">
+  <meta property="og:url" content="https://wpchanwork.github.io/wei-ping_chan/blog.html">
+  <meta property="og:image" content="https://wpchanwork.github.io/wei-ping_chan/imgs/web/blog-taiwan-semiconductor-cover.jpg">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="zh_TW">
   <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Blog | Wei-Ping Chan 詹偉平">
+  <meta name="twitter:description" content="Field Notes: posts by Wei-Ping Chan (詹偉平) on research, learning and AI, in English and 中文.">
+  <meta name="twitter:image" content="https://wpchanwork.github.io/wei-ping_chan/imgs/web/blog-taiwan-semiconductor-cover.jpg">
+  <!-- /build:head -->
   <script>
-    (function () {
-      var l = new URLSearchParams(location.search).get('lang');
+    (function () {   /* reading language + palette before first paint (written by tools/build.py) */
+      var d = document.documentElement, q = new URLSearchParams(location.search), l = q.get('lang'), t = q.get('theme'), T = ['amber', 'paper'];
+      if (l !== 'en' && l !== 'zh') l = d.getAttribute('data-page-lang');
       if (l !== 'en' && l !== 'zh') { try { l = localStorage.getItem('wpc-blog-lang'); } catch (e) {} }
       if (l !== 'en' && l !== 'zh') l = 'en';
-      document.documentElement.setAttribute('data-reading', l);
+      if (t === 'night') t = 'amber'; else if (t === 'day') t = 'paper';
+      if (t && T.indexOf(t) < 0) t = 'amber';
+      if (T.indexOf(t) < 0) { try { t = localStorage.getItem('wpc-f-theme'); } catch (e) {} }
+      if (T.indexOf(t) < 0) t = 'amber';
+      d.setAttribute('data-reading', l); d.lang = l === 'zh' ? 'zh-Hant' : 'en'; d.setAttribute('data-theme', t);
+      d.classList.remove('no-js');
     })();
   </script>
-  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
-  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="holo.css">
-  <link rel="stylesheet" href="share.css">
-  <style>
-    :root {
-      --ease-out: cubic-bezier(.22,1,.36,1);
-      --accent-grad: linear-gradient(90deg, var(--c-teal), #14b8a6 45%, var(--c-amber));
-      --paper: #f7f4ee;
-      --rule: rgba(29,34,48,.12);
-      --f-zh-serif: 'Noto Serif TC', 'Songti TC', 'PMingLiU', serif;
-      --f-zh-sans: 'PingFang TC', 'Noto Sans TC', 'Microsoft JhengHei', sans-serif;
-    }
-    body { background: var(--paper); }
-    html[data-reading="en"] [data-lang="zh"],
-    html[data-reading="zh"] [data-lang="en"] { display: none !important; }
-
-    /* ---------- Hero ---------- */
-    .bl-hero { position: relative; overflow: hidden; background: var(--c-deep); color: #fff; }
-    .bl-hero::before { /* dotted specimen grid */
-      content: ''; position: absolute; inset: 0; pointer-events: none;
-      background-image: radial-gradient(rgba(255,255,255,.09) 1px, transparent 1.2px); background-size: 22px 22px;
-      -webkit-mask-image: radial-gradient(ellipse at 70% 40%, #000, transparent 70%); mask-image: radial-gradient(ellipse at 70% 40%, #000, transparent 70%);
-    }
-    .bl-glow { position: absolute; border-radius: 50%; filter: blur(60px); pointer-events: none; }
-    .bl-glow--a { width: 34rem; height: 34rem; left: -8rem; top: -12rem; background: rgba(13,148,136,.32); animation: drift 18s ease-in-out infinite alternate; }
-    .bl-glow--b { width: 26rem; height: 26rem; right: -6rem; bottom: -12rem; background: rgba(217,119,6,.2); animation: drift 22s ease-in-out infinite alternate-reverse; }
-    @keyframes drift { to { transform: translate(5rem, 3rem) scale(1.12); } }
-    .bl-hero-inner { position: relative; max-width: 72rem; margin: 0 auto; padding: 5.5rem 1.25rem 4.5rem; }
-    @media (min-width: 768px) { .bl-hero-inner { padding: 7.5rem 2rem 6rem; } }
-    .bl-kicker { font-family: var(--f-mono); font-size: .72rem; letter-spacing: .2em; text-transform: uppercase; color: #5eead4; }
-    .bl-title { margin-top: .9rem; font-size: clamp(3.2rem, 9vw, 7rem); line-height: .95; letter-spacing: -.03em; color: #fff; }
-    .bl-title:lang(zh) { font-family: var(--f-zh-serif); font-weight: 700; letter-spacing: .04em; line-height: 1.15; }
-    .bl-title .w { display: inline-block; opacity: 0; transform: translateY(.4em); filter: blur(8px); animation: word-in 1s var(--ease-out) forwards; animation-delay: calc(.15s + var(--i) * 90ms); }
-    @keyframes word-in { to { opacity: 1; transform: none; filter: none; } }
-    .bl-sub { margin-top: 1.5rem; max-width: 36rem; font-size: 1.1rem; line-height: 1.7; color: rgba(255,255,255,.66); }
-    .bl-sub:lang(zh), html[data-reading="zh"] .bl-sub { font-family: var(--f-zh-sans); letter-spacing: .03em; line-height: 1.9; }
-    .bl-hero-row { margin-top: 2.2rem; display: flex; flex-wrap: wrap; align-items: center; gap: 1.25rem; }
-    .bl-count { font-family: var(--f-mono); font-size: .72rem; letter-spacing: .14em; text-transform: uppercase; color: rgba(255,255,255,.45); }
-    .bl-line { position: absolute; left: 0; right: 0; bottom: 0; height: 3px; background: var(--accent-grad); transform-origin: 0 50%; transform: scaleX(0); animation: grow-x 1.6s var(--ease-out) .6s forwards; }
-    @keyframes grow-x { to { transform: scaleX(1); } }
-    .fade-up { opacity: 0; transform: translateY(14px); animation: fade-up .9s var(--ease-out) forwards; animation-delay: var(--d, 0s); }
-    @keyframes fade-up { to { opacity: 1; transform: none; } }
-
-    /* Language switch with sliding thumb */
-    .lang-toggle { position: relative; display: inline-grid; grid-template-columns: 1fr 1fr; padding: .25rem; border-radius: 9999px; background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.16); }
-    .lang-toggle::before { content: ''; position: absolute; top: .25rem; bottom: .25rem; left: .25rem; width: calc(50% - .25rem); border-radius: 9999px; background: var(--c-teal); box-shadow: 0 4px 14px -4px rgba(13,148,136,.8); transition: transform .45s var(--ease-out); }
-    html[data-reading="zh"] .lang-toggle::before { transform: translateX(100%); }
-    .lang-toggle button { position: relative; z-index: 1; border: 0; background: none; cursor: pointer; font: inherit; font-size: .75rem; font-weight: 600; min-width: 3.2rem; padding: .34rem .8rem; border-radius: 9999px; color: rgba(255,255,255,.6); transition: color .3s ease; }
-    .lang-toggle button[aria-pressed="true"], .lang-toggle button:hover { color: #fff; }
-
-    /* ---------- Filters ---------- */
-    .bl-filters { display: flex; flex-wrap: wrap; gap: .5rem; }
-    .filter-pill { position: relative; font: inherit; font-size: .8rem; font-weight: 500; padding: .45rem 1rem; border-radius: 9999px; cursor: pointer;
-      color: #5c5c6f; background: #fff; border: 1px solid var(--rule); transition: color .25s ease, background .25s ease, border-color .25s ease, transform .35s var(--ease-out); }
-    .filter-pill:hover { transform: translateY(-1px); border-color: rgba(13,148,136,.4); color: var(--c-teal); }
-    .filter-pill.active { background: var(--c-deep); border-color: var(--c-deep); color: #fff; }
-    .section-kicker { display: flex; align-items: center; gap: .9rem; font-family: var(--f-mono); font-size: .7rem; letter-spacing: .18em; text-transform: uppercase; color: #7b7686; }
-    .section-kicker::after { content: ''; flex: 1; height: 1px; background: var(--rule); }
-
-    /* ---------- Essay cards ---------- */
-    .essay-card { position: relative; display: flex; flex-direction: column; border-radius: 1.4rem; overflow: hidden; background: var(--c-deep); color: #fff;
-      box-shadow: 0 30px 60px -34px rgba(12,21,37,.75); transition: box-shadow .5s var(--ease-out); }
-    .essay-card:hover { box-shadow: 0 40px 80px -34px rgba(12,21,37,.85); }
-    .essay-card--feature { min-height: 26rem; }
-    @media (min-width: 900px) { .essay-card--feature { flex-direction: row; } }
-    .essay-cover { position: relative; overflow: hidden; min-height: 15rem; flex-shrink: 0; }
-    @media (min-width: 900px) { .essay-card--feature .essay-cover { width: 54%; } }
-    .essay-cover img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transform: scale(1.02); transition: transform 1.2s var(--ease-out); }
-    .essay-card:hover .essay-cover img { transform: scale(1.07); }
-    .essay-cover::after { content: ''; position: absolute; inset: 0; background: linear-gradient(90deg, transparent 60%, rgba(12,21,37,.55)); pointer-events: none; }
-    @media (max-width: 899px) { .essay-cover::after { background: linear-gradient(180deg, transparent 60%, rgba(12,21,37,.6)); } }
-    .essay-no { position: absolute; left: 1.1rem; top: 1rem; z-index: 5; font-family: var(--f-mono); font-size: .66rem; letter-spacing: .16em; color: #fff;
-      padding: .3rem .6rem; border: 1px solid rgba(255,255,255,.45); border-radius: .3rem; background: rgba(12,21,37,.35); -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); }
-    .essay-body { position: relative; z-index: 2; display: flex; flex-direction: column; padding: 1.6rem 1.6rem 1.7rem;
-      background: radial-gradient(circle at 100% 0%, rgba(13,148,136,.22), transparent 55%); }
-    @media (min-width: 900px) { .essay-card--feature .essay-body { flex: 1; padding: 2.4rem 2.5rem; } }
-    .essay-meta { display: flex; flex-wrap: wrap; align-items: center; gap: .45rem .8rem; font-family: var(--f-mono); font-size: .68rem; letter-spacing: .1em; text-transform: uppercase; color: rgba(255,255,255,.5); }
-    .essay-meta .tag { color: #5eead4; } .essay-meta .tag:nth-of-type(even) { color: #fbbf24; }
-    .essay-title { margin-top: .9rem; font-family: var(--f-display); font-size: 1.7rem; line-height: 1.15; color: #fff; }
-    .essay-card--feature .essay-title { font-size: clamp(1.9rem, 3vw, 2.5rem); }
-    .essay-title:lang(zh) { font-family: var(--f-zh-serif); font-weight: 700; line-height: 1.4; letter-spacing: .03em; }
-    .essay-title a { color: inherit; text-decoration: none; }
-    .essay-title a::after { content: ''; position: absolute; inset: 0; z-index: 3; } /* whole card is clickable */
-    .essay-excerpt { margin-top: .9rem; font-size: .95rem; line-height: 1.7; color: rgba(255,255,255,.66); }
-    .essay-excerpt:lang(zh) { font-family: var(--f-zh-sans); line-height: 1.95; letter-spacing: .03em; }
-    .essay-foot { margin-top: auto; padding-top: 1.5rem; display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
-    .essay-read { display: inline-flex; align-items: center; gap: .5rem; font-weight: 600; font-size: .9rem; color: #5eead4; }
-    .essay-read i { font-style: normal; transition: transform .45s var(--ease-out); }
-    .essay-card:hover .essay-read i { transform: translateX(6px); }
-    .essay-share { position: relative; z-index: 6; display: inline-flex; align-items: center; gap: .45rem; height: 2.3rem; padding: 0 .9rem; border-radius: 9999px; cursor: pointer;
-      font: inherit; font-size: .78rem; font-weight: 500; color: rgba(255,255,255,.8); background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.18);
-      transition: background .25s ease, color .25s ease, border-color .25s ease; }
-    .essay-share:hover, .essay-share[aria-expanded="true"] { background: #fff; color: var(--c-deep); border-color: #fff; }
-    .essay-share svg { width: 15px; height: 15px; }
-
-    /* Uses `translate` (not `transform`) so it composes with the holo tilt. */
-    .post-entry.rv { opacity: 0; translate: 0 26px; transition: opacity 1s var(--ease-out), translate 1s var(--ease-out); transition-delay: var(--d, 0s); }
-    .post-entry.rv.in { opacity: 1; translate: 0 0; }
-    .post-entry.is-hidden { display: none; }
-
-    /* ---------- Short posts (social, images, notes) ---------- */
-    .note-card { background: #fff; border-radius: 1.1rem; border: 1px solid var(--rule); overflow: hidden; transition: translate .45s var(--ease-out), box-shadow .45s var(--ease-out); }
-    .note-card:hover { translate: 0 -3px; box-shadow: 0 20px 40px -26px rgba(29,34,48,.45); }
-    .gallery-grid { display: grid; gap: .5rem; }
-    .gallery-grid.g1 { grid-template-columns: 1fr; }
-    .gallery-grid.g2, .gallery-grid.g4 { grid-template-columns: 1fr 1fr; }
-    .gallery-grid.g3 { grid-template-columns: 1fr 1fr; }
-    .gallery-grid.g3 > :first-child { grid-column: 1 / -1; }
-    .gallery-img { width: 100%; height: 100%; object-fit: cover; display: block; border-radius: .6rem; cursor: zoom-in; transition: opacity .2s ease; }
-    .gallery-img:hover { opacity: .88; }
-    .lightbox { display: none; position: fixed; inset: 0; z-index: 50; background: rgba(0,0,0,.85); align-items: center; justify-content: center; padding: 1rem; }
-    .lightbox.show { display: flex; }
-    .lightbox img { max-width: 90vw; max-height: 85vh; object-fit: contain; border-radius: .5rem; }
-
-    @media (prefers-reduced-motion: reduce) {
-      .bl-glow, .bl-line, .bl-title .w, .fade-up { animation: none !important; opacity: 1; transform: none; filter: none; }
-      .post-entry.rv { opacity: 1; translate: none; transition: none; }
-    }
-  /* Static post list for crawlers (replaced by JS) */
-    .seo-static { padding: 1.25rem 1.4rem; background: #fff; border: 1px solid var(--rule); border-radius: 1rem; }
-    .seo-static h2 { font-size: 1.3rem; line-height: 1.25; }
-    .seo-static p { margin-top: .4rem; font-size: .9rem; color: var(--c-text-2); }
-  </style>
-  <!-- seo:jsonld (generated by tools/build_seo.py) -->
-    <script type="application/ld+json">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500&amp;family=Noto+Sans+TC:wght@400;500;700&amp;family=Space+Grotesk:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/theme.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <!-- build:jsonld -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
     {
-      "@context": "https://schema.org",
-      "@type": "Blog",
-      "@id": "https://wpchanwork.github.io/wei-ping_chan/blog.html#blog",
-      "url": "https://wpchanwork.github.io/wei-ping_chan/blog.html",
-      "name": "Field Notes | Wei-Ping Chan",
-      "description": "Blog posts by Wei-Ping Chan (詹偉平) on research, learning, AI and how knowledge is changing, in English and 中文.",
+      "@type": "WebSite",
+      "@id": "https://wpchanwork.github.io/wei-ping_chan/#website",
+      "url": "https://wpchanwork.github.io/wei-ping_chan/",
+      "name": "Wei-Ping Chan",
+      "alternateName": "詹偉平",
       "inLanguage": [
         "en",
         "zh-Hant"
       ],
-      "author": {
-        "@type": "Person",
-        "@id": "https://wpchanwork.github.io/wei-ping_chan/#person",
-        "name": "Wei-Ping Chan",
-        "url": "https://wpchanwork.github.io/wei-ping_chan/"
-      },
       "publisher": {
-        "@type": "Person",
-        "@id": "https://wpchanwork.github.io/wei-ping_chan/#person",
-        "name": "Wei-Ping Chan",
-        "url": "https://wpchanwork.github.io/wei-ping_chan/"
+        "@id": "https://wpchanwork.github.io/wei-ping_chan/#person"
+      }
+    },
+    {
+      "@type": "Blog",
+      "@id": "https://wpchanwork.github.io/wei-ping_chan/blog.html#blog",
+      "url": "https://wpchanwork.github.io/wei-ping_chan/blog.html",
+      "name": "Blog | Wei-Ping Chan 詹偉平",
+      "description": "Field Notes: posts by Wei-Ping Chan (詹偉平) on research, learning and AI, in English and 中文.",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://wpchanwork.github.io/wei-ping_chan/#website"
+      },
+      "author": {
+        "@id": "https://wpchanwork.github.io/wei-ping_chan/#person"
       },
       "blogPost": [
         {
@@ -200,355 +103,180 @@
           "image": "https://wpchanwork.github.io/wei-ping_chan/imgs/web/blog-universities-cover.jpg"
         }
       ]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://wpchanwork.github.io/wei-ping_chan/#person",
+      "name": "Wei-Ping Chan",
+      "alternateName": "詹偉平",
+      "url": "https://wpchanwork.github.io/wei-ping_chan/",
+      "sameAs": [
+        "https://www.linkedin.com/in/wei-ping-chan",
+        "https://github.com/wpchanwork",
+        "https://scholar.google.com/citations?user=4oeb2iEAAAAJ",
+        "https://www.instagram.com/_wpchan/"
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://wpchanwork.github.io/wei-ping_chan/index.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://wpchanwork.github.io/wei-ping_chan/blog.html"
+        }
+      ]
     }
-    </script>
-  <!-- /seo:jsonld -->
+  ]
+}
+  </script>
+  <!-- /build:jsonld -->
 </head>
 <body>
+  <svg class="tone-defs" width="0" height="0" aria-hidden="true" focusable="false" style="position:absolute;width:0;height:0;overflow:hidden">
+    <filter id="tone-amber" color-interpolation-filters="sRGB" x="0" y="0" width="100%" height="100%">
+      <feColorMatrix type="matrix" values=".2126 .7152 .0722 0 0 .2126 .7152 .0722 0 0 .2126 .7152 .0722 0 0 0 0 0 1 0"/>
+      <feComponentTransfer><feFuncR type="table" tableValues=".071 .706 .969"/><feFuncG type="table" tableValues=".043 .475 .886"/><feFuncB type="table" tableValues=".020 .227 .741"/></feComponentTransfer>
+    </filter>
+    <filter id="tone-paper" color-interpolation-filters="sRGB" x="0" y="0" width="100%" height="100%">
+      <feColorMatrix type="matrix" values=".2126 .7152 .0722 0 0 .2126 .7152 .0722 0 0 .2126 .7152 .0722 0 0 0 0 0 1 0"/>
+      <feComponentTransfer><feFuncR type="table" tableValues=".149 .545 .957"/><feFuncG type="table" tableValues=".110 .451 .933"/><feFuncB type="table" tableValues=".075 .353 .890"/></feComponentTransfer>
+    </filter>
+  </svg>
+  <a class="skip" href="#main"><span data-lang="en">Skip to content</span><span data-lang="zh" lang="zh-Hant">跳到主要內容</span></a>
 
-  <!-- ===================== NAVBAR (shared across pages) ===================== -->
-  <header class="wpc-nav sticky top-0 z-30">
-    <div class="max-w-6xl mx-auto px-4 py-4 flex justify-between items-center">
-      <a href="index.html" class="wpc-nav-brand">Wei-Ping Chan</a>
-      <div class="md:hidden">
-        <button id="menu-toggle" aria-label="Toggle menu" class="focus:outline-none" style="color:var(--c-text)">
-          <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+  <header class="nav">
+    <div class="wrap">
+      <a class="brand" href="index.html" aria-label="Wei-Ping Chan, home">
+        <span class="brand-mark" id="brand-mark" aria-hidden="true"></span>
+        <span>WP Chan</span><small lang="zh-Hant">詹偉平</small>
+      </a>
+      <span class="running-head" id="running-head" aria-hidden="true" data-en="Field Notes" data-zh="田野筆記">Field Notes</span>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="about.html"><span data-lang="en">About me</span><span data-lang="zh" lang="zh-Hant">關於我</span></a><a href="index.html#work"><span data-lang="en">Research</span><span data-lang="zh" lang="zh-Hant">研究</span></a><a href="projects.html"><span data-lang="en">Projects</span><span data-lang="zh" lang="zh-Hant">專案</span></a><a href="index.html#publications"><span data-lang="en">Publications</span><span data-lang="zh" lang="zh-Hant">著作</span></a><a href="collaborators.html"><span data-lang="en">Collaborations</span><span data-lang="zh" lang="zh-Hant">合作</span></a><a href="blog.html" aria-current="page"><span data-lang="en">Blog</span><span data-lang="zh" lang="zh-Hant">部落格</span></a><a href="index.html#talks"><span data-lang="en">Talks</span><span data-lang="zh" lang="zh-Hant">演講</span></a><a href="index.html#contact"><span data-lang="en">Contact</span><span data-lang="zh" lang="zh-Hant">聯絡</span></a>
+      </nav>
+      <div class="nav-right">
+        <div class="lang" role="group" aria-label="Language / 語言">
+          <button type="button" data-set-lang="en" aria-pressed="true" lang="en">EN</button>
+          <button type="button" data-set-lang="zh" aria-pressed="false" lang="zh-Hant">中文</button>
+        </div>
+        <button class="menu-btn" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Menu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h10"/></svg>
         </button>
       </div>
-      <nav id="menu" class="hidden md:flex md:items-center md:space-x-1 absolute md:static top-16 left-0 right-0 bg-white md:bg-transparent shadow md:shadow-none flex-col md:flex-row px-3 md:px-0 py-3 md:py-0 space-y-1 md:space-y-0">
-        <a href="index.html" class="nav-link">Home</a>
-        <a href="projects.html" class="nav-link">Projects</a>
-        <a href="collaborators.html" class="nav-link">Collaborations</a>
-        <span class="nav-active">Blog</span>
-        <a href="index.html#talks" class="nav-link">Talks</a>
-        <a href="index.html#background" class="nav-link">Background</a>
-        <a href="index.html#contact" class="nav-link">Contact</a>
-      </nav>
     </div>
+    <nav class="mobile-menu" id="mobile-menu" aria-label="Mobile">
+      <a href="about.html"><span class="n">01</span><span data-lang="en">About me</span><span data-lang="zh" lang="zh-Hant">關於我</span></a><a href="index.html#work"><span class="n">02</span><span data-lang="en">Research</span><span data-lang="zh" lang="zh-Hant">研究</span></a><a href="projects.html"><span class="n">03</span><span data-lang="en">Projects</span><span data-lang="zh" lang="zh-Hant">專案</span></a><a href="index.html#publications"><span class="n">04</span><span data-lang="en">Publications</span><span data-lang="zh" lang="zh-Hant">著作</span></a><a href="collaborators.html"><span class="n">05</span><span data-lang="en">Collaborations</span><span data-lang="zh" lang="zh-Hant">合作</span></a><a href="blog.html" aria-current="page"><span class="n">06</span><span data-lang="en">Blog</span><span data-lang="zh" lang="zh-Hant">部落格</span></a><a href="index.html#talks"><span class="n">07</span><span data-lang="en">Talks</span><span data-lang="zh" lang="zh-Hant">演講</span></a><a href="index.html#contact"><span class="n">08</span><span data-lang="en">Contact</span><span data-lang="zh" lang="zh-Hant">聯絡</span></a>
+    </nav>
   </header>
-  <script>document.getElementById('menu-toggle').addEventListener('click',()=>document.getElementById('menu').classList.toggle('hidden'));</script>
 
-  <!-- ===================== HERO ===================== -->
-  <section class="bl-hero">
-    <span class="bl-glow bl-glow--a"></span><span class="bl-glow bl-glow--b"></span>
-    <div class="bl-hero-inner">
-      <p class="bl-kicker fade-up">Wei-Ping Chan · Blog</p>
-      <h1 class="bl-title" lang="en" data-lang="en" data-split>Field Notes</h1>
-      <h1 class="bl-title" lang="zh-Hant" data-lang="zh" data-split>田野筆記</h1>
-      <p class="bl-sub fade-up" style="--d:.5s">
-        <span data-lang="en">Posts and notes on research, learning, and how knowledge is changing, from the museum drawer to the age of AI.</span>
-        <span data-lang="zh">關於研究、學習，以及知識正在如何改變的文章與筆記，從博物館的標本抽屜，一路到 AI 的時代。</span>
-      </p>
-      <div class="bl-hero-row fade-up" style="--d:.7s">
-        <div class="lang-toggle" role="group" aria-label="Choose a language">
-          <button type="button" data-set-lang="en" title="English">EN</button>
-          <button type="button" data-set-lang="zh" title="繁體中文">中文</button>
-        </div>
-        <span class="bl-count" id="bl-count"></span>
+  <main id="main">
+    <section class="page-hero" aria-labelledby="blog-title" data-run-en="Field Notes" data-run-zh="田野筆記" data-ch="8">
+      <div class="wrap">
+        <p class="issue-line mono"><span><b>Spectrum Atlas</b></span><span>Wei-Ping Chan · Blog</span></p>
+        <div style="margin-top:1rem"><div class="ruler mono" style="--c:var(--m8)" aria-hidden="true"><span class="sec">BLOG</span><span class="ch-id">CH 08</span><span class="bars" data-on="8"></span></div></div>
+        <h1 id="blog-title"><span data-lang="en">Field Notes</span><span data-lang="zh" lang="zh-Hant">田野筆記</span></h1>
+        <p class="lede" data-lang="en">Posts on research, learning and AI.</p>
+        <p class="lede" data-lang="zh" lang="zh-Hant">關於研究、&#8203;學習與 AI 的文章。</p>
       </div>
-    </div>
-    <span class="bl-line"></span>
-  </section>
+    </section>
 
-  <!-- ===================== LIST ===================== -->
-  <main class="max-w-6xl mx-auto px-4 md:px-8 pt-10 md:pt-14 pb-24">
-    <div id="filters" class="bl-filters"></div>
-
-    <p class="section-kicker mt-10" id="essays-kicker"><span data-lang="en">Posts</span><span data-lang="zh">文章</span></p>
-    <div id="essays-grid" class="mt-6 grid grid-cols-1 md:grid-cols-2 gap-6">
-      <!-- seo:post-list (static copy for crawlers; generated by tools/build_seo.py, replaced by the script below) -->
-      <article class="seo-static">
-        <h2><a href="blog/when-success-becomes-a-constraint.html"><span data-lang="en">When Success Becomes a Constraint: What TSMC Reveals About Industrial Success and Global Opportunity</span><span data-lang="zh">當成功成為限制：從台積電看產業成功的悖論與全球機會</span></a></h2>
-        <p><time datetime="2026-12-01"><span data-lang="en">December 1, 2026</span><span data-lang="zh">2026 年 12 月 1 日</span></time></p>
-        <p><span data-lang="en">Taiwan’s semiconductor success created the capital, talent, and know-how to build new industries, yet it may also weaken the incentive to explore. For the rest of the world, that constraint could be an opportunity.</span><span data-lang="zh">半導體產業的成功，讓台灣累積了發展新產業所需的資本、人才與技術，卻也可能讓這些資源失去探索的誘因。對世界而言，這樣的限制也可能是一個機會。</span></p>
-      </article>
-      <article class="seo-static">
-        <h2><a href="blog/will-ai-destroy-humanity.html"><span data-lang="en">Will AI Destroy Humanity?</span><span data-lang="zh">AI 會毀滅人類嗎？</span></a></h2>
-        <p><time datetime="2026-10-08"><span data-lang="en">October 8, 2026</span><span data-lang="zh">2026 年 10 月 8 日</span></time></p>
-        <p><span data-lang="en">The debate over whether AI could destroy humanity usually asks what AI might want. I think the missing variable is war: the capabilities we choose to teach it, and the lines we let slip when we are afraid.</span><span data-lang="zh">討論 AI 會不會毀滅人類時，我們常問 AI 想要什麼。但其實被漏掉的變數是戰爭：我們主動教給它的能力，以及我們在恐懼中一步步退後的底線。</span></p>
-      </article>
-      <article class="seo-static">
-        <h2><a href="blog/what-if-research-and-learning-no-longer-revolve-around-universities.html"><span data-lang="en">What If Research and Learning No Longer Revolve Around Universities?</span><span data-lang="zh">如果研究與學習不再以大學為中心</span></a></h2>
-        <p><time datetime="2026-10-01"><span data-lang="en">October 1, 2026</span><span data-lang="zh">2026 年 10 月 1 日</span></time></p>
-        <p><span data-lang="en">A conversation about how companies acquire new capabilities led me to a bigger question: as AI, startups, and new forms of education spread research and learning beyond campus, what role is left for universities?</span><span data-lang="zh">從一段關於企業如何取得新技術能力的對話出發：當 AI、新創與新型教育讓研究與學習逐漸走出校園，大學還會扮演什麼角色？</span></p>
-      </article>
-      <!-- /seo:post-list -->
-    </div>
-
-    <div id="notes-wrap" class="hidden">
-      <p class="section-kicker mt-16"><span data-lang="en">Notes &amp; updates</span><span data-lang="zh">近況與短文</span></p>
-      <div id="posts-grid" class="mt-6 space-y-6 max-w-3xl"></div>
-    </div>
-    <p id="posts-empty" class="hidden text-center text-gray-400 py-16"><span data-lang="en">No posts yet. Check back soon.</span><span data-lang="zh">目前還沒有文章，敬請期待。</span></p>
+    <section class="section" style="padding-top:2.5rem" aria-labelledby="list-title">
+      <div class="wrap">
+        <h2 id="list-title" class="sr-only"><span data-lang="en">Posts</span><span data-lang="zh" lang="zh-Hant">文章</span></h2>
+        <!-- build:blog-list -->
+        <div class="bl-head">
+          <div class="chips" role="group" aria-label="Filter posts by tag / 依標籤篩選">
+            <button type="button" class="chip-btn" data-tag="all" aria-pressed="true"><span data-lang="en">All</span><span data-lang="zh" lang="zh-Hant">全部</span><span class="n">3</span></button><button type="button" class="chip-btn" data-tag="AI" aria-pressed="false"><span data-lang="en">AI</span><span data-lang="zh" lang="zh-Hant">AI</span><span class="n">2</span></button><button type="button" class="chip-btn" data-tag="Education" aria-pressed="false"><span data-lang="en">Education</span><span data-lang="zh" lang="zh-Hant">教育</span><span class="n">2</span></button><button type="button" class="chip-btn" data-tag="Ethics" aria-pressed="false"><span data-lang="en">Ethics</span><span data-lang="zh" lang="zh-Hant">倫理</span><span class="n">1</span></button><button type="button" class="chip-btn" data-tag="Industry" aria-pressed="false"><span data-lang="en">Industry</span><span data-lang="zh" lang="zh-Hant">產業</span><span class="n">1</span></button><button type="button" class="chip-btn" data-tag="Research" aria-pressed="false"><span data-lang="en">Research</span><span data-lang="zh" lang="zh-Hant">研究</span><span class="n">1</span></button><button type="button" class="chip-btn" data-tag="Society" aria-pressed="false"><span data-lang="en">Society</span><span data-lang="zh" lang="zh-Hant">社會</span><span class="n">1</span></button><button type="button" class="chip-btn" data-tag="Taiwan" aria-pressed="false"><span data-lang="en">Taiwan</span><span data-lang="zh" lang="zh-Hant">台灣</span><span class="n">1</span></button>
+          </div>
+          <p class="bl-count mono" id="bl-count" aria-live="polite"><span data-lang="en">3 posts · newest first</span><span data-lang="zh" lang="zh-Hant">3 篇文章 · 由新到舊</span></p>
+        </div>
+        <div class="post-list" id="post-list">
+          <a class="post-card reveal feature perch" href="blog/when-success-becomes-a-constraint.html" data-tags="Taiwan Industry Education" style="--c:var(--m2)">
+            <span class="pc-no" aria-hidden="true"><i></i>No. 03</span>
+            <div class="pc-img"><img src="imgs/web/blog-taiwan-semiconductor-cover.jpg" alt="" width="2000" height="1328" loading="lazy" style="object-position:70% 40%"></div>
+            <div class="pc-body">
+              <div class="pc-meta mono"><time datetime="2026-12-01"><span data-lang="en">Dec 1, 2026</span><span data-lang="zh" lang="zh-Hant">2026 年 12 月 1 日</span></time><span class="pc-tags"><span data-lang="en">Taiwan</span><span data-lang="zh" lang="zh-Hant">台灣</span><span data-lang="en">Industry</span><span data-lang="zh" lang="zh-Hant">產業</span><span data-lang="en">Education</span><span data-lang="zh" lang="zh-Hant">教育</span></span></div>
+              <h3><span data-lang="en">When Success Becomes a Constraint: What TSMC Reveals About Industrial Success and Global Opportunity</span><span data-lang="zh" lang="zh-Hant">當成功成為限制：&#8203;從台積電看&#8203;產業成功的悖論&#8203;與全球機會</span></h3>
+              <p data-lang="en">Taiwan’s semiconductor success created the capital, talent, and know-how to build new industries, yet it may also weaken the incentive to explore. For the rest of the world, that constraint could be an opportunity.</p>
+              <p data-lang="zh" lang="zh-Hant">半導體產業的成功，讓台灣累積了發展新產業所需的資本、人才與技術，卻也可能讓這些資源失去探索的誘因。對世界而言，這樣的限制也可能是一個機會。</p>
+            </div>
+          </a>
+          <a class="post-card reveal" href="blog/will-ai-destroy-humanity.html" data-tags="AI Society Ethics" style="--c:var(--m6)">
+            <span class="pc-no" aria-hidden="true"><i></i>No. 02</span>
+            <div class="pc-img"><img src="imgs/web/blog-ai-humanity-ruins.jpg" alt="" width="1672" height="941" loading="lazy" style="object-position:60% 30%"></div>
+            <div class="pc-body">
+              <div class="pc-meta mono"><time datetime="2026-10-08"><span data-lang="en">Oct 8, 2026</span><span data-lang="zh" lang="zh-Hant">2026 年 10 月 8 日</span></time><span class="pc-tags"><span data-lang="en">AI</span><span data-lang="zh" lang="zh-Hant">AI</span><span data-lang="en">Society</span><span data-lang="zh" lang="zh-Hant">社會</span><span data-lang="en">Ethics</span><span data-lang="zh" lang="zh-Hant">倫理</span></span></div>
+              <h3><span data-lang="en">Will AI Destroy Humanity?</span><span data-lang="zh" lang="zh-Hant">AI 會毀滅人類嗎？</span></h3>
+              <p data-lang="en">The debate over whether AI could destroy humanity usually asks what AI might want. I think the missing variable is war: the capabilities we choose to teach it, and the lines we let slip when we are afraid.</p>
+              <p data-lang="zh" lang="zh-Hant">討論 AI 會不會毀滅人類時，我們常問 AI 想要什麼。但其實被漏掉的變數是戰爭：我們主動教給它的能力，以及我們在恐懼中一步步退後的底線。</p>
+            </div>
+          </a>
+          <a class="post-card reveal" href="blog/what-if-research-and-learning-no-longer-revolve-around-universities.html" data-tags="Education AI Research" style="--c:var(--m10)">
+            <span class="pc-no" aria-hidden="true"><i></i>No. 01</span>
+            <div class="pc-img"><img src="imgs/web/blog-universities-cover.jpg" alt="" width="2000" height="1333" loading="lazy" style="object-position:42% 30%"></div>
+            <div class="pc-body">
+              <div class="pc-meta mono"><time datetime="2026-10-01"><span data-lang="en">Oct 1, 2026</span><span data-lang="zh" lang="zh-Hant">2026 年 10 月 1 日</span></time><span class="pc-tags"><span data-lang="en">Education</span><span data-lang="zh" lang="zh-Hant">教育</span><span data-lang="en">AI</span><span data-lang="zh" lang="zh-Hant">AI</span><span data-lang="en">Research</span><span data-lang="zh" lang="zh-Hant">研究</span></span></div>
+              <h3><span data-lang="en">What If Research and Learning No Longer Revolve Around Universities?</span><span data-lang="zh" lang="zh-Hant">如果研究與學習&#8203;不再以大學為中心</span></h3>
+              <p data-lang="en">A conversation about how companies acquire new capabilities led me to a bigger question: as AI, startups, and new forms of education spread research and learning beyond campus, what role is left for universities?</p>
+              <p data-lang="zh" lang="zh-Hant">從一段關於企業如何取得新技術能力的對話出發：當 AI、新創與新型教育讓研究與學習逐漸走出校園，大學還會扮演什麼角色？</p>
+            </div>
+          </a>
+        </div>
+        <!-- /build:blog-list -->
+      </div>
+    </section>
   </main>
 
-  <!-- Image lightbox -->
-  <div id="img-lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Image preview">
-    <button onclick="closeLightbox()" class="absolute top-4 right-5 text-white text-4xl leading-none opacity-80 hover:opacity-100" aria-label="Close">&times;</button>
-    <img id="lb-img" src="" alt="">
-  </div>
-
-  <!-- ===================== FOOTER (shared across pages) ===================== -->
-  <footer class="wpc-footer">
-    <div class="max-w-6xl mx-auto px-4 py-10 text-center">
-      <p class="footer-brand">Wei-Ping Chan</p>
-      <p class="text-sm mt-1" style="color:#7a788a">Exploratory Data Scientist · Interdisciplinary Researcher</p>
-      <div class="flex justify-center gap-6 mt-5">
-        <a href="https://github.com/wpchanwork" target="_blank" rel="noopener noreferrer">GitHub</a>
-        <a href="https://www.linkedin.com/in/wei-ping-chan" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-        <a href="https://scholar.google.com/citations?user=4oeb2iEAAAAJ" target="_blank" rel="noopener noreferrer">Google Scholar</a>
-        <a href="https://sos-commons.vercel.app/research" target="_blank" rel="noopener noreferrer">SOS Research</a>
+  <footer class="footer">
+    <div class="wrap foot-grid">
+      <div>
+        <p class="foot-name">Wei-Ping Chan <span lang="zh-Hant">詹偉平</span></p>
+        <p class="foot-sub"><span data-lang="en">Founder &amp; CEO, BioNarr · Co-founder, <a class="sos-link" href="https://www.sos-network.org/" target="_blank" rel="noopener noreferrer">SOS Foundation</a> · Harvard OEB Associate</span><span data-lang="zh" lang="zh-Hant">BioNarr 創辦人暨執行長 · <a class="sos-link" href="https://www.sos-network.org/" target="_blank" rel="noopener noreferrer">SOS基金會</a> 共同創辦人 · 哈佛大學 OEB 研究專員</span></p>
+        <div class="foot-links">
+          <a href="index.html"><span data-lang="en">Home</span><span data-lang="zh" lang="zh-Hant">首頁</span></a>
+          <a href="about.html"><span data-lang="en">About me</span><span data-lang="zh" lang="zh-Hant">關於我</span></a>
+          <a href="projects.html"><span data-lang="en">Projects</span><span data-lang="zh" lang="zh-Hant">專案</span></a>
+          <a href="collaborators.html"><span data-lang="en">Collaborations</span><span data-lang="zh" lang="zh-Hant">合作</span></a>
+          <a href="blog.html"><span data-lang="en">Blog</span><span data-lang="zh" lang="zh-Hant">部落格</span></a>
+          <a href="https://github.com/wpchanwork" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a href="https://www.linkedin.com/in/wei-ping-chan" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a href="https://scholar.google.com/citations?user=4oeb2iEAAAAJ" target="_blank" rel="noopener noreferrer">Google Scholar</a>
+          <a href="https://www.sos-network.org/" target="_blank" rel="noopener noreferrer">SOS Foundation</a>
+        </div>
+        
       </div>
-      <p class="text-xs mt-6" style="color:#55536a">&copy; 2026 Wei-Ping Chan. All rights reserved.</p>
+    </div>
+    <div class="wrap copy">
+      <span>&copy; 2026 Wei-Ping Chan</span>
+      <button class="ir-btn" id="ir-btn" type="button" aria-pressed="false" title="IR view">IR</button>
     </div>
   </footer>
 
-  <script src="blog-posts.js"></script>
-  <script src="holo.js"></script>
-  <script src="share.js"></script>
-  <script>
-    /* ============ FULL ARTICLES ============
-       Long-form, bilingual articles live in blog/<slug>.html and are
-       registered in blog-posts.js — they are listed first, newest first.
+  <div class="ir-stamp" aria-hidden="true">IR view · tonal negative</div>
 
-       ============ SHORT POSTS ============
-       Each short post is one entry in the POSTS array below.
-
-       SUPPORTED TYPES:
-
-       1. Social embed (Instagram, Facebook, Threads):
-          { type: 'embed',
-            platform: 'instagram',        // 'instagram' | 'facebook' | 'threads'
-            url: 'https://www.instagram.com/p/ABC123/',
-            caption: 'Optional text shown above the embed',
-            date: 'Sep 2026',
-            tags: ['SOS', 'Sustainability'] }
-
-       2. Short article:
-          { type: 'article',
-            title: 'My Article Title',
-            body: '<p>HTML content here...</p>',
-            date: 'Sep 2026',
-            tags: ['Research'],
-            link: 'https://example.com/full-article',   // optional "Read more" link
-            linkLabel: 'Read on SOS' }                   // optional label for the link
-
-       3. Image post:
-          { type: 'images',
-            images: [
-              { src: 'imgs/web/photo1.jpg', alt: 'Description' },
-              { src: 'imgs/web/photo2.jpg', alt: 'Description' }
-            ],
-            caption: 'Text about these images',
-            date: 'Sep 2026',
-            tags: ['Field Work'] }
-
-       Tags are used for filtering; the filter pills are generated automatically.
-    ============================================= */
-
-    const POSTS = [
-      // Example:
-      // { type: 'article', title: 'Welcome', body: '<p>Hello!</p>', date: 'Sep 2026', tags: ['Update'] },
-    ];
-
-    /* ============================================= */
-
-    const esc = t => String(t ?? '').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
-    const ESSAYS = window.BLOG_POSTS || [];
-    // Both languages are rendered side by side; CSS shows the active one.
-    const bi = (en, zh) => `<span data-lang="en">${esc(en)}</span><span data-lang="zh">${esc(zh ?? en)}</span>`;
-    const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
-
-    // Chinese punctuation must never sit alone at the start of a line.
-    function zhParts(text) {
-      const CLOSE = '，。、；：？！）」』〉》】〕…％,.;:?!)%', OPEN = '（「『〈《【〔(';
-      const out = []; let pending = '';
-      for (const ch of Array.from(text)) {
-        if (CLOSE.includes(ch) && out.length) out[out.length - 1] += ch;
-        else if (OPEN.includes(ch)) pending += ch;
-        else { out.push(pending + ch); pending = ''; }
-      }
-      if (pending) out.push(pending);
-      return out;
-    }
-
-    // Hero title: word / character entrance
-    document.querySelectorAll('[data-split]').forEach(el => {
-      const text = el.textContent.trim(), zh = /[一-鿿]/.test(text);
-      const parts = zh ? zhParts(text) : text.split(/\s+/);
-      el.setAttribute('aria-label', text);
-      el.innerHTML = parts.map((w, i) => `<span class="w" aria-hidden="true" style="--i:${i}">${esc(w)}</span>`).join(zh ? '' : ' ');
-    });
-
-    const total = ESSAYS.length + POSTS.length;
-    document.getElementById('bl-count').innerHTML = bi(
-      `${ESSAYS.length} post${ESSAYS.length === 1 ? '' : 's'}` + (POSTS.length ? ` · ${POSTS.length} note${POSTS.length === 1 ? '' : 's'}` : ''),
-      `${ESSAYS.length} 篇文章` + (POSTS.length ? ` · ${POSTS.length} 則短文` : ''));
-
-    /* ---------- Essay cards ---------- */
-    const SHARE_ICON = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 13.5 6.8 4M15.4 6.5l-6.8 4"/></svg>';
-    const essaysGrid = document.getElementById('essays-grid');
-    essaysGrid.innerHTML = '';  // drop the static copy for crawlers
-    ESSAYS.forEach((p, i) => {
-      const feature = i === 0;
-      const no = String(ESSAYS.length - i).padStart(3, '0');
-      const tags = (p.tags || []).map(t => `<span class="tag">${bi(t, BlogLang.tag(t, 'zh'))}</span>`).join('');
-      const card = document.createElement('article');
-      card.className = 'post-entry rv essay-card holo' + (feature ? ' essay-card--feature md:col-span-2' : '');
-      card.dataset.tags = JSON.stringify(p.tags || []);
-      card.dataset.holo = '';
-      card.dataset.holoMax = feature ? '5' : '8';
-      card.style.setProperty('--d', (i * .08) + 's');
-      card.innerHTML = `
-        <div class="essay-cover">
-          <img src="${esc(p.cover)}" alt="" loading="lazy" style="object-position:${esc(p.coverPosition || 'center')}">
-          <span class="essay-no">No. ${no}</span>
+  <div class="pal" id="pal">
+    <div class="pal-panel" id="pal-panel" hidden>
+      <fieldset>
+        <legend>Palette / <span lang="zh-Hant">配色</span></legend>
+        <p class="pal-note">Saved on this device. <span lang="zh-Hant">選擇會儲存在&#8203;這台裝置上。</span></p>
+        <div class="pal-opts">
+          <label class="pal-opt"><input type="radio" name="pal" value="amber"><span class="pal-sw" style="--sw-bg:#100c08;--sw-acc:#e6a95a" aria-hidden="true"></span><span class="pal-name">Night <span lang="zh-Hant">夜間</span><small>dark, warm brass (default)</small></span></label>
+          <label class="pal-opt"><input type="radio" name="pal" value="paper"><span class="pal-sw" style="--sw-bg:#f4eee3;--sw-acc:#8e3f16" aria-hidden="true"></span><span class="pal-name">Day <span lang="zh-Hant">日間</span><small>light, warm ink and sienna</small></span></label>
         </div>
-        <div class="essay-body">
-          <div class="essay-meta">${bi(BlogLang.formatDate(p.date, 'en'), BlogLang.formatDate(p.date, 'zh'))}${tags}</div>
-          <h2 class="essay-title" lang="en" data-lang="en"><a class="essay-link" data-url="${esc(p.url)}" href="${esc(p.url)}">${esc(p.title.en)}</a></h2>
-          <h2 class="essay-title" lang="zh-Hant" data-lang="zh"><a class="essay-link" data-url="${esc(p.url)}" href="${esc(p.url)}">${esc(p.title.zh || p.title.en)}</a></h2>
-          <p class="essay-excerpt" lang="en" data-lang="en">${esc(p.excerpt.en)}</p>
-          <p class="essay-excerpt" lang="zh-Hant" data-lang="zh">${esc(p.excerpt.zh || p.excerpt.en)}</p>
-          <div class="essay-foot">
-            <span class="essay-read">${bi('Read more', '閱讀全文')} <i>→</i></span>
-            <button type="button" class="essay-share" aria-haspopup="menu" aria-expanded="false">${SHARE_ICON}${bi('Share', '轉貼')}</button>
-          </div>
-        </div>`;
-      const absUrl = new URL(p.url, location.href).href;
-      card.querySelector('.essay-share').addEventListener('click', e => {
-        e.preventDefault(); e.stopPropagation();
-        const lang = document.documentElement.getAttribute('data-reading');
-        ShareKit.popover(e.currentTarget, { url: absUrl, title: p.title[lang] || p.title.en });
-      });
-      essaysGrid.appendChild(card);
-    });
-    if (!ESSAYS.length) document.getElementById('essays-kicker').classList.add('hidden');
+      </fieldset>
+      <button class="pal-x" type="button" aria-label="Close palette picker">×</button>
+    </div>
+    <button class="pal-btn" type="button" aria-expanded="false" aria-controls="pal-panel"><span class="dot" aria-hidden="true"></span><span class="lbl-en">Palette</span><span lang="zh-Hant">配色</span></button>
+  </div>
 
-    /* ---------- Filters ---------- */
-    const allTags = [...new Set([...ESSAYS, ...POSTS].flatMap(p => p.tags || []))].sort();
-    const filterBox = document.getElementById('filters');
-    function makeFilter(tag, labelHtml) {
-      const btn = document.createElement('button');
-      btn.type = 'button';
-      btn.className = 'filter-pill' + (tag === 'all' ? ' active' : '');
-      btn.dataset.tag = tag;
-      btn.innerHTML = labelHtml;
-      btn.addEventListener('click', () => applyFilter(tag));
-      filterBox.appendChild(btn);
-    }
-    if (allTags.length > 1) {
-      makeFilter('all', bi('All', '全部'));
-      allTags.forEach(t => makeFilter(t, bi(t, BlogLang.tag(t, 'zh'))));
-    }
-    function applyFilter(tag) {
-      document.querySelectorAll('.filter-pill').forEach(b => b.classList.toggle('active', b.dataset.tag === tag));
-      document.querySelectorAll('.post-entry').forEach(el => {
-        const show = tag === 'all' || JSON.parse(el.dataset.tags || '[]').includes(tag);
-        el.classList.toggle('is-hidden', !show);
-        if (show && !reduced) { el.classList.remove('in'); requestAnimationFrame(() => requestAnimationFrame(() => el.classList.add('in'))); }
-      });
-    }
-
-    /* ---------- Short posts ---------- */
-    const loadedScripts = {};
-    function loadEmbedScript(platform) {
-      const urls = {
-        instagram: 'https://www.instagram.com/embed.js',
-        facebook: 'https://connect.facebook.net/en_US/sdk.js#xfbml=1&version=v18.0',
-        threads: 'https://www.threads.net/embed.js'
-      };
-      if (loadedScripts[platform] || !urls[platform]) return;
-      loadedScripts[platform] = true;
-      const s = document.createElement('script');
-      s.src = urls[platform]; s.async = true; s.defer = true;
-      document.body.appendChild(s);
-    }
-    function embedHTML(post) {
-      const url = esc(post.url);
-      switch (post.platform) {
-        case 'instagram':
-          loadEmbedScript('instagram');
-          return `<blockquote class="instagram-media" data-instgrm-captioned data-instgrm-permalink="${url}" style="max-width:540px;width:100%;margin:0 auto;"></blockquote>`;
-        case 'facebook':
-          loadEmbedScript('facebook');
-          return `<div class="fb-post" data-href="${url}" data-width="500"></div>`;
-        case 'threads':
-          loadEmbedScript('threads');
-          return `<blockquote class="text-post-media" data-text-post-permalink="${url}" style="max-width:540px;width:100%;margin:0 auto;"></blockquote>`;
-        default:
-          return `<a href="${url}" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">View post &rarr;</a>`;
-      }
-    }
-    function galleryHTML(images) {
-      const n = Math.min(images.length, 4);
-      return `<div class="gallery-grid g${n}">${images.slice(0, 4).map(img =>
-        `<img class="gallery-img" src="${esc(img.src)}" alt="${esc(img.alt || '')}" style="aspect-ratio:${n === 1 ? '16/9' : '4/3'}" onclick="openLightbox('${esc(img.src)}','${esc(img.alt)}')">`
-      ).join('')}${images.length > 4 ? `<p class="text-sm text-gray-400 text-center">+${images.length - 4} more</p>` : ''}</div>`;
-    }
-
-    const grid = document.getElementById('posts-grid');
-    if (!total) document.getElementById('posts-empty').classList.remove('hidden');
-    if (POSTS.length) {
-      document.getElementById('notes-wrap').classList.remove('hidden');
-      POSTS.forEach((post, i) => {
-        const card = document.createElement('article');
-        card.className = 'post-entry rv note-card';
-        card.dataset.tags = JSON.stringify(post.tags || []);
-        card.style.setProperty('--d', (i * .06) + 's');
-        const tagsLine = (post.tags || []).map(t => `<span class="text-xs font-semibold px-2 py-0.5 rounded-full" style="color:var(--c-teal);background:rgba(13,148,136,.09)">${esc(t)}</span>`).join(' ');
-        const header = `<div class="flex flex-wrap items-center gap-2 mb-3">
-          ${post.date ? `<span class="text-xs text-gray-400">${esc(post.date)}</span>` : ''}
-          ${post.platform ? `<span class="text-xs font-semibold uppercase tracking-wide text-gray-500">${esc(post.platform)}</span>` : ''}
-          ${tagsLine}</div>`;
-        let content = '';
-        if (post.type === 'embed') {
-          content = `<div class="p-6">${header}${post.caption ? `<p class="text-gray-700 mb-4">${esc(post.caption)}</p>` : ''}<div class="flex justify-center">${embedHTML(post)}</div></div>`;
-        } else if (post.type === 'article') {
-          content = `<div class="p-6">${header}${post.title ? `<h3 class="text-xl font-bold text-gray-800 mb-3">${esc(post.title)}</h3>` : ''}
-            <div class="text-gray-700 leading-relaxed">${post.body || ''}</div>
-            ${post.link ? `<a href="${esc(post.link)}" target="_blank" rel="noopener noreferrer" class="inline-block mt-4 link-teal font-semibold">${esc(post.linkLabel || 'Read more')} &rarr;</a>` : ''}</div>`;
-        } else if (post.type === 'images') {
-          content = `<div class="p-6">${header}${galleryHTML(post.images || [])}${post.caption ? `<p class="text-gray-700 mt-4">${esc(post.caption)}</p>` : ''}</div>`;
-        }
-        card.innerHTML = content;
-        grid.appendChild(card);
-      });
-      setTimeout(() => {
-        if (window.instgrm) window.instgrm.Embeds.process();
-        if (window.FB) window.FB.XFBML.parse();
-      }, 1500);
-    }
-
-    /* ---------- Reveal + language ---------- */
-    const io = new IntersectionObserver(entries => entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { threshold: .12 });
-    document.querySelectorAll('.post-entry.rv').forEach(el => reduced ? el.classList.add('in') : io.observe(el));
-
-    function setReading(lang, persist) {
-      document.documentElement.setAttribute('data-reading', lang);
-      document.documentElement.lang = lang === 'zh' ? 'zh-Hant' : 'en';
-      document.querySelectorAll('[data-set-lang]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.setLang === lang)));
-      document.querySelectorAll('.essay-link').forEach(a => { a.href = a.dataset.url + (lang === 'zh' ? '?lang=zh' : ''); });
-      if (persist) BlogLang.set(lang);
-    }
-    document.querySelectorAll('[data-set-lang]').forEach(b => b.addEventListener('click', () => setReading(b.dataset.setLang, true)));
-    setReading(BlogLang.get(), false);
-    Holo.init();
-
-    // Lightbox
-    function openLightbox(src, alt) {
-      const img = document.getElementById('lb-img');
-      img.src = src; img.alt = alt || '';
-      document.getElementById('img-lightbox').classList.add('show');
-      document.body.style.overflow = 'hidden';
-    }
-    function closeLightbox() {
-      document.getElementById('img-lightbox').classList.remove('show');
-      document.getElementById('lb-img').src = '';
-      document.body.style.overflow = '';
-    }
-    document.getElementById('img-lightbox').addEventListener('click', e => { if (e.target === e.currentTarget) closeLightbox(); });
-    document.addEventListener('keydown', e => { if (e.key === 'Escape') closeLightbox(); });
-  </script>
+  <script src="assets/js/main.js"></script>
 </body>
 </html>

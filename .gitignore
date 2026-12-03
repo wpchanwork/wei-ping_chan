@@ -1,8 +1,17 @@
+# Local-only material (kept on this computer, never pushed)
+_archive/
+design-concepts/
+__pycache__/
+*.pyc
+*.OUTDATED-*
+.claude/
+
+# Original image files (TIFF, PSD, AI, raw video) stay local.
 imgs/*
 # ...except the web-optimized images used by the site
 !imgs/web/
 !imgs/web/*
-# ...and the talk posters used by the Talks & Media section
+# ...and the old talk posters that are already in the git history (no longer used by the pages)
 !imgs/HTSA_8x8_poster.jpg
 !imgs/WPC-poster_v3-01.jpg
 !imgs/MCZ-team_talk2026.png

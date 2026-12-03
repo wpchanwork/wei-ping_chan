@@ -1,0 +1,244 @@
+/* ==========================================================
+   f-spectrum-atlas | theme tokens + shared widgets (round 4, Brief F2)
+   Loaded by every page, including post.html (which cannot load
+   style.css because its class names collide with the blog CSS).
+
+   Colour rule:
+   - two palettes only: Amber (dark, default) and Paper (light);
+   - warm ink neutrals + ONE dominant accent per palette;
+   - marks (--m1..--m11, --f-*) are tonal steps of that accent, used only
+     as tiny elements (<= 3 px ticks, small dots, 2 px stripes, map markers);
+   - every photo treatment uses the warm SVG duotone (#tone-amber / #tone-paper);
+   - no literal colour outside this file except the two picker swatches,
+     the SVG filter tables and the verbatim live data arrays.
+   ========================================================== */
+
+/* ---------- 1. Palettes (html[data-theme]) ----------
+   Round 4 (Brief F2): only two palettes are offered, Amber (dark, default) and Paper (light).
+   Every token below is warm: ink neutrals sit at hue 24 to 40 degrees, nothing is grey-blue.
+   Tone tokens drive every monochrome photo treatment (SVG duotone filters #tone-amber /
+   #tone-paper, see the hidden <svg> in each page): deep warm ink -> mid -> highlight. */
+:root, html[data-theme="amber"] {
+  --bg: #100c08; --bg-0: #0a0705; --bg-2: #18120d; --bg-3: #241b13;
+  --line: rgba(240, 212, 168, .12); --line-2: rgba(240, 212, 168, .24);
+  --fg: #f4eadb; --fg-2: #d0bea4; --fg-3: #a68f74;
+  --acc: #e6a95a; --acc-hi: #f7d9a8; --acc-lo: #8f5f22;
+  --acc-on-dark: #e6a95a; --acc-on-light: #8a4f12; --on-acc: #1a1206;
+  --deep: #0c0805; --nav-bg: rgba(16, 12, 8, .84);
+  --tone-ink: #120b05; --tone-mid: #b4793a; --tone-hi: #f7e2bd;
+  --shade: #070402;                 /* warm black used for every shadow and scrim */
+  --cream: #f3e6cc; --cream-2: #eadab9; --cream-ink: #24190e;   /* specimen label card */
+  --pin-hi: #fff3d6; --pin: #c08a3e; --pin-lo: #5a3a12;
+  color-scheme: dark;
+}
+html[data-theme="paper"] {
+  --bg: #f4eee3; --bg-0: #eae1d0; --bg-2: #ece3d3; --bg-3: #ded2bd;
+  --line: rgba(70, 44, 20, .15); --line-2: rgba(70, 44, 20, .3);
+  --fg: #1f1711; --fg-2: #3f3329; --fg-3: #655546;
+  --acc: #8e3f16; --acc-hi: #c7773f; --acc-lo: #5e270a;
+  --acc-on-dark: #f0b483; --acc-on-light: #8e3f16; --on-acc: #ffffff;
+  --deep: #1f1711; --nav-bg: rgba(244, 238, 227, .88);
+  --tone-ink: #261c13; --tone-mid: #8b735a; --tone-hi: #f4eee3;
+  --shade: #3a2412;
+  --cream: #fbf6ec; --cream-2: #f1e7d4; --cream-ink: #24190e;
+  --pin-hi: #fff3d6; --pin: #a0522d; --pin-lo: #4a2410;
+  color-scheme: light;
+}
+/* Retired from the picker in round 4. Kept only so old links do not break; JS maps them to amber. */
+html[data-theme="ice"], html[data-theme="spectral"] { /* intentionally empty: falls back to the amber tokens on :root */ }
+
+/* ---------- 2. Marks: 11 channel marks + 7 field marks (all tonal steps of the one accent) ---------- */
+:root {
+  --m1: color-mix(in srgb, var(--acc) 40%, var(--bg));
+  --m2: color-mix(in srgb, var(--acc) 46%, var(--bg));
+  --m3: color-mix(in srgb, var(--acc) 52%, var(--bg));
+  --m4: color-mix(in srgb, var(--acc) 58%, var(--bg));
+  --m5: color-mix(in srgb, var(--acc) 64%, var(--bg));
+  --m6: color-mix(in srgb, var(--acc) 70%, var(--bg));
+  --m7: color-mix(in srgb, var(--acc) 76%, var(--bg));
+  --m8: color-mix(in srgb, var(--acc) 82%, var(--bg));
+  --m9: color-mix(in srgb, var(--acc) 88%, var(--bg));
+  --m10: color-mix(in srgb, var(--acc) 94%, var(--bg));
+  --m11: var(--acc);
+  /* map field markers: one hue; fields differ by SHAPE */
+  --f-evo: var(--acc); --f-eco: var(--acc); --f-ent: var(--acc); --f-con: var(--acc);
+  --f-bot: var(--acc); --f-phy: var(--acc); --f-sus: var(--acc);
+
+  --tone-ramp: linear-gradient(90deg, color-mix(in srgb, var(--acc) 22%, var(--bg)), var(--acc)); /* one hue, shade to full */
+  --glow: color-mix(in srgb, var(--acc) 34%, transparent);
+  --tint-soft: color-mix(in srgb, var(--acc) 10%, transparent);
+  --scrim: color-mix(in srgb, var(--shade) 66%, transparent);          /* labels on photos */
+  --scrim-strong: color-mix(in srgb, var(--shade) 80%, transparent);
+  --sh-1: 0 10px 30px -14px color-mix(in srgb, var(--shade) 60%, transparent);
+  --sh-2: 0 24px 60px -20px color-mix(in srgb, var(--shade) 70%, transparent);
+  --on-photo: #fbf1e0;                                                  /* warm white text on scrims */
+
+  --f-disp: 'Space Grotesk', 'Inter', 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', system-ui, sans-serif;
+  --f-body: 'Inter', 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --f-mono: 'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, 'Noto Sans TC', monospace;
+  --f-tc: 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif;
+  --ease: cubic-bezier(.22, 1, .36, 1);
+}
+/* warm scrollbars and selection in both palettes */
+html { scrollbar-color: color-mix(in srgb, var(--acc) 38%, var(--bg-3)) var(--bg-0); }
+::selection { background: color-mix(in srgb, var(--acc) 40%, transparent); color: var(--fg); }
+::placeholder { color: var(--fg-3); }
+
+/* ---------- 3. Palette picker (preview tool) ---------- */
+.pal { position: fixed; left: .75rem; bottom: .75rem; z-index: 90; font-family: var(--f-mono); }
+.pal-btn {
+  display: inline-flex; align-items: center; gap: .5rem; min-height: 2.5rem; padding: .45rem .75rem .45rem .55rem;
+  border-radius: .6rem; border: 1px solid var(--line-2); cursor: pointer;
+  background: color-mix(in srgb, var(--bg-2) 92%, transparent); color: var(--fg);
+  -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px);
+  font: 500 .7rem/1 var(--f-mono); letter-spacing: .08em; text-transform: uppercase;
+  box-shadow: var(--sh-1);
+}
+.pal-btn .dot { width: 1rem; height: 1rem; border-radius: 50%; background: var(--acc); box-shadow: 0 0 0 3px var(--bg), 0 0 0 4px var(--line-2); }
+.pal-btn [lang="zh-Hant"] { font-family: var(--f-tc); letter-spacing: .04em; }
+.pal-panel {
+  position: absolute; left: 0; bottom: calc(100% + .5rem); width: min(19.5rem, calc(100vw - 1.5rem));
+  border: 1px solid var(--line-2); border-radius: .8rem; padding: .85rem .9rem .9rem;
+  background: var(--bg-2); color: var(--fg); box-shadow: var(--sh-2);
+}
+.pal-panel[hidden] { display: none; }
+.pal fieldset { border: 0; margin: 0; padding: 0; min-width: 0; }
+.pal legend { padding: 0; font: 600 .8rem/1.3 var(--f-disp); color: var(--fg); }
+.pal legend [lang="zh-Hant"] { font-family: var(--f-tc); }
+.pal-note { margin: .25rem 0 .7rem; font: 400 .72rem/1.5 var(--f-body); color: var(--fg-2); }
+.pal-note [lang="zh-Hant"] { font-family: var(--f-tc); }
+.pal-opts { display: grid; gap: .35rem; }
+.pal-sw { box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--sw-acc) 30%, transparent); }
+.pal-opt { position: relative; display: grid; grid-template-columns: auto 2.6rem minmax(0, 1fr); align-items: center; gap: .6rem; padding: .45rem .5rem; border-radius: .5rem; border: 1px solid var(--line); cursor: pointer; }
+.pal-opt:hover { border-color: var(--line-2); }
+.pal-opt input { margin: 0; width: 1rem; height: 1rem; accent-color: var(--acc); }
+.pal-opt:has(input:checked) { border-color: var(--acc); background: var(--tint-soft); }
+.pal-opt:has(input:focus-visible) { outline: 2px solid var(--acc); outline-offset: 2px; }
+.pal-sw { height: 1.5rem; border-radius: .3rem; border: 1px solid var(--line-2); background: var(--sw-bg); position: relative; overflow: hidden; }
+.pal-sw::after { content: ''; position: absolute; left: .3rem; bottom: .3rem; width: 1.2rem; height: .26rem; border-radius: 2px; background: var(--sw-acc); }
+.pal-sw i { position: absolute; top: .3rem; width: 2px; height: .45rem; border-radius: 1px; } /* spectral swatch: 3 separate tick marks */
+.pal-name { font: 500 .78rem/1.25 var(--f-body); color: var(--fg); }
+.pal-name small { display: block; font: 400 .68rem/1.3 var(--f-mono); letter-spacing: .03em; color: var(--fg-2); }
+.pal-name [lang="zh-Hant"] { font-family: var(--f-tc); }
+.pal-x { position: absolute; top: .4rem; right: .4rem; width: 2rem; height: 2rem; border: 0; border-radius: .4rem; background: none; color: var(--fg-2); font-size: 1.15rem; cursor: pointer; }
+.pal-x:hover { color: var(--fg); background: var(--tint-soft); }
+.pal :focus-visible { outline: 2px solid var(--acc); outline-offset: 2px; }
+@media (max-width: 520px) { .pal-btn .lbl-en { display: none; } .pal-btn { padding-right: .6rem; } }
+/* review fix (cross-review round 3): below 1280 px the floating pill sat on top of body text
+   (e.g. the map intro at 375 px). It now docks as a slim edge tab inside the page gutter
+   (about 20 px wide, content starts at 20 px or more), so it never covers content.
+   The text labels stay in the accessibility tree (visually hidden, not display:none). */
+@media (max-width: 1279px) {
+  .pal { left: 0; bottom: 5.5rem; }
+  .pal-btn { width: 1.25rem; min-height: 3rem; padding: .5rem 0; flex-direction: column; justify-content: center; gap: .4rem;
+    border-left: 0; border-radius: 0 .55rem .55rem 0; }
+  .pal-btn .dot { width: .62rem; height: .62rem; flex: 0 0 auto; box-shadow: 0 0 0 2px var(--bg), 0 0 8px 1px var(--acc); }
+  .pal-btn [lang="zh-Hant"] { writing-mode: vertical-rl; font-size: .66rem; letter-spacing: .12em; line-height: 1; color: var(--fg-2); }
+  .pal-btn .lbl-en { display: block; position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); clip-path: inset(50%); white-space: nowrap; }
+  .pal-panel { left: .5rem; }
+}
+@media print { .pal { display: none; } }
+
+/* ---------- 4. IR view (easter egg): a tonal negative, still one hue ---------- */
+.ir-stamp { position: fixed; z-index: 70; left: 50%; top: 4.6rem; transform: translateX(-50%) rotate(-2deg); display: none;
+  border: 1.5px solid var(--acc); color: var(--acc); background: var(--bg); padding: .35rem .8rem;
+  font: 500 .72rem/1.2 var(--f-mono); letter-spacing: .16em; text-transform: uppercase; pointer-events: none; }
+html.ir .ir-stamp { display: block; }
+html.ir img:not(.keep-color) { filter: grayscale(1) invert(1) contrast(1.15) brightness(.95) url(#tone-amber) !important; }
+html.ir[data-theme="paper"] img:not(.keep-color) { filter: grayscale(1) invert(1) contrast(1.15) brightness(.95) url(#tone-paper) !important; }
+html.ir .duo::after { opacity: .85 !important; }
+.toast { position: fixed; z-index: 80; left: 1rem; right: 1rem; bottom: 4rem; max-width: 26rem; margin-left: auto; display: grid; grid-template-columns: 5.5rem minmax(0, 1fr); gap: .9rem;
+  padding: .8rem 2.2rem .8rem .8rem; border-radius: .7rem; background: var(--bg-2); border: 1px solid var(--line-2); border-left: 2px solid var(--acc);
+  box-shadow: var(--sh-2); transform: translateY(130%); opacity: 0; transition: transform .5s var(--ease), opacity .4s; pointer-events: none; visibility: hidden; }
+.toast.on { transform: none; opacity: 1; pointer-events: auto; visibility: visible; }
+.toast .duo { width: 5.5rem; height: 5.5rem; border-radius: .4rem; }
+.toast img { width: 100%; height: 100%; object-fit: cover; }
+.toast p { margin: 0; font: 400 .84rem/1.55 var(--f-body); color: var(--fg-2); }
+.toast p:lang(zh-Hant) { font-family: var(--f-tc); line-break: strict; }
+.toast p b { color: var(--fg); display: block; font: 500 .7rem/1.3 var(--f-mono); letter-spacing: .12em; text-transform: uppercase; margin-bottom: .25rem; }
+.toast .x { position: absolute; top: .35rem; right: .35rem; background: none; border: 0; color: var(--fg-2); font-size: 1.1rem; cursor: pointer; width: 2rem; height: 2rem; }
+
+/* tonal helper: a warm SVG duotone (deep warm ink -> palette mid -> warm highlight), never a cool grey.
+   Filters #tone-amber / #tone-paper live in a hidden <svg> at the top of every page. */
+.duo { position: relative; overflow: hidden; isolation: isolate; }
+/* Outside <main> only the IR toast thumbnail (part of the IR easter egg) still uses .duo. */
+.toast .duo img { filter: url(#tone-amber); }
+html[data-theme="paper"] .toast .duo img { filter: url(#tone-paper); }
+
+/* ---------- Round 8 (Ping): warm tone ONLY in "What I build & discover" (index #work) ----------
+   The research plates and figures there keep the warm tone by default and return to their published
+   colours on hover, on keyboard focus (:focus-within) or with their "Original colours" button (.orig).
+   Touch screens (hover: none): original colours by default and the buttons are hidden (nothing to toggle).
+   EVERYTHING else on all six pages (photos, posters, video posters and loops, the collaboration mosaic and
+   strips, blog covers, About plates, talk images) is shown in its original colours, always.
+   Exceptions by design: the IR easter egg (a temporary tonal negative of the page) and the post hero's dark
+   under-layer (.hero-img--mono, part of the original blog hero; the colour image sits on top of it). */
+#work .plate-img img { filter: url(#tone-amber); transition: filter .6s var(--ease), transform 1.2s var(--ease); }
+html[data-theme="paper"] #work .plate-img img { filter: url(#tone-paper); }
+#work :is(.plate, .fig):is(:hover, :focus-within) .plate-img img,
+#work .orig .plate-img img { filter: none; }
+@media (hover: none) {
+  #work .plate-img img { filter: none; }
+  #work .cm-toggle { display: none; }
+}
+.duo::after { content: none; }
+
+/* ---------- 5. Footer specimen label (easter egg, also on the post) ---------- */
+.label-wrap { perspective: 800px; width: 17rem; max-width: 100%; }
+.label { position: relative; display: block; width: 100%; height: 8.6rem; border: 0; padding: 0; background: none; cursor: pointer; transform-style: preserve-3d; transition: transform .8s var(--ease); text-align: left; color: var(--cream-ink); }
+.label.flip { transform: rotateY(180deg); }
+.label .face { position: absolute; inset: 0; backface-visibility: hidden; -webkit-backface-visibility: hidden; border-radius: .25rem; padding: .8rem .95rem;
+  background: var(--cream); box-shadow: 0 14px 30px -14px color-mix(in srgb, var(--shade) 70%, transparent); font-family: var(--f-mono); font-size: .7rem; line-height: 1.55; border: 1px solid color-mix(in srgb, var(--cream-ink) 10%, transparent); }
+.label .face::before { content: ''; position: absolute; left: 50%; top: -6px; width: 9px; height: 9px; border-radius: 50%; transform: translateX(-50%); background: radial-gradient(circle at 35% 35%, var(--pin-hi), var(--pin) 60%, var(--pin-lo)); box-shadow: 0 2px 3px color-mix(in srgb, var(--shade) 60%, transparent); }
+.label .back { transform: rotateY(180deg); background: var(--cream-2); }
+.label .face b { display: block; font-family: var(--f-disp); font-size: .95rem; font-weight: 600; letter-spacing: -.01em; margin-bottom: .25rem; }
+.label .face b:lang(zh-Hant) { font-family: var(--f-tc); }
+.label .face .hr { display: block; height: 1px; background: color-mix(in srgb, var(--cream-ink) 25%, transparent); margin: .35rem 0; }
+.label .face .idx { position: absolute; right: .7rem; top: .75rem; width: 2px; height: 12px; border-radius: 1px; background: var(--m4); }
+.label .face .idx { background: var(--acc-on-light); }
+.label .face [lang="zh-Hant"] { font-family: var(--f-tc); font-size: .76rem; letter-spacing: .02em; }
+.label-hint { margin-top: .55rem; font-size: .72rem; color: var(--fg-3); }
+
+/* ---------- 6. Shared bits ---------- */
+html[data-reading="en"] [data-lang="zh"],
+html[data-reading="zh"] [data-lang="en"] { display: none !important; }
+.sr-only { position: absolute !important; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+html.tab-hidden * { animation-play-state: paused !important; }
+@media (prefers-reduced-motion: reduce) {
+  .toast, .duo::after { transition: none !important; }
+  .label { transition: none !important; }
+  .label.flip { transform: none; }
+  .label.flip .front { visibility: hidden; }
+  .label.flip .back { transform: none; }
+}
+
+/* ROUND 14: firefly "back to top" lives in theme.css because every page (incl. the post skin) loads it */
+/* Firefly "back to top" (replaces the "Real fact" corner). 44 px target in the bottom-right gutter */
+.ff-top { position: fixed; z-index: 55; right: max(.75rem, env(safe-area-inset-right)); bottom: max(.75rem, env(safe-area-inset-bottom)); width: 2.75rem; height: 2.75rem; padding: 0; border-radius: 50%;
+  border: 1px solid var(--line-2); background: color-mix(in srgb, var(--bg-2) 88%, transparent); backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); color: var(--acc); cursor: pointer;
+  box-shadow: var(--sh-1); opacity: 0; visibility: hidden; transform: translateY(10px) scale(.9); transition: opacity .35s var(--ease), transform .35s var(--ease), visibility 0s linear .35s, border-color .25s; }
+.ff-top.on { opacity: 1; visibility: visible; transform: none; transition: opacity .35s var(--ease), transform .35s var(--ease), visibility 0s, border-color .25s; }
+.ff-top:hover, .ff-top:focus-visible { border-color: var(--acc); }
+.ff-top svg { width: 100%; height: 100%; overflow: visible; display: block; }
+.ff-top .ff-glow { fill: var(--acc); opacity: .22; transform-origin: 20px 25px; animation: ff-pulse 2.6s ease-in-out infinite; }
+.ff-top .ff-wing { fill: color-mix(in srgb, var(--fg) 30%, transparent); transform-origin: 20px 18px; }
+.ff-top .ff-body { fill: var(--fg-2); }
+.ff-top .ff-tail { fill: var(--acc-hi); filter: drop-shadow(0 0 3px var(--acc)); animation: ff-tail 2.6s ease-in-out infinite; }
+.ff-top .ff-ant, .ff-top .ff-arrow { fill: none; stroke: var(--fg-2); stroke-width: 1; stroke-linecap: round; stroke-linejoin: round; }
+.ff-top .ff-arrow { stroke: var(--acc); stroke-width: 1.4; transition: opacity .2s; }
+.ff-top .ff-bug { transition: transform .9s cubic-bezier(.5, 0, .7, .4), opacity .9s ease-in; }
+.ff-top:hover .ff-bug { transform: translateY(-2px); }
+.ff-top:hover .ff-wing { animation: ff-flap .16s ease-in-out infinite alternate; }
+.ff-top.fly .ff-bug { transform: translateY(-60vh) rotate(-8deg); opacity: 0; }
+.ff-top.fly .ff-wing { animation: ff-flap .1s ease-in-out infinite alternate; }
+.ff-top.fly .ff-arrow { opacity: 0; }
+.ff-tip { position: absolute; right: calc(100% + .5rem); top: 50%; transform: translateY(-50%); white-space: nowrap; font: 500 .66rem/1 var(--f-mono); letter-spacing: .1em; text-transform: uppercase;
+  color: var(--fg); background: var(--bg-2); border: 1px solid var(--line-2); border-radius: .3rem; padding: .4rem .5rem; opacity: 0; pointer-events: none; transition: opacity .2s; }
+.ff-tip [lang="zh-Hant"] { font-family: var(--f-tc); letter-spacing: .05em; font-size: .76rem; text-transform: none; }
+.ff-top:hover .ff-tip, .ff-top:focus-visible .ff-tip { opacity: 1; }
+@media (hover: none) { .ff-tip { display: none; } }
+@keyframes ff-pulse { 0%, 100% { opacity: .12; transform: scale(.8); } 50% { opacity: .32; transform: scale(1.1); } }
+@keyframes ff-tail { 0%, 100% { opacity: .75; } 50% { opacity: 1; } }
+@keyframes ff-flap { from { transform: scaleY(1); } to { transform: scaleY(.55); } }
+@media (prefers-reduced-motion: reduce) { .ff-top, .ff-top.on, .ff-top .ff-bug { transition: none !important; } .ff-top .ff-glow, .ff-top .ff-tail, .ff-top .ff-wing { animation: none !important; } .ff-top .ff-glow { opacity: .22; } }
+html.ir .ff-top { filter: none; }

@@ -1,0 +1,281 @@
+/* ==========================================================
+   f-spectrum-atlas post skin (adapted from e-atlas-lab). Round 4: warm Amber / Paper inks, no cool literals.
+   Loaded AFTER ../../blog/blog-post.css and theme.css. Restyle only: fonts, colours, hero, nav, footer.
+   Structure, TOC rail, numbered sections, key lines, quotes,
+   figures, share and end mark come from the original blog files.
+   Choice: theme-coloured nav, dark hero and outro. Round 6f: the long-reading
+   body follows the palette: Day = light "lab paper", Night = dark warm surface.
+   Every teal / amber pair and every multi-hue gradient of the
+   original blog is remapped to the one accent hue.
+   ========================================================== */
+/* round 4: Amber + Paper only; the reading paper and every ink are warm (hue 25 to 40 degrees) */
+:root, html[data-theme="amber"] { --read-bg: #f6efe3; --read-bg-2: #ece2d1; --read-card: #fbf6ec; }
+html[data-theme="paper"] { --read-bg: #f4eee3; --read-bg-2: #eae1d0; --read-card: #fbf7ef; }
+:root {
+  --read-acc: var(--acc-on-light);   /* round 6f: accent on the reading surface (Day = sienna ink; Night overrides below) */
+  /* blog tokens, remapped */
+  --c-teal: var(--read-acc);
+  --c-amber: var(--read-acc);
+  --c-deep: var(--deep);
+  --c-primary: var(--deep);
+  --accent-grad: linear-gradient(90deg, var(--acc-lo), var(--acc-hi));      /* one hue, two shades */
+  --accent-grad-v: linear-gradient(180deg, var(--acc-lo), var(--acc-hi));
+  --paper: var(--read-bg);
+  --paper-2: var(--read-bg-2);
+  --ink: #1f1711;
+  --ink-body: #3a2f25;
+  --ink-muted: #66574a;
+  --rule: rgba(60, 38, 18, .14);
+  --f-display: 'Space Grotesk', 'Inter', 'Noto Sans TC', sans-serif;
+  --f-zh-sans: 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif;
+  --f-zh-serif: 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif;
+  --grain: none;
+  --hl: color-mix(in srgb, var(--acc) 22%, transparent);
+  --hl-strong: color-mix(in srgb, var(--acc) 38%, transparent);
+}
+body.post-page { font-family: var(--f-body); background: var(--read-bg); color: var(--ink-body); }
+::selection { background: var(--hl-strong); }
+h1, h2, h3 { font-family: var(--f-disp); letter-spacing: -.02em; }
+:focus-visible { outline: 2px solid var(--acc); outline-offset: 3px; }
+.essay-body :focus-visible { outline-color: var(--read-acc); }
+.skip { position: absolute; left: 1rem; top: -4rem; z-index: 100; background: var(--fg); color: var(--bg); padding: .6rem 1rem; border-radius: .4rem; font: 600 .85rem/1 var(--f-body); text-decoration: none; }
+.skip:focus { top: 1rem; }
+
+/* ---------- Nav (round 15): the same header as index / about / blog ----------
+   The rules below are copied verbatim from style.css "NAV (C) + running head (A)" (keep in sync).
+   The post does not load style.css (its global rules would fight the blog CSS), so the base the
+   nav inherits there (font, size, colour, .wrap, --nav-h) is restated here, and Tailwind preflight
+   (svg display:block, button resets) is neutralised inside the header. */
+:root { --wrap: 76rem; --nav-h: 3.75rem; }
+.post-page .nav { font-family: var(--f-body); font-size: 1rem; line-height: 1.65; color: var(--fg); -webkit-font-smoothing: antialiased; }
+.post-page .nav .wrap { width: 100%; max-width: var(--wrap); margin: 0 auto; padding: 0 1.25rem; }
+@media (min-width: 768px) { .post-page .nav .wrap { padding: 0 2rem; } }
+.post-page .nav a { color: inherit; }
+.post-page .nav .brand { color: var(--fg); }
+.post-page .nav-links a { color: var(--fg-2); }
+.post-page .nav-links a:hover, .post-page .nav-links a[aria-current="page"] { color: var(--fg); }
+.post-page .mobile-menu a { color: var(--fg); }
+.post-page .mobile-menu a[aria-current="page"] { color: var(--acc); }
+.post-page .nav svg { display: inline-block; vertical-align: baseline; }
+/* the reading paper behind the post is light: lay the translucent nav colour over the palette background so the
+   bar has exactly the colour it has on index / blog (it was a lighter grey here before round 15) */
+.post-page .nav.nav { background: linear-gradient(var(--nav-bg), var(--nav-bg)), var(--bg); }
+:where(.post-page .nav) :lang(zh-Hant) { line-break: strict; text-wrap: pretty; letter-spacing: .02em; }   /* = style.css base rule */
+.post-page .nav :focus-visible { outline: 2px solid var(--acc); outline-offset: 3px; border-radius: 4px; }
+.nav { position: sticky; top: 0; z-index: 50; height: var(--nav-h);
+  background: var(--nav-bg); -webkit-backdrop-filter: blur(14px) saturate(1.3); backdrop-filter: blur(14px) saturate(1.3);
+  border-bottom: 1px solid var(--line); }
+.nav .wrap { height: 100%; display: flex; align-items: center; gap: 1rem; }
+.brand { display: inline-flex; align-items: center; gap: .65rem; text-decoration: none; font-family: var(--f-disp); font-weight: 600; letter-spacing: -.01em; white-space: nowrap; }
+.brand-mark { display: grid; grid-template-columns: repeat(11, 3px); gap: 2px; height: 16px; align-items: end; }
+.brand-mark i { display: block; height: 7px; border-radius: 1px; background: var(--fg-3); opacity: .45; transition: height .35s var(--ease), opacity .35s, background .35s; }
+.brand-mark i.on { height: 16px; opacity: 1; background: var(--c, var(--acc)); }
+.brand small { font-family: var(--f-tc); font-weight: 500; color: var(--fg-3); font-size: .8rem; letter-spacing: .08em; flex-shrink: 0; }   /* round 4 chair fix: 詹偉平 wrapped to two lines when the running head shows at 1320 to 1440 px */
+@media (max-width: 480px) { .brand small { display: none; } }
+.running-head { display: none; font: 500 .68rem/1 var(--f-mono); letter-spacing: .14em; text-transform: uppercase; color: var(--fg-3); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 14rem; }
+.running-head::before { content: ''; display: inline-block; width: 1px; height: .8rem; background: var(--line-2); margin-right: .8rem; vertical-align: -1px; }
+.running-head:lang(zh-Hant) { font-family: var(--f-tc); letter-spacing: .08em; font-size: .78rem; }
+@media (min-width: 1320px) { .running-head { display: inline-block; } }
+.nav-links { display: none; margin-left: auto; gap: .15rem; }
+.nav-links a { font-family: var(--f-mono); font-size: .7rem; letter-spacing: .09em; text-transform: uppercase;
+  text-decoration: none; color: var(--fg-2); padding: .45rem .55rem; border-radius: .4rem; transition: color .2s, background .2s; white-space: nowrap; }
+.nav-links a:lang(zh-Hant), html[data-reading="zh"] .nav-links a { font-family: var(--f-tc); font-size: .86rem; letter-spacing: .06em; }
+.nav-links a:hover { color: var(--fg); background: var(--tint-soft); }
+.nav-links a[aria-current="page"] { color: var(--fg); background: var(--tint-soft); box-shadow: inset 0 -2px 0 var(--acc); }
+@media (min-width: 1100px) { .nav-links { display: flex; } }
+.nav-right { margin-left: auto; display: flex; align-items: center; gap: .5rem; }
+@media (min-width: 1100px) { .nav-right { margin-left: .5rem; } }
+.lang { display: inline-flex; padding: 3px; border-radius: 999px; border: 1px solid var(--line-2); background: var(--tint-soft); }
+.lang button { font: 500 .72rem/1 var(--f-mono); letter-spacing: .06em; color: var(--fg-2); background: none; border: 0; cursor: pointer;
+  padding: .45rem .7rem; border-radius: 999px; min-width: 2.8rem; min-height: 2rem; white-space: nowrap; transition: color .2s, background .2s; }
+.lang button[lang="zh-Hant"] { font-family: var(--f-tc); font-size: .78rem; }
+.lang button[aria-pressed="true"] { background: var(--fg); color: var(--bg); }
+.menu-btn { display: inline-flex; align-items: center; justify-content: center; width: 2.6rem; height: 2.6rem; border-radius: .55rem;
+  border: 1px solid var(--line-2); background: none; color: var(--fg); cursor: pointer; }
+@media (min-width: 1100px) { .menu-btn { display: none; } }
+.menu-btn svg { width: 18px; height: 18px; }
+.mobile-menu { position: absolute; top: var(--nav-h); left: 0; right: 0; background: var(--bg); border-bottom: 1px solid var(--line-2);
+  padding: .75rem 1.25rem 1.25rem; display: none; max-height: calc(100vh - var(--nav-h)); overflow: auto; }
+.mobile-menu.open { display: grid; gap: .1rem; }
+.mobile-menu a { padding: .7rem .25rem; text-decoration: none; color: var(--fg); border-bottom: 1px solid var(--line); font-family: var(--f-disp); font-size: 1.05rem; }
+.mobile-menu a[aria-current="page"] { color: var(--acc); }
+.mobile-menu a span.n { font-family: var(--f-mono); font-size: .72rem; color: var(--fg-3); margin-right: .7rem; }
+@media (min-width: 1320px) and (max-width: 1599px) { .running-head { max-width: 7.5rem; } }   /* = style.css round 6 */
+
+/* ---------- Reading bar ---------- */
+.read-progress { background: var(--acc); box-shadow: 0 0 12px var(--glow); }
+
+/* ---------- Hero: the cover as a plate in the instrument ---------- */
+.essay-hero { background: var(--deep); }
+.essay-hero::after {
+  content: ''; position: absolute; inset: 14px; z-index: 3; pointer-events: none; border: 1px solid color-mix(in srgb, var(--on-photo) 22%, transparent); border-radius: .4rem;
+  background:
+    repeating-linear-gradient(90deg, color-mix(in srgb, var(--on-photo) 40%, transparent) 0 1px, transparent 1px 24px) top / 100% 7px no-repeat,
+    repeating-linear-gradient(90deg, color-mix(in srgb, var(--on-photo) 40%, transparent) 0 1px, transparent 1px 24px) bottom / 100% 7px no-repeat;
+}
+.hero-img--mono { filter: contrast(1.15) brightness(.5) url(#tone-amber); }
+html[data-theme="paper"] .hero-img--mono { filter: contrast(1.15) brightness(.5) url(#tone-paper); }
+.essay-hero-shade {
+  background:
+    linear-gradient(90deg, color-mix(in srgb, var(--shade) 80%, transparent) 0%, color-mix(in srgb, var(--shade) 42%, transparent) 48%, color-mix(in srgb, var(--shade) 5%, transparent) 74%),
+    linear-gradient(180deg, color-mix(in srgb, var(--shade) 55%, transparent) 0%, color-mix(in srgb, var(--shade) 18%, transparent) 30%, color-mix(in srgb, var(--shade) 82%, transparent) 68%, color-mix(in srgb, var(--shade) 97%, transparent) 100%),
+    radial-gradient(ellipse at 0% 100%, color-mix(in srgb, var(--acc-on-dark) 20%, transparent), transparent 55%);
+}
+.scan-line { box-shadow: 0 0 16px 3px var(--acc-on-dark); }
+.scan-line::after { background: var(--acc-on-dark); opacity: .2; }
+.hero-spectrum { height: 3px; background: var(--accent-grad); }
+.post-title { font-family: var(--f-disp); font-weight: 600; letter-spacing: -.035em; line-height: 1.02; text-shadow: none; }
+.post-title:lang(zh) { font-family: var(--f-tc); font-weight: 700; letter-spacing: .04em; line-height: 1.32; }
+.post-excerpt { color: color-mix(in srgb, var(--on-photo) 82%, transparent); }
+.post-excerpt:lang(zh) { font-family: var(--f-tc); }
+.specimen-row { font-family: var(--f-mono); color: color-mix(in srgb, var(--on-photo) 74%, transparent); }
+.specimen-row .no { color: var(--on-photo); border-color: color-mix(in srgb, var(--on-photo) 40%, transparent); border-radius: .25rem; }
+.specimen-row .sep { background: color-mix(in srgb, var(--on-photo) 30%, transparent); }
+.specimen-row .tag, .specimen-row .tag:nth-of-type(odd) { color: var(--acc-on-dark); }
+.post-back { background: var(--scrim); border-color: color-mix(in srgb, var(--on-photo) 20%, transparent); color: color-mix(in srgb, var(--on-photo) 86%, transparent); }
+.post-back:hover { background: var(--scrim-strong); border-color: color-mix(in srgb, var(--on-photo) 32%, transparent); }
+.lang-toggle::before { background: var(--on-photo); box-shadow: 0 4px 14px -4px var(--glow); }
+.lang-toggle button { font-family: var(--f-mono); color: color-mix(in srgb, var(--on-photo) 76%, transparent); }
+.lang-toggle button[data-set-lang="zh"] { font-family: var(--f-tc); }
+.lang-toggle button[aria-pressed="true"] { color: var(--tone-ink); }
+.lang-toggle button:not([aria-pressed="true"]):hover { color: var(--on-photo); }
+.lang-toggle button:focus-visible, .post-back:focus-visible { outline-color: var(--acc-on-dark); }
+.scroll-cue i::after { background: var(--acc-on-dark); }
+.byline img, .byline .avatar-initials { box-shadow: 0 0 0 2px color-mix(in srgb, var(--on-photo) 85%, transparent); }
+.byline-meta { color: color-mix(in srgb, var(--on-photo) 72%, transparent); }
+.byline-name, .post-title, .essay-hero { color: var(--on-photo); }
+.scroll-cue { color: color-mix(in srgb, var(--on-photo) 60%, transparent); }
+.scroll-cue i { background: color-mix(in srgb, var(--on-photo) 18%, transparent); }
+.cover-note { color: color-mix(in srgb, var(--on-photo) 60%, transparent) !important; }
+.avatar-initials { background: var(--deep); }
+
+/* ---------- Body: light lab paper ---------- */
+.essay-body { background: linear-gradient(90deg, rgba(60, 38, 18, .035) 1px, transparent 1px) 0 0 / 48px 48px, var(--read-bg); }
+.essay-body::before { display: none; }
+.rail-count { font-family: var(--f-disp); font-weight: 500; letter-spacing: -.04em; }
+.rail-label, .rail-count small { color: var(--ink-muted); }
+.toc a { color: var(--ink-muted); }
+.toc a.active, .toc a:hover { color: var(--ink); }
+.prose-post { font-family: var(--f-body); color: var(--ink-body); }
+.prose-post:lang(zh) { font-family: var(--f-tc); }
+.prose-post h2 { font-family: var(--f-disp); font-weight: 600; letter-spacing: -.025em; }
+.prose-post:lang(zh) h2 { font-family: var(--f-tc); font-weight: 700; letter-spacing: .03em; }
+.prose-post h2 .h-idx { color: var(--read-acc); }
+.prose-post h2 .h-idx::before { content: '§ '; white-space: pre; margin-right: -.55rem; }
+.prose-post p a { color: var(--read-acc); background-image: linear-gradient(currentColor, currentColor), linear-gradient(var(--hl-strong), var(--hl-strong)); }
+.prose-post p a:hover { color: var(--ink); }
+.prose-post:lang(en) .lead::first-letter { background: none; -webkit-background-clip: initial; background-clip: initial; color: var(--read-acc); font-weight: 600; }
+.mark { background-image: linear-gradient(transparent 60%, var(--hl) 60%, var(--hl) 92%, transparent 92%); }
+.key--amber .mark { background-image: linear-gradient(transparent 60%, var(--hl-strong) 60%, var(--hl-strong) 92%, transparent 92%); }
+.contrast-item { border-radius: .6rem; }
+.contrast-item--to { background: var(--read-card); border-color: color-mix(in srgb, var(--read-acc) 45%, transparent); }
+.contrast-arrow { color: var(--read-acc); }
+.pull p { font-family: var(--f-disp); font-weight: 500; letter-spacing: -.02em; }
+.pull p:lang(zh) { font-family: var(--f-tc); font-weight: 700; }
+.pull-mark { background: none !important; -webkit-background-clip: initial !important; background-clip: initial !important; color: var(--read-acc) !important; }
+.flow { border-radius: .8rem; background: var(--deep); color: var(--on-photo); }
+.flow-step { background: color-mix(in srgb, var(--on-photo) 8%, transparent); border-color: color-mix(in srgb, var(--on-photo) 20%, transparent); }
+.flow-step:hover { background: color-mix(in srgb, var(--on-photo) 16%, transparent); border-color: color-mix(in srgb, var(--on-photo) 40%, transparent); }
+.flow-step--last { color: color-mix(in srgb, var(--on-photo) 68%, transparent); }
+.reading-link, .share-panel { background: var(--read-card) !important; }
+.post-figure-frame { box-shadow: 0 26px 50px -34px color-mix(in srgb, var(--shade) 55%, transparent); }
+.reading-link:hover { box-shadow: 0 18px 32px -20px color-mix(in srgb, var(--shade) 45%, transparent); }
+.author-card { box-shadow: 0 20px 40px -30px color-mix(in srgb, var(--shade) 70%, transparent); }
+.flow::before { background: radial-gradient(circle at 12% 0%, color-mix(in srgb, var(--acc-on-dark) 26%, transparent), transparent 55%); }
+.flow-step { font-family: var(--f-body); }
+.flow-step b, .flow-step--last b { color: var(--acc-on-dark); }
+.flow-arrow { color: color-mix(in srgb, var(--on-photo) 60%, transparent); }
+.flow.in .flow-step--last { animation-name: e-breathe; }
+@keyframes e-breathe { 50% { border-color: var(--acc-on-dark); color: var(--on-photo); } }
+.prose-post .flow-caption { color: color-mix(in srgb, var(--on-photo) 70%, transparent); }
+.post-figure-frame { border-radius: .6rem; border: 1px solid var(--rule); }
+.post-figure figcaption::before { color: var(--read-acc); }
+.reading-link { border-radius: .6rem; }
+.reading-link svg { color: var(--read-acc); }
+.share-panel { border-radius: .8rem; }
+.end-mark i { background: var(--read-acc) !important; }
+.end-mark i:nth-child(1) { --c: var(--read-acc) !important; filter: opacity(.35); }
+.end-mark i:nth-child(2) { filter: opacity(.65); }
+.end-mark::before, .end-mark::after { content: ''; align-self: center; width: 3rem; height: 1px; background: var(--rule); }
+
+/* Author card + outro */
+.ac-inner { background: radial-gradient(circle at 0% 0%, color-mix(in srgb, var(--acc-on-dark) 26%, transparent), transparent 55%), var(--deep) !important; }
+.ac-kicker, .next-kicker { color: var(--acc-on-dark); }
+.ac-name, .next-title, .more-card-title { font-family: var(--f-disp); font-weight: 600; letter-spacing: -.02em; }
+.next-title:lang(zh), .more-card-title:lang(zh) { font-family: var(--f-tc); font-weight: 700; letter-spacing: .03em; }
+.essay-next, .ac-inner, .next-title, .more-card-title { color: var(--on-photo); }
+.essay-next { background: var(--deep); }
+.ac-art { border-color: color-mix(in srgb, var(--on-photo) 20%, transparent); }
+.ac-foot a { color: color-mix(in srgb, var(--on-photo) 84%, transparent); border-color: color-mix(in srgb, var(--on-photo) 22%, transparent); }
+.ac-foot a:hover { background: var(--on-photo); border-color: var(--on-photo); color: var(--deep); }
+.btn-spectral { color: var(--on-photo); background: color-mix(in srgb, var(--on-photo) 6%, transparent); }
+.btn-spectral:hover { background: color-mix(in srgb, var(--on-photo) 12%, transparent); }
+.more-card { background: color-mix(in srgb, var(--on-photo) 4%, transparent); border-color: color-mix(in srgb, var(--on-photo) 9%, transparent); }
+.essay-next::after { background: radial-gradient(closest-side, color-mix(in srgb, var(--acc-on-dark) 14%, transparent), transparent); }
+.more-card:hover { border-color: var(--acc-on-dark); }
+.more-card-date { color: color-mix(in srgb, var(--on-photo) 68%, transparent); }
+.btn-spectral { font-family: var(--f-mono); }
+.btn-spectral::before { background: var(--acc-on-dark) !important; }
+
+/* ---------- Footer ---------- */
+.wpc-footer { background: var(--bg-0); position: relative; border-top: 1px solid var(--line); }
+.wpc-footer::before { content: ''; position: absolute; left: 0; right: 0; top: -1px; height: 2px; background: var(--tone-ramp); }
+.wpc-footer > div { border-top: 0 !important; }
+.wpc-footer .footer-brand { font-family: var(--f-disp); font-weight: 600; letter-spacing: -.01em; color: var(--fg); }
+.wpc-footer .foot-sub, .wpc-footer .foot-copy { color: var(--fg-3); }
+.wpc-footer a { color: var(--fg-2); }
+.wpc-footer a:hover { color: var(--acc); }
+.concept-note { display: block; margin-top: .35rem; font-family: var(--f-mono); letter-spacing: .08em; text-transform: uppercase; font-size: .66rem; }
+
+/* ---------- Footer specimen label (easter egg) ---------- */
+.wpc-footer .label-wrap { margin: 1.6rem auto 0; text-align: left; }
+.wpc-footer .label-hint { text-align: center; color: var(--fg-2); }
+.ir-btn { font: 500 .68rem/1 var(--f-mono); letter-spacing: .12em; color: var(--fg-2); background: none; border: 1px dashed var(--line-2); border-radius: .3rem; padding: .4rem .55rem; cursor: pointer; margin-left: .6rem; }
+.ir-btn:hover, .ir-btn[aria-pressed="true"] { color: var(--acc); border-color: var(--acc); }
+.toast { bottom: 4.2rem; }
+
+/* IR view on the post: body photos go tonal negative too */
+html.ir .essay-body { background: var(--read-bg-2); }
+
+/* 中文 short lines: no justify gaps */
+.prose-post:lang(zh) h2, .prose-post:lang(zh) .key, .prose-post:lang(zh) .lead, .prose-post:lang(zh) .pull p { text-align: start; }
+@media (max-width: 480px) { .prose-post:lang(zh) h2 { font-size: 1.4rem; } }
+
+/* Reduced motion: also stop the blog's own loops */
+@media (prefers-reduced-motion: reduce) {
+  .flow.in .flow-step--last, .flow-step--last, .contrast.in .contrast-arrow, .contrast-arrow { animation: none !important; }
+}
+
+/* ==========================================================
+   Round 6f: Night (data-theme="amber") reads on a dark warm surface.
+   Before, the article body stayed light "lab paper" in both palettes, so the
+   picker seemed to do nothing on post pages. Day (paper) is unchanged.
+   Contrast on --read-bg #120d09: ink #f4eadb 16.6:1, body #e2d3bd 13.6:1,
+   muted #b7a185 7.9:1, accent #e6a95a 9.6:1 (all AA, most AAA).
+   ========================================================== */
+html[data-theme="amber"] {
+  --read-bg: #120d09; --read-bg-2: #1b140e; --read-card: #1d1610;
+  --ink: #f4eadb; --ink-body: #e2d3bd; --ink-muted: #b7a185;
+  --rule: rgba(240, 212, 168, .16);
+  --read-acc: #e6a95a;
+  --c-teal: var(--read-acc); --c-amber: var(--read-acc);
+  --hl: rgba(230, 169, 90, .2); --hl-strong: rgba(230, 169, 90, .32);
+}
+html[data-theme="amber"] .essay-body { background: linear-gradient(90deg, rgba(240, 212, 168, .03) 1px, transparent 1px) 0 0 / 48px 48px, var(--read-bg); }
+html[data-theme="amber"] .essay-hero { border-bottom: 1px solid var(--line); }
+/* dark boxes inside a dark page: a hairline keeps them distinct */
+html[data-theme="amber"] .flow, html[data-theme="amber"] .author-card, html[data-theme="amber"] .reading-link,
+html[data-theme="amber"] .share-panel, html[data-theme="amber"] .contrast-item { border: 1px solid var(--rule); }
+html[data-theme="amber"] .essay-next { border-top: 1px solid var(--line); }
+/* share buttons (share.css paints them grey ink on white) */
+.share-kit .sk-copy { --brand: var(--read-acc); }
+.share-kit .sk-btn:not(:hover):not(:focus-visible):not(.done) { color: var(--ink-body); border-color: var(--rule); }   /* warm ink, not share.css's cool grey */
+html[data-theme="amber"] .share-kit .sk-btn { color: var(--ink-body); background: var(--read-bg); border-color: var(--rule); }
+html[data-theme="amber"] .share-kit .sk-btn:hover, html[data-theme="amber"] .share-kit .sk-btn:focus-visible { color: #fff; background: var(--brand); border-color: var(--brand); }
+html[data-theme="amber"] .share-kit .sk-copy:hover, html[data-theme="amber"] .share-kit .sk-copy:focus-visible,
+html[data-theme="amber"] .share-kit .sk-copy.done { color: var(--on-acc); }
+html[data-theme="amber"] .share-kit .sk-x, html[data-theme="amber"] .share-kit .sk-threads { --brand: #f4eadb; }
+html[data-theme="amber"] .share-kit .sk-x:hover, html[data-theme="amber"] .share-kit .sk-threads:hover,
+html[data-theme="amber"] .share-kit .sk-x:focus-visible, html[data-theme="amber"] .share-kit .sk-threads:focus-visible { color: #120d09; }
+html[data-theme="amber"] .post-figure-frame img { filter: brightness(.94); }
+html[data-theme="amber"] ::selection { color: var(--ink); }
