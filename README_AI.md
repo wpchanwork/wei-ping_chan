@@ -246,7 +246,8 @@ Field photos for the marquee: add `{caption: {en, zh}, photoId: "<file name with
 - Traditional Chinese with Taiwan usage (臺灣/台灣 as in the source, 資料 not 數據, 影片 not 視頻,
   軟體, 網站, 專案).
 - Titles, exactly: **Founder & CEO, BioNarr** (BioNarr 創辦人暨執行長); **Co-founder, SOS Foundation**
-  (SOS基金會 共同創辦人), linked to https://www.sos-network.org/ (new tab,
+  (SOS基金會 共同創辦人), except the home hero role list (top of `index.html`), which says
+  **Co-founder, Sustainability of Sustainability Foundation (SOS Foundation)** (Ping, 2026-12-04); linked to https://www.sos-network.org/ (new tab,
   `rel="noopener noreferrer"`), described as a **501(c)(3) public charity** (501(c)(3) 公益慈善組織);
   **Associate, Department of Organismic and Evolutionary Biology (OEB), Harvard University**
   (哈佛大學有機體與演化生物學系（OEB）研究專員). Never write "former" about Harvard.
