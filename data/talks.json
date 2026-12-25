@@ -77,7 +77,8 @@
      "zh": "講者與聽眾交流，Ecotone Vol. 01，臺大，2026"
     }
    }
-  ]
+  ],
+  "videoUploadDate": "2026-12-02"
  },
  {
   "id": "talk-env-edu-2026",
@@ -199,7 +200,8 @@
      "zh": "三人在投影幕前合影，國立中山大學，2026"
     }
    }
-  ]
+  ],
+  "videoUploadDate": "2026-12-02"
  },
  {
   "id": "talk-harvard-table-2026",
@@ -247,7 +249,8 @@
      900
     ]
    }
-  ]
+  ],
+  "videoUploadDate": "2026-12-02"
  },
  {
   "id": "talk-mcz-2026",
@@ -290,7 +293,8 @@
   "posterAlt": {
    "en": "Poster for the talk Planning for the Future of Biodiversity Digitization",
    "zh": "「規劃生物多樣性數位化的未來」演講海報"
-  }
+  },
+  "videoUploadDate": "2026-04-12"
  },
  {
   "id": "talk-tzuchi-2025",
@@ -362,7 +366,8 @@
      "zh": "演講後的合照，慈濟基金會，美國劍橋，2025"
     }
    }
-  ]
+  ],
+  "videoUploadDate": "2025-08-11"
  },
  {
   "id": "talk-htsa-2025",
@@ -416,6 +421,7 @@
      "zh": "標題投影片「全球氣候變遷 Run away」與聽眾，HTSA × MIT-ROCSA 8×8 Talks，2025"
     }
    }
-  ]
+  ],
+  "videoUploadDate": "2025-03-31"
  }
 ]

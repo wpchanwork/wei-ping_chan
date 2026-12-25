@@ -1,0 +1,1271 @@
+{
+ "_note": "One entry per paper page (research/<slug>.html). Edit here, then run python tools/build.py. '~' in 中文 text = line-break mark (U+200B). yt = YouTube id of the full film (empty: page says it is coming), ytDate = its publish date.",
+ "papers": [
+  {
+   "slug": "moths-and-light",
+   "ref": 1,
+   "plate": "VIII",
+   "icon": "lamp",
+   "year": "2025",
+   "title": "Historical behavioural data disentangle evolutionary and environmental drivers of recent declines in insect attraction to light",
+   "authors": "<b>WP Chan</b> et al.",
+   "journal": "Proc. R. Soc. B",
+   "cite": "292: 20252319",
+   "url": "https://doi.org/10.1098/rspb.2025.2319",
+   "hook": {
+    "en": "Did moths stop loving light?",
+    "zh": "蛾不再愛光了嗎？"
+   },
+   "msg": {
+    "en": "Moths have not lost their attraction to light. The night around them has changed, and that affects how we count insects.",
+    "zh": "蛾並沒有失去趨光性。改變的是牠們周圍的夜晚，而這會影響我們怎麼計算昆蟲的數量。"
+   },
+   "fields": {
+    "en": [
+     "A 1967 experiment",
+     "Animal behaviour",
+     "Optics of the night",
+     "Satellite images"
+    ],
+    "zh": [
+     "1967 年的實驗",
+     "動物行為",
+     "夜間光學",
+     "衛星影像"
+    ]
+   },
+   "quiz": {
+    "q": {
+     "en": "In 1967, most of the tested moths went toward a lamp on a dark shore. Repeated in 2024 on a dark, open hilltop, how many of every 100 moths went toward the light?",
+     "zh": "1967 年，在黑暗海岸的試驗裡，大多數蛾飛向了燈。2024 年在黑暗空曠的山頂重做一次，每 100 隻蛾有幾隻飛向光？"
+    },
+    "o": [
+     {
+      "en": "About 30",
+      "zh": "約 30 隻"
+     },
+     {
+      "en": "About 60",
+      "zh": "約 60 隻"
+     },
+     {
+      "en": "About 90",
+      "zh": "約 90 隻"
+     }
+    ],
+    "a": 2,
+    "dots": [
+     89,
+     100
+    ],
+    "r": {
+     "en": "89 of every 100, almost the same as in 1967. In an enclosed forest it was 64. The setting matters.",
+     "zh": "每 100 隻有 89 隻，和 1967 年幾乎一樣。換到封閉的森林裡，則是 64 隻。環境很重要。"
+    }
+   },
+   "facts": [
+    [
+     "87.5%",
+     "went toward the light in 1967",
+     "1967 年飛向光的比例"
+    ],
+    [
+     "89%",
+     "on an open, dark hilltop in Maine, 2024",
+     "2024 年，緬因州空曠黑暗的山頂"
+    ],
+    [
+     "64%",
+     "in an enclosed forest in Massachusetts, 2023",
+     "2023 年，麻州封閉的森林"
+    ]
+   ],
+   "story": [
+    [
+     "Scientists count night insects with light traps. Lately those traps have been catching fewer moths than other traps do. Have moths evolved to ignore lights?",
+     "科學家用燈光陷阱計算夜間昆蟲。近年這種陷阱抓到的蛾，比其他陷阱少。是蛾演化成不理會燈光了嗎？"
+    ],
+    [
+     "The team went back to an experiment from 1967 and repeated it with corn earworm moths from 12 sites, from dark countryside to bright cities, and measured the scene as an insect might see it.",
+     "團隊找回 1967 年的實驗，用來自 12 個地點的玉米穗蛾重做一次，從黑暗的鄉間到明亮的城市都有，並測量昆蟲眼中可能看到的場景。"
+    ],
+    [
+     "City or country origin made no difference. The behaviour stayed about the same, but the place changed the result. A lamp may work less well when it does not stand out in the scene.",
+     "來自城市或鄉間沒有差別。行為大致沒變，改變結果的是地點。當燈在場景裡不夠顯眼，吸引力可能就變弱。"
+    ],
+    [
+     "Light traps may be unreliable for long-term surveys, because the darkness they depend on is disappearing. Old data are precious.",
+     "燈光陷阱需要黑暗，而黑暗正在消失，所以長期調查只靠它可能不可靠。舊資料非常珍貴。"
+    ]
+   ],
+   "dur": "5:25",
+   "yt": "",
+   "ytDate": "",
+   "local": "Empty_Light_Traps_Mystery_v4.mp4",
+   "film": "The Mystery of the Empty Light Traps",
+   "comic": "Why Fewer Moths Find the Light",
+   "pic": {
+    "en": "Infographic: did moths stop loving light? The 1967 test, repeated on an open hilltop and in a forest.",
+    "zh": "資訊圖：蛾不再愛光了嗎？1967 年的試驗，在空曠山頂與森林中重做。"
+   },
+   "fig": [
+    "imgs/web/1ZBZeTvOmOkMWTNqokhT2FfjfcBly_1hp.jpg",
+    "Diminished light attraction in moths",
+    "以歷史行為資料釐清昆蟲趨光性近年下降的演化與環境成因"
+   ],
+   "comicAlt": [
+    [
+     "A fictional ecologist reads old notebooks beside a moth; moths circle a purple lamp between two tunnels on a beach.",
+     "虛構的生態學家在一隻蛾旁邊讀舊筆記；海灘上，蛾繞著兩座隧道之間的紫燈飛。"
+    ],
+    [
+     "She repeats the test in a forest with moths from city and countryside; her clipboard says City = Country.",
+     "她在森林裡用來自城市和鄉間的蛾重做試驗，夾板上寫著 City = Country。"
+    ],
+    [
+     "On an open hilltop under stars, moths fly to the lamp; she compares 87.5% with 89%.",
+     "星空下的空曠山頂，蛾飛向燈；她比較 87.5% 和 89%。"
+    ],
+    [
+     "A satellite view beside a moth's-eye view of trees; the lamp stands out on a hilltop but not among trees.",
+     "衛星視角和蛾眼中的樹林並列；燈在山頂很顯眼，在樹間則不然。"
+    ],
+    [
+     "She writes 87.5%, 64% and 89% in a notebook, then watches a moth fly into the sunrise.",
+     "她在筆記本寫下 87.5%、64% 和 89%，看著一隻蛾飛向日出。"
+    ]
+   ]
+  },
+  {
+   "slug": "salient-aroma",
+   "ref": 2,
+   "icon": "flower",
+   "year": "2025",
+   "title": "The Salient Aroma Hypothesis: Host plant specialization is linked with plant volatile availability in Lepidoptera",
+   "authors": "PA Lin, <b>WP Chan</b> (co-first) et al.",
+   "authorsZh": "PA Lin, <b>WP Chan</b>（共同第一作者） et al.",
+   "journal": "Proc. R. Soc. B",
+   "cite": "292: 20242426",
+   "url": "https://doi.org/10.1098/rspb.2024.2426",
+   "hook": {
+    "en": "Why are butterflies pickier eaters than moths?",
+    "zh": "為什麼蝴蝶比蛾~更挑食？"
+   },
+   "msg": {
+    "en": "Plants smell more by day, and that may help explain why day-flying butterflies and moths are often pickier about their plants.",
+    "zh": "植物白天的氣味比較豐富，這或許能解釋為什麼白天活動的蝶與蛾，往往對植物比較挑剔。"
+   },
+   "fields": {
+    "en": [
+     "Plant chemistry",
+     "Insect ecology",
+     "Digitized specimens"
+    ],
+    "zh": [
+     "植物化學",
+     "昆蟲生態",
+     "數位化標本"
+    ]
+   },
+   "quiz": {
+    "q": {
+     "en": "When do plants release more kinds of scent?",
+     "zh": "植物什麼時候釋放比較多種氣味？"
+    },
+    "o": [
+     {
+      "en": "In daylight",
+      "zh": "白天"
+     },
+     {
+      "en": "At night",
+      "zh": "夜晚"
+     },
+     {
+      "en": "No difference",
+      "zh": "沒有差別"
+     }
+    ],
+    "a": 0,
+    "r": {
+     "en": "In daylight. More scent, and more kinds of scent, may let a mother find exactly the right plant for her young.",
+     "zh": "白天。氣味更多、種類也更多，或許能讓媽媽替幼蟲找到剛剛好的那一種植物。"
+    }
+   },
+   "facts": [
+    [
+     "115",
+     "earlier references combined",
+     "篇過去文獻合併分析"
+    ],
+    [
+     "94",
+     "species whose antennae were measured",
+     "個物種的觸角經過測量"
+    ],
+    [
+     "582",
+     "digitized museum specimens",
+     "件數位化博物館標本"
+    ]
+   ],
+   "story": [
+    [
+     "Many caterpillars eat only certain plants. Others eat almost anything. Why?",
+     "許多毛毛蟲只吃特定的植物，有些卻幾乎什麼都吃。為什麼？"
+    ],
+    [
+     "The team, led by Po-An Lin's idea, combined many earlier studies of plant scent with insect ecology, and measured antennae on digitized museum specimens.",
+     "這個想法由林柏安（Po-An Lin）主導。團隊把許多植物氣味的研究和昆蟲生態放在一起，再從數位化的博物館標本測量觸角。"
+    ],
+    [
+     "Day-active species tend to be specialists and night-active ones tend to be generalists. Females of day-active species also have larger antennae for their body size.",
+     "白天活動的物種多半專一，夜間活動的多半廣食。白天活動物種的雌蟲，相對體型的觸角也比較大。"
+    ],
+    [
+     "It is a hypothesis with supporting evidence, not a final answer. It gives a new way to ask how insects and plants came to depend on each other.",
+     "這是有證據支持的假說，還不是最後的答案。它提供了新的方式，去問昆蟲和植物如何變得彼此依賴。"
+    ]
+   ],
+   "dur": "4:17",
+   "yt": "",
+   "ytDate": "",
+   "local": "Salient_Aroma_Hypothesis_v3.mp4",
+   "film": "The Salient Aroma Hypothesis",
+   "comic": "How Daytime Scents Make Picky Eaters",
+   "pic": {
+    "en": "Infographic: the Salient Aroma Hypothesis. Rich daytime scents and specialists, quieter night air and generalists.",
+    "zh": "資訊圖：顯著氣味假說。白天氣味豐富對應專食者，夜晚氣味較少對應廣食者。"
+   },
+   "comicAlt": [
+    [
+     "Two caterpillars eat leaves; a swallowtail follows a scent trail to one plant at a plant market.",
+     "兩隻毛毛蟲在吃葉子；鳳蝶沿著氣味，在植物市集找到一種植物。"
+    ],
+    [
+     "A tablet shows day and night scent; at dusk the market closes and a moth says any tasty leaf works.",
+     "平板顯示白天與夜晚的氣味；黃昏時市集收攤，蛾說好吃的葉子都行。"
+    ],
+    [
+     "A day scene with a swallowtail and rich scent meets a night scene with moths and faint scent; the scientists call it a hypothesis.",
+     "白天的鳳蝶與濃郁氣味，對照夜裡的蛾與淡淡氣味；科學家說這是假說。"
+    ],
+    [
+     "The scientists compare antennae of digitized specimens; a screen shows a swallowtail above a moth.",
+     "科學家比較數位化標本的觸角；螢幕上方是鳳蝶，下方是蛾。"
+    ],
+    [
+     "One caterpillar feeds on its single plant, another samples different leaves; the scientists talk on a garden path.",
+     "一隻毛毛蟲只吃自己的植物，另一隻嘗不同的葉子；科學家在花園小徑上交談。"
+    ]
+   ]
+  },
+  {
+   "slug": "mountain-climate-velocity",
+   "ref": 3,
+   "plate": "XV",
+   "icon": "mountain",
+   "year": "2024",
+   "title": "Climate velocities and species tracking in global mountain regions",
+   "authors": "<b>WP Chan</b> et al.",
+   "journal": "Nature",
+   "cite": "629, 114–120",
+   "url": "https://doi.org/10.1038/s41586-024-07264-9",
+   "hook": {
+    "en": "How fast must life climb to stay cool?",
+    "zh": "要保持涼爽，~生物得爬多快？"
+   },
+   "msg": {
+    "en": "As the climate warms, the temperature lines on mountains climb uphill at very different speeds around the world, and humidity, which ecologists had left out, turns out to be part of the reason.",
+    "zh": "氣候變暖時，山上的等溫線會往上爬，各地速度差很多。過去生態學沒有考慮的濕度，正是原因之一。"
+   },
+   "fields": {
+    "en": [
+     "Atmospheric physics",
+     "Ecology",
+     "Satellite data"
+    ],
+    "zh": [
+     "大氣物理",
+     "生態學",
+     "衛星資料"
+    ]
+   },
+   "quiz": {
+    "q": {
+     "en": "In some mountains the ground is barely warming, yet the temperature lines still race uphill. What did ecologists leave out?",
+     "zh": "有些山區地表升溫不多，等溫線卻仍快速往上爬。生態學漏看了什麼？"
+    },
+    "o": [
+     {
+      "en": "Wind",
+      "zh": "風"
+     },
+     {
+      "en": "Humidity",
+      "zh": "濕度"
+     },
+     {
+      "en": "Rock colour",
+      "zh": "岩石顏色"
+     }
+    ],
+    "a": 1,
+    "r": {
+     "en": "Humidity. Moist air cools more slowly with height, so the temperature lines have to travel a long way uphill.",
+     "zh": "濕度。潮濕的空氣隨高度降溫比較慢，所以等溫線得往上移動很長一段距離。"
+    }
+   },
+   "facts": [
+    [
+     "17",
+     "mountain regions where the lines climb exceptionally fast",
+     "個山區的等溫線爬升得特別快"
+    ],
+    [
+     ">11.67 m",
+     "uphill every year in those regions, by the satellite method",
+     "以衛星方法估計，這些山區每年上移的距離"
+    ],
+    [
+     "25%",
+     "of the land on Earth is mountains",
+     "的地球陸地是山區"
+    ]
+   ],
+   "story": [
+    [
+     "Mountains are refuges: a species that needs cool conditions can move uphill. But how fast? Nobody had a global map, because mountains have very few weather stations.",
+     "山是避難所：需要涼爽的物種可以往上搬。但要多快？過去沒有全球地圖，因為山區的氣象站非常少。"
+    ],
+    [
+     "Ecologists usually assume it gets colder by one fixed amount for every kilometre you climb. Physics knows better: moist air cools more slowly than dry air. The team carried that idea into ecology and checked it with satellite data.",
+     "生態學通常假設每爬升一公里，降溫幅度都固定。物理學知道不是這樣：潮濕的空氣降溫比乾燥的慢。團隊把這個概念帶進生態學，再用衛星資料對照。"
+    ],
+    [
+     "Most of the 17 fastest regions are dry and warming strongly. Some, such as northern Sumatra, are wet and warming little, and you only see them if you count humidity. Many species lag behind where the lines move fast.",
+     "17 個最快的山區大多乾燥又快速升溫。有些像蘇門答臘北部，潮濕而升溫不多，要把濕度算進去才看得到。在等溫線移動快的地方，許多物種跟不上。"
+    ],
+    [
+     "These regions are priorities for conservation. And, in my view, the next gap is data from where life actually is: under the canopy, in small sheltered spots that satellites and weather stations do not see.",
+     "這些山區是保育的優先地點。我認為下一個缺口，是生物真正生活處的資料：林下與小小的遮蔽處，衛星和氣象站都看不到。"
+    ]
+   ],
+   "dur": "4:55",
+   "yt": "",
+   "ytDate": "",
+   "local": "Mountain_Climate_Velocities_v3.mp4",
+   "film": "Mountain Climate Velocities",
+   "comic": "The Uphill Climate Race",
+   "pic": {
+    "en": "Infographic: temperature lines climbing mountains, and how humidity changes their speed.",
+    "zh": "資訊圖：山上的等溫線往上爬，以及濕度如何改變速度。"
+   },
+   "fig": [
+    "imgs/web/1AGz8S0ROL7deJOdqlsuMVvgl69f9QlwC.jpg",
+    "The velocity of climate change in mountains worldwide",
+    "全球山區的氣候變遷速度"
+   ],
+   "comicAlt": [
+    [
+     "Two scientists walk a mountain trail as a pika runs uphill; a notebook shows temperature bands from base to peak.",
+     "兩位科學家走在山路上，一隻鼠兔往上跑；筆記本畫著從山腳到山頂的溫度帶。"
+    ],
+    [
+     "Dry and humid mountains compared: in humid air the temperature lines are farther apart and move farther uphill.",
+     "乾燥與潮濕的山互相比較：潮濕空氣中，溫度線隔得更開，也往上移動更遠。"
+    ],
+    [
+     "They work out the climbing speed of climate, then lean over a world map with mountain ranges in red.",
+     "他們算出氣候往上移動的速度，再俯身看一張以紅色標出山脈的世界地圖。"
+    ],
+    [
+     "A pika keeps up on a gentle slope, then is left behind as large arrows sweep up a steep one.",
+     "緩坡上的鼠兔跟得上，陡坡上大箭頭快速往上，牠就落後了。"
+    ],
+    [
+     "A satellite and a ridge weather station look over the mountains while a pika hides under the forest canopy.",
+     "衛星和山脊上的氣象站俯看群山，鼠兔則躲在森林樹冠下。"
+    ]
+   ]
+  },
+  {
+   "slug": "online-butterfly-trade",
+   "ref": 4,
+   "icon": "parcel",
+   "year": "2023",
+   "title": "One in five butterfly species sold online across borders",
+   "authors": "Z Wang, <b>WP Chan</b> (co-first) et al.",
+   "authorsZh": "Z Wang, <b>WP Chan</b>（共同第一作者） et al.",
+   "journal": "Biological Conservation",
+   "cite": "283: 110092",
+   "url": "https://doi.org/10.1016/j.biocon.2023.110092",
+   "hook": {
+    "en": "Can you put a number on beauty?",
+    "zh": "美，可以量化嗎？"
+   },
+   "msg": {
+    "en": "A hidden online market moves thousands of butterfly species around the world, and measuring beauty helps explain which ones sell.",
+    "zh": "一個隱密的網路市場，把數千種蝴蝶送往世界各地。把「美」量化之後，更能解釋哪些蝴蝶賣得好。"
+   },
+   "fields": {
+    "en": [
+     "Conservation",
+     "Economics",
+     "Psychology",
+     "Image analysis"
+    ],
+    "zh": [
+     "保育",
+     "經濟學",
+     "心理學",
+     "影像分析"
+    ]
+   },
+   "quiz": {
+    "q": {
+     "en": "Of all the butterfly species in the world, how many did the team find for sale online?",
+     "zh": "全世界的蝴蝶物種裡，團隊在網路上找到多少正在販售？"
+    },
+    "o": [
+     {
+      "en": "1 in 500",
+      "zh": "500 種有 1 種"
+     },
+     {
+      "en": "1 in 50",
+      "zh": "50 種有 1 種"
+     },
+     {
+      "en": "1 in 5",
+      "zh": "5 種有 1 種"
+     }
+    ],
+    "a": 2,
+    "dots": [
+     20,
+     100
+    ],
+    "r": {
+     "en": "About 1 in 5: 3,767 species, in 50,555 transactions.",
+     "zh": "大約 5 種就有 1 種：共 3,767 種，50,555 筆交易。"
+    }
+   },
+   "facts": [
+    [
+     "3,767",
+     "species found for sale",
+     "種蝴蝶在網路上販售"
+    ],
+    [
+     "≥96%",
+     "of them needed transport across a border",
+     "需要跨越國界運送"
+    ],
+    [
+     "20,000",
+     "picture comparisons to rank beauty",
+     "次圖片比較，用來排出美的名次"
+    ]
+   ],
+   "story": [
+    [
+     "Dried butterflies are sold online as collectibles and decoration. Few people know how large this trade is.",
+     "乾燥的蝴蝶在網路上被當成收藏品和裝飾品販售，很少人知道這個市場有多大。"
+    ],
+    [
+     "How do you measure beauty? 200 people compared pairs of butterfly pictures, and a scoring method borrowed from chess ranked them. Image analysis then measured size, shape and colour.",
+     "美要怎麼測量？200 個人兩兩比較蝴蝶圖片，再用西洋棋的積分方法排名。接著以影像分析測量大小、形狀和顏色。"
+    ],
+    [
+     "Endangered status is linked to a higher price. Beauty is linked to higher sales. Size, shape and colour together explain about half of the differences in the beauty ranking.",
+     "瀕危程度和較高的價格有關，美則和較高的銷量有關。大小、形狀和顏色合起來，能解釋美的排名約一半的差異。"
+    ],
+    [
+     "Conservation needs numbers. Knowing which species are wanted, and why, helps decide which to monitor.",
+     "保育需要數字。知道哪些物種被人想要、原因是什麼，才能決定該監測哪些。"
+    ]
+   ],
+   "dur": "5:46",
+   "yt": "",
+   "ytDate": "",
+   "local": "Global_Butterfly_Trade_v4.mp4",
+   "film": "The Global Butterfly Trade",
+   "comic": "How Beauty Fuels a Hidden Butterfly Trade",
+   "pic": {
+    "en": "Infographic: the hidden online butterfly trade, how large it is and what drives it.",
+    "zh": "資訊圖：隱密的網路蝴蝶交易，規模有多大、由什麼推動。"
+   },
+   "comicAlt": [
+    [
+     "A blue butterfly rests in a forest while its picture appears on screens and in frames; a parcel passes an X-ray scanner.",
+     "藍色蝴蝶停在森林裡，牠的影像出現在螢幕和相框中；一個包裹通過 X 光機。"
+    ],
+    [
+     "A researcher before a world map of glowing trade routes; colleagues react to a one-in-five chart.",
+     "研究者站在發光的貿易路線世界地圖前，同事們看著「五分之一」的圖表。"
+    ],
+    [
+     "Researchers ask why some butterflies are expensive and others sell often; two charts compare price and volume.",
+     "研究者問，為什麼有些蝴蝶很貴，有些賣得多；兩張圖比較價格與數量。"
+    ],
+    [
+     "Rows of people choose between butterfly photos; photos meet on a chessboard; a blue butterfly is measured for size, shape and colour.",
+     "一排排的人在蝴蝶照片之間選擇；照片在棋盤上對戰；一隻藍蝴蝶被測量大小、形狀和顏色。"
+    ],
+    [
+     "Two bar charts, endangered status and measured beauty; the blue butterfly flies free in the forest.",
+     "兩張長條圖，分別是瀕危狀態和量出的美；藍蝴蝶在森林裡自由飛翔。"
+    ]
+   ]
+  },
+  {
+   "slug": "museum-multispectral-imaging",
+   "ref": 5,
+   "plate": "VI",
+   "icon": "spectrum",
+   "year": "2022",
+   "title": "A high throughput multispectral imaging system for museum specimens",
+   "authors": "<b>WP Chan</b> et al.",
+   "journal": "Communications Biology",
+   "cite": "5(1), 1318",
+   "url": "https://doi.org/10.1038/s42003-022-04282-z",
+   "hook": {
+    "en": "What colours are butterflies hiding?",
+    "zh": "蝴蝶藏了~哪些顏色？"
+   },
+   "msg": {
+    "en": "A modified ordinary camera and smart software turn drawers of museum butterflies into measurable data, including colours our eyes cannot see.",
+    "zh": "改裝過的一般相機加上聰明的軟體，把博物館一抽屜一抽屜的蝴蝶變成可以測量的資料，包括我們眼睛看不見的顏色。"
+   },
+   "fields": {
+    "en": [
+     "Biology",
+     "Optical physics",
+     "Engineering"
+    ],
+    "zh": [
+     "生物學",
+     "光學物理",
+     "工程"
+    ]
+   },
+   "quiz": {
+    "q": {
+     "en": "How many butterflies can the system image in about two hours?",
+     "zh": "這套系統大約兩小時能拍多少隻蝴蝶？"
+    },
+    "o": [
+     {
+      "en": "About 6",
+      "zh": "約 6 隻"
+     },
+     {
+      "en": "A drawer of 60 to 80",
+      "zh": "一個抽屜，60 到 80 隻"
+     },
+     {
+      "en": "One",
+      "zh": "1 隻"
+     }
+    ],
+    "a": 1,
+    "r": {
+     "en": "A whole drawer of about 60 to 80 specimens, both sides, in light from ultraviolet to near-infrared.",
+     "zh": "一整個抽屜，約 60 到 80 件標本，正反兩面，從紫外光拍到近紅外光。"
+    }
+   },
+   "facts": [
+    [
+     "10,000+",
+     "specimens imaged when the paper was published",
+     "件標本，論文發表時已完成拍攝"
+    ],
+    [
+     "60 to 80",
+     "specimens in about 2 hours",
+     "件標本只需約 2 小時"
+    ],
+    [
+     "32 × 32",
+     "point grid that lets very different wings be compared",
+     "點的網格，讓差異很大的翅膀也能逐點比較"
+    ]
+   ],
+   "story": [
+    [
+     "Museums hold vast numbers of butterflies and moths. You can admire one in a drawer, but a computer cannot compare it until it is digitized and measured.",
+     "博物館收藏了非常多蝴蝶與蛾。抽屜裡的標本可以欣賞，但在數位化並測量之前，電腦沒辦法比較它們。"
+    ],
+    [
+     "Insects see light we cannot. So the team removed the filter inside a consumer camera and photographed each specimen in several separate bands of light, the way satellites study Earth. Black and white standards turn brightness into a real measurement.",
+     "昆蟲看得到我們看不見的光。團隊拿掉一般相機內部的濾鏡，用好幾個分開的波段拍攝每件標本，就像衛星研究地球。黑白標準片讓亮度變成真正的測量值。"
+    ],
+    [
+     "Software rebuilds the full shape of each wing, even the parts hidden by overlap, and measures body, antennae and wings. The specimen stays whole.",
+     "軟體會重建每片翅膀的完整形狀，連重疊遮住的部分也補回來，並測量身體、觸角和翅膀。標本完好無傷。"
+    ],
+    [
+     "Digitize first, then you can quantify. This is the base for later studies of wing colour, flight, eyes and antennae, and better data from nature can also feed bio-inspired design.",
+     "先數位化，才能量化。後來對翅膀顏色、飛行、眼睛和觸角的研究都建立在這上面，更好的自然資料也能幫助仿生設計。"
+    ]
+   ],
+   "dur": "5:32",
+   "yt": "",
+   "ytDate": "",
+   "local": "Invisible_Butterflies_v2.mp4",
+   "film": "Invisible Butterflies",
+   "comic": "Mapping Hidden Colors in Museum Butterflies",
+   "pic": {
+    "en": "Infographic: how museum butterflies become data, from ultraviolet to near-infrared.",
+    "zh": "資訊圖：博物館蝴蝶如何變成資料，從紫外光到近紅外光。"
+   },
+   "fig": [
+    "imgs/web/1yAwWKzIXxjpmplDElV4d6PUNLNxwUlQT.jpg",
+    "A high throughput multispectral imaging system for museum specimens",
+    "博物館標本的高通量多光譜影像系統"
+   ],
+   "comicAlt": [
+    [
+     "A biologist studies a brown butterfly from a museum drawer; an optical physicist shows a camera rig.",
+     "生物學家看著博物館抽屜裡的褐色蝴蝶，光學物理學家展示相機裝置。"
+    ],
+    [
+     "Under ultraviolet light the butterfly glows blue and violet; panels show the camera, the light bands and a reference scale.",
+     "紫外線下，蝴蝶發出藍紫色的光；畫面說明相機、光波段和參考標準。"
+    ],
+    [
+     "Rows of butterflies on a foam stage, a gloved hand turns one over, and a computer rebuilds hidden wing edges.",
+     "一排排蝴蝶放在泡棉台上，戴手套的手翻過其中一隻，電腦重建被遮住的翅緣。"
+    ],
+    [
+     "Differently shaped wings; a grid is stretched over a wing from four corner points, and body and antennae are measured.",
+     "形狀各異的翅膀；網格從四個角點套上翅膀，並測量身體和觸角。"
+    ],
+    [
+     "A drawer of butterflies turns into glowing digital outlines; the biologist closes the drawer.",
+     "一抽屜蝴蝶變成發光的數位輪廓，生物學家關上抽屜。"
+    ]
+   ]
+  },
+  {
+   "slug": "seasonal-daily-temperature",
+   "ref": 6,
+   "plate": "XVI",
+   "icon": "waves",
+   "year": "2016",
+   "title": "Seasonal and daily climate variation have opposite effects on species elevational range size",
+   "authors": "<b>WP Chan</b> et al.",
+   "journal": "Science",
+   "cite": "351, 1437–1439",
+   "url": "https://doi.org/10.1126/science.aab4119",
+   "hook": {
+    "en": "Why do some mountain animals never leave home?",
+    "zh": "為什麼有些~山區動物~從不離家？"
+   },
+   "msg": {
+    "en": "How long a temperature swing lasts, compared with an animal's life, decides whether nature favours generalists or specialists.",
+    "zh": "溫度起伏持續多久，和動物的一生相比是長是短，決定了自然偏好通才還是專才。"
+   },
+   "fields": {
+    "en": [
+     "Climate science",
+     "Evolutionary modelling",
+     "Ecology"
+    ],
+    "zh": [
+     "氣候科學",
+     "演化模型",
+     "生態學"
+    ]
+   },
+   "quiz": {
+    "q": {
+     "en": "Where days are hot and nights are cold, do mountain animals live across a wider or a narrower band of heights?",
+     "zh": "在日夜溫差大的地方，山區動物分布的海拔範圍是比較寬，還是比較窄？"
+    },
+    "o": [
+     {
+      "en": "Wider",
+      "zh": "比較寬"
+     },
+     {
+      "en": "Narrower",
+      "zh": "比較窄"
+     },
+     {
+      "en": "The same",
+      "zh": "一樣"
+     }
+    ],
+    "a": 1,
+    "r": {
+     "en": "Narrower. Big swings between summer and winter do the opposite and go with wider ranges.",
+     "zh": "比較窄。冬夏之間的大起伏正好相反，對應比較寬的範圍。"
+    }
+   },
+   "facts": [
+    [
+     "16,592",
+     "species of land vertebrates",
+     "種陸生脊椎動物"
+    ],
+    [
+     "180",
+     "mountain gradients worldwide",
+     "條全球山區梯度"
+    ],
+    [
+     "2",
+     "rhythms with opposite effects: seasonal and daily",
+     "種節奏，效果相反：季節與日夜"
+    ]
+   ],
+   "story": [
+    [
+     "Some mountain animals live from valley to summit. Others keep to a narrow band. A classic idea said bigger temperature swings make species more flexible, so they spread more widely.",
+     "有些山區動物從山谷到山頂都有，有些只待在窄窄一帶。經典的看法是：溫度起伏越大，物種越有彈性，分布越廣。"
+    ],
+    [
+     "The overlooked variable was time. Temperature swings between summer and winter, and also between day and night. The team separated the two and set them against how long a generation lasts.",
+     "被忽略的變數是時間。溫度在冬夏之間起伏，也在日夜之間起伏。團隊把兩者分開，再和一個世代的長度相比。"
+    ],
+    [
+     "A swing that plays out across generations favours generalists. A swing repeated many times within one lifetime favours specialists, tuned to conditions they meet every day.",
+     "跨越好幾個世代的起伏，偏好通才。一生中重複很多次的起伏，偏好專才，適應每天都會遇到的條件。"
+    ],
+    [
+     "Mountain species, even outside the tropics, may be specialists and vulnerable to a changing climate. Every climate factor has to be judged against the life of the animal.",
+     "即使不在熱帶，山區物種也可能是專才，容易受氣候變遷影響。每個氣候因子，都要和動物的一生放在一起看。"
+    ]
+   ],
+   "dur": "5:23",
+   "yt": "",
+   "ytDate": "",
+   "local": "The_Time_Scale_of_Climate_v2.mp4",
+   "film": "The Time Scale of Climate",
+   "comic": "How Climate Timing Shapes Mountain Life",
+   "pic": {
+    "en": "Infographic: seasonal and daily temperature rhythms and the ranges of mountain species.",
+    "zh": "資訊圖：季節與日夜的溫度節奏，和山區物種的分布範圍。"
+   },
+   "fig": [
+    "imgs/web/1fVwu4eAcYWZHJzG_7lU0Irukz2cPOHTT.jpg",
+    "Opposite influences of seasonal and daily climatic variability on species range size",
+    "季節性與日尺度氣候變異對物種分布範圍的相反影響"
+   ],
+   "comicAlt": [
+    [
+     "Ecologist Maya meets two fictional animals: Bandie, who stays in one band, and Roam, who roams from low to high.",
+     "生態學家 Maya 遇見兩隻虛構動物：只待在一小段海拔的 Bandie，和上下到處走的 Roam。"
+    ],
+    [
+     "Tempus, a guide with clocks and calendars, shows Maya a slow seasonal swing and a fast daily one.",
+     "帶著時鐘和月曆的嚮導 Tempus，讓 Maya 看緩慢的季節起伏和快速的日夜起伏。"
+    ],
+    [
+     "Maya studies a map book among animals: one mountain has a tall range arrow, another has arrows squeezing inward.",
+     "Maya 在動物之間看地圖書：一座山的分布箭頭很長，另一座的箭頭往內擠。"
+    ],
+    [
+     "Animals pass through seasons across generations and get a wide dial; Bandie, on repeating days and nights, gets a narrow one.",
+     "動物跨越世代經歷四季，刻度變寬；Bandie 一再經歷日夜，刻度變窄。"
+    ],
+    [
+     "Maya points at a globe, a thermometer points at Bandie's narrow zone, and all stand on a mountain path at sunset.",
+     "Maya 指著地球儀，溫度計指著 Bandie 的狹窄範圍，大家在夕陽下站在山路上。"
+    ]
+   ]
+  },
+  {
+   "slug": "day-night-wing-colors",
+   "ref": 7,
+   "plate": "IX",
+   "icon": "daynight",
+   "year": "2025",
+   "preprint": true,
+   "title": "Day versus night and the evolution of sexual dimorphism in Lepidoptera",
+   "authors": "RR Childers, <b>WP Chan</b> (co-first) et al.",
+   "authorsZh": "RR Childers, <b>WP Chan</b>（共同第一作者） et al.",
+   "journal": "Research Square",
+   "cite": "rs-7603116/v1",
+   "url": "https://www.researchsquare.com/article/rs-7603116/v1",
+   "hook": {
+    "en": "Darwin or Wallace: who was right about colour?",
+    "zh": "達爾文和華萊士，~誰說對了？"
+   },
+   "msg": {
+    "en": "Darwin and Wallace disagreed about why males and females look different. Butterflies of the day and moths of the night suggest each was right about part of it.",
+    "zh": "達爾文和華萊士對雌雄為何長得不同，看法不一。白天的蝴蝶和夜裡的蛾，暗示兩人各說對了一部分。"
+   },
+   "fields": {
+    "en": [
+     "Evolution",
+     "Optical physics",
+     "Digitized specimens"
+    ],
+    "zh": [
+     "演化",
+     "光學物理",
+     "數位化標本"
+    ]
+   },
+   "quiz": {
+    "q": {
+     "en": "Among butterflies, male colours evolve faster. What about moths that fly at night?",
+     "zh": "蝴蝶是雄性的顏色演化得比較快。那夜間飛行的蛾呢？"
+    },
+    "o": [
+     {
+      "en": "Males again",
+      "zh": "也是雄性"
+     },
+     {
+      "en": "It flips: females",
+      "zh": "反過來，是雌性"
+     },
+     {
+      "en": "Neither",
+      "zh": "都沒有"
+     }
+    ],
+    "a": 1,
+    "r": {
+     "en": "The pattern flips. In night-flying moths, female traits evolve faster and are more varied.",
+     "zh": "反過來了。夜間飛行的蛾，雌性的特徵演化得更快，變化也更多。"
+    }
+   },
+   "facts": [
+    [
+     "274",
+     "species compared",
+     "個物種互相比較"
+    ],
+    [
+     "2",
+     "old rival ideas, Darwin's and Wallace's, put to one test",
+     "個對立的老想法，放進同一個檢驗"
+    ],
+    [
+     "1",
+     "moth family where day flight evolved several times, a natural check",
+     "個蛾類的科多次演化出日行，成了天然的驗證"
+    ]
+   ],
+   "story": [
+    [
+     "Darwin said males become showy because females choose them. Wallace said females become hard to see because it protects them. Who was right?",
+     "達爾文說，雄性變得華麗，是因為雌性會挑選。華萊士說，雌性變得不顯眼，是因為能保護自己。誰對？"
+    ],
+    [
+     "The team compared day-flying butterflies with night-flying moths, photographing wings in separate bands of light, including light we cannot see, and asked what a butterfly itself can see.",
+     "團隊比較白天飛的蝴蝶和夜間飛的蛾，用分開的波段拍攝翅膀，包括人眼看不見的光，再問蝴蝶自己看得到什麼。"
+    ],
+    [
+     "In butterflies, male colours are more varied, mostly on the upper side and only in colours butterflies can see. In night-flying moths the pattern flips to females. Day-flying moths in one family look like butterflies again.",
+     "蝴蝶是雄性顏色變化較多，主要在翅膀上面，而且只出現在蝴蝶看得到的顏色。夜行的蛾反過來變成雌性。同一科裡白天飛的蛾，又變回像蝴蝶一樣。"
+    ],
+    [
+     "Light shapes evolution. Whether a species lives by day or by night changes which sex evolves faster.",
+     "光塑造演化。一個物種活在白天還是夜晚，會改變哪個性別演化得比較快。"
+    ]
+   ],
+   "dur": "4:21",
+   "yt": "",
+   "ytDate": "",
+   "local": "Colors_of_Evolution_v3.mp4",
+   "film": "Colors of Evolution",
+   "comic": "Butterfly and Moth Colors in a New Light",
+   "pic": {
+    "en": "Infographic: how colour differences between males and females evolve in butterflies and in moths.",
+    "zh": "資訊圖：蝴蝶與蛾的雌雄顏色差異如何演化。"
+   },
+   "fig": [
+    "imgs/web/1a7jy5v7_bW8faBvZnEewJlMGqPf6ivYm.jpg",
+    "Day versus night and the evolution of sexual dimorphism in Lepidoptera",
+    "日行與夜行：鱗翅目雌雄二型性的演化"
+   ],
+   "comicAlt": [
+    [
+     "In an imagined meeting, Darwin and Wallace disagree over a bright and a dull butterfly; two modern scientists arrive.",
+     "想像中的會面：達爾文和華萊士為一隻鮮豔、一隻樸素的蝴蝶爭論，兩位現代科學家來到。"
+    ],
+    [
+     "The scientists show museum drawers; a camera splits a butterfly into red, green, blue and ultraviolet images.",
+     "科學家展示博物館抽屜；相機把一隻蝴蝶分成紅、綠、藍和紫外線影像。"
+    ],
+    [
+     "Darwin and a scientist look at orange and violet wings; the pattern is absent in the near-infrared wing.",
+     "達爾文和科學家看著橘色與紫色的翅膀，近紅外線的翅膀上沒有這個圖案。"
+    ],
+    [
+     "At night the scientists photograph moths on a tree trunk; Darwin and Wallace stand in the dark forest.",
+     "夜裡，科學家拍攝樹幹上的蛾，達爾文和華萊士站在黑暗的森林中。"
+    ],
+    [
+     "A scientist points to an orange and white day-flying moth; a butterfly in daylight and a moth in moonlight fly above the group.",
+     "科學家指著一隻橘白相間、白天飛的蛾；日光下的蝴蝶和月光下的蛾飛過眾人上方。"
+    ]
+   ]
+  },
+  {
+   "slug": "butterfly-moth-eyes",
+   "ref": 8,
+   "plate": "XI",
+   "icon": "eyes",
+   "year": "2024",
+   "preprint": true,
+   "title": "Morphological traits of the eyes of Lepidoptera indicate selection for binocular vision in both diurnal butterflies and nocturnal moths",
+   "authors": "<b>WP Chan</b> et al.",
+   "journal": "Research Square",
+   "cite": "rs-4203706/v1",
+   "url": "https://www.researchsquare.com/article/rs-4203706/v1",
+   "hook": {
+    "en": "Why does a butterfly need two eyes?",
+    "zh": "蝴蝶為什麼~需要兩隻眼睛？"
+   },
+   "msg": {
+    "en": "The size and spacing of a butterfly's or moth's two eyes hint at what it needs from vision: catching light at night, or judging depth by day.",
+    "zh": "蝴蝶或蛾兩隻眼睛的大小和距離，透露牠需要什麼樣的視覺：夜裡捕捉光線，或白天判斷遠近。"
+   },
+   "fields": {
+    "en": [
+     "Optical physics",
+     "Geometry",
+     "Digitized specimens"
+    ],
+    "zh": [
+     "光學物理",
+     "幾何",
+     "數位化標本"
+    ]
+   },
+   "quiz": {
+    "q": {
+     "en": "The eyes of night-flying species fit a design that favours catching light. What do the eyes of day-flying species favour?",
+     "zh": "夜間飛行的物種，眼睛符合有利於捕捉光線的設計。白天飛行的物種，眼睛有利於什麼？"
+    },
+    "o": [
+     {
+      "en": "Judging depth",
+      "zh": "判斷遠近"
+     },
+     {
+      "en": "Looking behind",
+      "zh": "看後面"
+     },
+     {
+      "en": "Seeing heat",
+      "zh": "看見熱"
+     }
+    ],
+    "a": 0,
+    "r": {
+     "en": "Judging depth. Two eyes set apart see the world from two slightly different places.",
+     "zh": "判斷遠近。分開的兩隻眼睛，會從兩個稍微不同的位置看世界。"
+    }
+   },
+   "facts": [
+    [
+     "2,730",
+     "digitized specimens measured",
+     "件數位化標本經過測量"
+    ],
+    [
+     "224",
+     "species of butterflies and moths",
+     "種蝶與蛾"
+    ],
+    [
+     "3",
+     "jobs of vision: detect light, resolve detail, judge depth",
+     "項視覺任務：感光、看清細節、判斷遠近"
+    ]
+   ],
+   "story": [
+    [
+     "We use both eyes together to judge depth. Butterflies and moths have two compound eyes. Do they benefit from two in a similar way? This has rarely been studied.",
+     "我們用兩隻眼睛一起判斷遠近。蝶與蛾有兩隻複眼，牠們也從中得到類似的好處嗎？這很少有人研究。"
+    ],
+    [
+     "A simple geometric model from optical physics links things you can measure, such as eye size, the distance between the eyes and the direction they face, to what the animal could see.",
+     "一個來自光學物理的簡單幾何模型，把可以測量的東西，例如眼睛大小、兩眼距離和朝向，連到動物可能看到的世界。"
+    ],
+    [
+     "Bigger eyes go with wider-set eyes, even after allowing for body size, most strongly in day-flying species. Males' eyes generally face lower than females'.",
+     "眼睛越大，兩眼也分得越開，扣除體型影響後仍是如此，在白天飛行的物種最明顯。雄性的眼睛通常比雌性朝下。"
+    ],
+    [
+     "Museum specimens can tell us how an animal may have experienced its world. In my view, the geometry could also interest people who design small cameras or robots.",
+     "博物館標本能告訴我們，動物可能如何感受牠的世界。我認為這個幾何關係，設計小型相機或機器人的人也會感興趣。"
+    ]
+   ],
+   "dur": "5:40",
+   "yt": "",
+   "ytDate": "",
+   "local": "Geometry_of_Butterfly_Eyes_v4.mp4",
+   "film": "The Geometry of Butterfly Eyes",
+   "comic": "Clues in Butterfly and Moth Eyes",
+   "pic": {
+    "en": "Infographic: the geometry of butterfly and moth eyes, by day and by night.",
+    "zh": "資訊圖：蝶與蛾眼睛的幾何，白天與夜晚。"
+   },
+   "fig": [
+    "imgs/web/sensory_organ-1.jpg",
+    "The evolution of sensory organs in Lepidoptera",
+    "鱗翅目感覺器官（觸角與眼睛）的演化"
+   ],
+   "comicAlt": [
+    [
+     "A butterfly and a moth fly as day turns to night; in the dark only the moth can see.",
+     "白天轉為黑夜，蝴蝶和蛾在飛；黑暗中只有蛾看得見。"
+    ],
+    [
+     "The butterfly lands on a daisy; a diagram shows detecting light, resolving detail and judging depth.",
+     "蝴蝶停在雛菊上；圖解說明偵測光線、分辨細節和判斷深度。"
+    ],
+    [
+     "A scientist draws two eye layouts on a blackboard, one with a shared zone and a blind spot.",
+     "科學家在黑板上畫出兩種眼睛排列，其中一種標出共同視野和盲區。"
+    ],
+    [
+     "A museum worker holds a drawer beside a screen with a moth face and a butterfly face.",
+     "博物館人員拿著抽屜，旁邊螢幕上是蛾和蝴蝶的臉。"
+    ],
+    [
+     "Butterflies rise from a specimen box, a small robot has camera eyes, and a butterfly by day faces a moth by night.",
+     "蝴蝶從標本盒飛起，小機器人有相機眼睛，白天的蝴蝶面對夜裡的蛾。"
+    ]
+   ]
+  },
+  {
+   "slug": "paired-butterfly-wings",
+   "ref": 9,
+   "plate": "XII",
+   "icon": "wings",
+   "year": "2023",
+   "preprint": true,
+   "title": "Selection on size has generated distinctive paired wing flight systems for butterfly flight and migration",
+   "authors": "<b>WP Chan</b> et al.",
+   "journal": "Research Square",
+   "cite": "rs-2968821/v1",
+   "url": "https://www.researchsquare.com/article/rs-2968821/v1",
+   "hook": {
+    "en": "Why do butterflies have four wings, not two?",
+    "zh": "蝴蝶為什麼~有四片翅膀？"
+   },
+   "msg": {
+    "en": "A butterfly flies with two pairs of wings working together, and looking at how the front and back wings combine reveals flight styles that studying either one alone misses.",
+    "zh": "蝴蝶靠兩對翅膀一起飛。把前翅和後翅合起來看，才看得到只研究其中一片時會漏掉的飛行方式。"
+   },
+   "fields": {
+    "en": [
+     "Ecology",
+     "Flight biophysics",
+     "Fossils",
+     "Digitized specimens"
+    ],
+    "zh": [
+     "生態學",
+     "飛行生物物理",
+     "化石",
+     "數位化標本"
+    ]
+   },
+   "quiz": {
+    "q": {
+     "en": "Which wing feature changes more easily during evolution?",
+     "zh": "演化過程中，翅膀的哪個特徵比較容易改變？"
+    },
+    "o": [
+     {
+      "en": "Overall wing size",
+      "zh": "整體大小"
+     },
+     {
+      "en": "How much the wings overlap",
+      "zh": "前後翅重疊多少"
+     }
+    ],
+    "a": 1,
+    "r": {
+     "en": "The overlap. Size evolves slowly, while the front and back wings slide over each other more easily, like adjusting a fan.",
+     "zh": "重疊的程度。大小演化得慢，前後翅的重疊則比較容易調整，就像開合一把扇子。"
+    }
+   },
+   "facts": [
+    [
+     "190",
+     "species across the butterfly family tree",
+     "個物種，遍布蝴蝶的演化樹"
+    ],
+    [
+     "~12",
+     "individuals measured in each species",
+     "隻，每個物種測量的個體數"
+    ],
+    [
+     "3",
+     "flight systems: small, medium and large",
+     "套飛行系統：小、中、大"
+    ]
+   ],
+   "story": [
+    [
+     "Ecologists usually study the front and back wings separately, mostly the front ones. Flight engineers often merge them into one flat wing. Neither looks at how the two work together.",
+     "生態學者通常把前翅和後翅分開研究，而且多半看前翅。研究飛行的工程學者常把它們合成一片平板。兩邊都沒看前後翅怎麼合作。"
+    ],
+    [
+     "The team treated them as one system of two wings, and measured size difference and overlap on digitized museum specimens and fossils.",
+     "團隊把前後翅當成同一套系統，從數位化的博物館標本和化石，測量大小差異和重疊程度。"
+    ],
+    [
+     "Three systems appear: small wings good at beating, large wings good at gliding, and medium ones in between. Migratory species are more common in the medium and large systems than expected.",
+     "結果出現三套系統：小翅膀擅長拍翅，大翅膀擅長滑翔，中型介於兩者之間。會遷徙的物種在中、大型系統裡比預期更多。"
+    ],
+    [
+     "The shifts between systems line up with periods of upheaval in Earth's ancient climate. In my view, adjustable paired wings are also an idea worth exploring for small flying machines.",
+     "系統之間的轉換，和地球古代氣候劇變的時期相符。我認為可調整的成對翅膀，也值得小型飛行器參考。"
+    ]
+   ],
+   "dur": "3:55",
+   "yt": "",
+   "ytDate": "",
+   "local": "The_Twin-Wing_Mystery_v3.mp4",
+   "film": "The Twin-Wing Mystery",
+   "comic": "How Paired Wings Unlock Butterfly Flight",
+   "pic": {
+    "en": "Infographic: three butterfly wing systems, small, medium and large.",
+    "zh": "資訊圖：小、中、大三套蝴蝶翅膀系統。"
+   },
+   "fig": [
+    "imgs/web/1eLV7eXm16pfFf5mFgYQiPPl5IhnfHvf_.jpg",
+    "Paired wing flight systems for butterfly flight",
+    "對體型的天擇，造就蝴蝶獨特的前後翅配對飛行系統"
+   ],
+   "comicAlt": [
+    [
+     "An ecologist examines a wing, an engineer holds a flat model, and a live butterfly slides its wings like a fan.",
+     "生態學家看著一片翅膀，工程師拿著平板模型，一隻活蝴蝶像摺扇一樣滑動翅膀。"
+    ],
+    [
+     "They photograph museum specimens and fossils; a screen marks the wings' size difference and overlap.",
+     "他們拍攝博物館標本和化石，螢幕標出前後翅的大小差異與重疊。"
+    ],
+    [
+     "A cargo ship stands for overall wing size, a hand fan for wing overlap; they test a butterfly on a light table.",
+     "貨船代表翅膀整體大小，摺扇代表翅膀重疊；他們在光桌上檢查蝴蝶。"
+    ],
+    [
+     "Small, medium and large butterflies cross a meadow; migration routes on a world map; a timeline over warm and icy landscapes.",
+     "小、中、大型蝴蝶飛過草地；世界地圖上有遷徙路線；時間軸跨過溫暖與冰封的地景。"
+    ],
+    [
+     "The flat model goes in the bin; the engineer sketches paired wings, and a four-winged model rests on a notebook.",
+     "平板模型進了垃圾桶；工程師畫下成對的翅膀，四翅模型放在筆記本上。"
+    ]
+   ]
+  },
+  {
+   "slug": "rain-isotopes",
+   "ref": 10,
+   "plate": "XVIII",
+   "icon": "rain",
+   "year": "2012",
+   "title": "Regional scale high resolution δ18O prediction in precipitation using MODIS EVI",
+   "authors": "<b>WP Chan</b> et al.",
+   "journal": "PLoS ONE",
+   "cite": "7(9): e45496",
+   "url": "https://doi.org/10.1371/journal.pone.0045496",
+   "hook": {
+    "en": "Can a satellite read the fingerprint of rain?",
+    "zh": "衛星讀得出~雨的指紋嗎？"
+   },
+   "msg": {
+    "en": "Rain carries a natural fingerprint, and satellites watching how green the land is can help map it.",
+    "zh": "雨帶著天然的指紋，而觀察大地有多綠的衛星，能幫忙畫出它的地圖。"
+   },
+   "fields": {
+    "en": [
+     "Rain chemistry",
+     "Remote sensing",
+     "Mountain climate"
+    ],
+    "zh": [
+     "雨水化學",
+     "遙測",
+     "山區氣候"
+    ]
+   },
+   "quiz": {
+    "q": {
+     "en": "What does the satellite watch to help map the chemistry of rain?",
+     "zh": "衛星觀察什麼，來幫忙描繪雨水的化學？"
+    },
+    "o": [
+     {
+      "en": "Cloud colour",
+      "zh": "雲的顏色"
+     },
+     {
+      "en": "Ocean waves",
+      "zh": "海浪"
+     },
+     {
+      "en": "How green the land is",
+      "zh": "大地有多綠"
+     }
+    ],
+    "a": 2,
+    "r": {
+     "en": "How green the land is. Combined with other environmental data, greenness predicts the oxygen fingerprint of rain.",
+     "zh": "大地有多綠。再加上其他環境資料，綠的程度就能預測雨水的氧指紋。"
+    }
+   },
+   "facts": [
+    [
+     "13",
+     "rain sites in Taiwan",
+     "個臺灣雨水採樣點"
+    ],
+    [
+     "91 to 2,876 m",
+     "above sea level",
+     "採樣點的海拔範圍"
+    ],
+    [
+     "250 m",
+     "map detail, every 16 days",
+     "的地圖解析度，每 16 天一張"
+    ]
+   ],
+   "story": [
+    [
+     "Water contains a small share of heavier oxygen. The amount in rain changes with place, height and season, like a fingerprint that helps trace where water comes from.",
+     "水裡有一小部分比較重的氧。雨水中的含量會隨地點、高度和季節改變，像指紋一樣，能追蹤水從哪裡來。"
+    ],
+    [
+     "Collecting rain everywhere is impossible, especially in mountains. So the team joined rain chemistry with satellite greenness and mountain climate data.",
+     "不可能到處收集雨水，山區更難。團隊把雨水化學，和衛星看到的綠度、山區氣候資料結合起來。"
+    ],
+    [
+     "The result is fine maps of the rain fingerprint across Taiwan, in close agreement with measurements.",
+     "結果是一套精細的臺灣雨水指紋地圖，和實際測量相當吻合。"
+    ],
+    [
+     "It shows how far a few rain samples can go when chemistry, remote sensing and climate science share one map.",
+     "當化學、遙測和氣候科學共用一張地圖，少少的雨水樣本也能走得很遠。"
+    ]
+   ],
+   "pic": {
+    "en": "Infographic: reading rain fingerprints from space.",
+    "zh": "資訊圖：從太空讀雨的指紋。"
+   },
+   "fig": [
+    "imgs/web/1mKuLRJ_DYJEaNST_XaZeFuu55_2Ok6o4.jpg",
+    "Stable oxygen isotope prediction",
+    "以 MODIS EVI 進行區域尺度高解析度降水 δ18O 預測"
+   ]
+  }
+ ]
+}

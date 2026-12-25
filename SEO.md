@@ -89,6 +89,8 @@ image alt text), and the full text of every post in both languages. JavaScript o
 
 ## 6. Checklist after a change
 
+- Every VideoObject needs `name`, `thumbnailUrl`, `uploadDate` (YouTube publish date) and `description`; the build enforces `uploadDate` (Search Console flagged its absence on 2026-12-04).
+
 - Old URLs: `data/permanent-urls.txt` must still all resolve (the build checks it). Never change a blog slug; redirect instead of deleting.
 
 1. `python tools/build.py` → `OK, all checks passed.` (`--check` in CI-like use).

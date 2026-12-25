@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://wpchanwork.github.io/wei-ping_chan/index.html</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://wpchanwork.github.io/wei-ping_chan/index.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://wpchanwork.github.io/wei-ping_chan/zh/index.html"/>
@@ -10,7 +10,7 @@
   </url>
   <url>
     <loc>https://wpchanwork.github.io/wei-ping_chan/zh/index.html</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://wpchanwork.github.io/wei-ping_chan/index.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://wpchanwork.github.io/wei-ping_chan/zh/index.html"/>
@@ -34,7 +34,7 @@
   </url>
   <url>
     <loc>https://wpchanwork.github.io/wei-ping_chan/projects.html</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://wpchanwork.github.io/wei-ping_chan/projects.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://wpchanwork.github.io/wei-ping_chan/zh/projects.html"/>
@@ -42,7 +42,7 @@
   </url>
   <url>
     <loc>https://wpchanwork.github.io/wei-ping_chan/zh/projects.html</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://wpchanwork.github.io/wei-ping_chan/projects.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://wpchanwork.github.io/wei-ping_chan/zh/projects.html"/>
@@ -79,6 +79,166 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://wpchanwork.github.io/wei-ping_chan/blog.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://wpchanwork.github.io/wei-ping_chan/zh/blog.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://wpchanwork.github.io/wei-ping_chan/blog.html"/>
+  </url>
+  <url>
+    <loc>https://wpchanwork.github.io/wei-ping_chan/research/moths-and-light.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wpchanwork.github.io/wei-ping_chan/research/moths-and-light.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://wpchanwork.github.io/wei-ping_chan/zh/research/moths-and-light.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wpchanwork.github.io/wei-ping_chan/research/moths-and-light.html"/>
+  </url>
+  <url>
+    <loc>https://wpchanwork.github.io/wei-ping_chan/zh/research/moths-and-light.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wpchanwork.github.io/wei-ping_chan/research/moths-and-light.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://wpchanwork.github.io/wei-ping_chan/zh/research/moths-and-light.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wpchanwork.github.io/wei-ping_chan/research/moths-and-light.html"/>
+  </url>
+  <url>
+    <loc>https://wpchanwork.github.io/wei-ping_chan/research/salient-aroma.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wpchanwork.github.io/wei-ping_chan/research/salient-aroma.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://wpchanwork.github.io/wei-ping_chan/zh/research/salient-aroma.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wpchanwork.github.io/wei-ping_chan/research/salient-aroma.html"/>
+  </url>
+  <url>
+    <loc>https://wpchanwork.github.io/wei-ping_chan/zh/research/salient-aroma.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wpchanwork.github.io/wei-ping_chan/research/salient-aroma.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://wpchanwork.github.io/wei-ping_chan/zh/research/salient-aroma.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wpchanwork.github.io/wei-ping_chan/research/salient-aroma.html"/>
+  </url>
+  <url>
+    <loc>https://wpchanwork.github.io/wei-ping_chan/research/mountain-climate-velocity.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wpchanwork.github.io/wei-ping_chan/research/mountain-climate-velocity.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://wpchanwork.github.io/wei-ping_chan/zh/research/mountain-climate-velocity.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wpchanwork.github.io/wei-ping_chan/research/mountain-climate-velocity.html"/>
+  </url>
+  <url>
+    <loc>https://wpchanwork.github.io/wei-ping_chan/zh/research/mountain-climate-velocity.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wpchanwork.github.io/wei-ping_chan/research/mountain-climate-velocity.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://wpchanwork.github.io/wei-ping_chan/zh/research/mountain-climate-velocity.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wpchanwork.github.io/wei-ping_chan/research/mountain-climate-velocity.html"/>
+  </url>
+  <url>
+    <loc>https://wpchanwork.github.io/wei-ping_chan/research/online-butterfly-trade.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wpchanwork.github.io/wei-ping_chan/research/online-butterfly-trade.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://wpchanwork.github.io/wei-ping_chan/zh/research/online-butterfly-trade.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wpchanwork.github.io/wei-ping_chan/research/online-butterfly-trade.html"/>
+  </url>
+  <url>
+    <loc>https://wpchanwork.github.io/wei-ping_chan/zh/research/online-butterfly-trade.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wpchanwork.github.io/wei-ping_chan/research/online-butterfly-trade.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://wpchanwork.github.io/wei-ping_chan/zh/research/online-butterfly-trade.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wpchanwork.github.io/wei-ping_chan/research/online-butterfly-trade.html"/>
+  </url>
+  <url>
+    <loc>https://wpchanwork.github.io/wei-ping_chan/research/museum-multispectral-imaging.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wpchanwork.github.io/wei-ping_chan/research/museum-multispectral-imaging.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://wpchanwork.github.io/wei-ping_chan/zh/research/museum-multispectral-imaging.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wpchanwork.github.io/wei-ping_chan/research/museum-multispectral-imaging.html"/>
+  </url>
+  <url>
+    <loc>https://wpchanwork.github.io/wei-ping_chan/zh/research/museum-multispectral-imaging.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wpchanwork.github.io/wei-ping_chan/research/museum-multispectral-imaging.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://wpchanwork.github.io/wei-ping_chan/zh/research/museum-multispectral-imaging.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wpchanwork.github.io/wei-ping_chan/research/museum-multispectral-imaging.html"/>
+  </url>
+  <url>
+    <loc>https://wpchanwork.github.io/wei-ping_chan/research/seasonal-daily-temperature.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wpchanwork.github.io/wei-ping_chan/research/seasonal-daily-temperature.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://wpchanwork.github.io/wei-ping_chan/zh/research/seasonal-daily-temperature.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wpchanwork.github.io/wei-ping_chan/research/seasonal-daily-temperature.html"/>
+  </url>
+  <url>
+    <loc>https://wpchanwork.github.io/wei-ping_chan/zh/research/seasonal-daily-temperature.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wpchanwork.github.io/wei-ping_chan/research/seasonal-daily-temperature.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://wpchanwork.github.io/wei-ping_chan/zh/research/seasonal-daily-temperature.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wpchanwork.github.io/wei-ping_chan/research/seasonal-daily-temperature.html"/>
+  </url>
+  <url>
+    <loc>https://wpchanwork.github.io/wei-ping_chan/research/day-night-wing-colors.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wpchanwork.github.io/wei-ping_chan/research/day-night-wing-colors.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://wpchanwork.github.io/wei-ping_chan/zh/research/day-night-wing-colors.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wpchanwork.github.io/wei-ping_chan/research/day-night-wing-colors.html"/>
+  </url>
+  <url>
+    <loc>https://wpchanwork.github.io/wei-ping_chan/zh/research/day-night-wing-colors.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wpchanwork.github.io/wei-ping_chan/research/day-night-wing-colors.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://wpchanwork.github.io/wei-ping_chan/zh/research/day-night-wing-colors.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wpchanwork.github.io/wei-ping_chan/research/day-night-wing-colors.html"/>
+  </url>
+  <url>
+    <loc>https://wpchanwork.github.io/wei-ping_chan/research/butterfly-moth-eyes.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wpchanwork.github.io/wei-ping_chan/research/butterfly-moth-eyes.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://wpchanwork.github.io/wei-ping_chan/zh/research/butterfly-moth-eyes.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wpchanwork.github.io/wei-ping_chan/research/butterfly-moth-eyes.html"/>
+  </url>
+  <url>
+    <loc>https://wpchanwork.github.io/wei-ping_chan/zh/research/butterfly-moth-eyes.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wpchanwork.github.io/wei-ping_chan/research/butterfly-moth-eyes.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://wpchanwork.github.io/wei-ping_chan/zh/research/butterfly-moth-eyes.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wpchanwork.github.io/wei-ping_chan/research/butterfly-moth-eyes.html"/>
+  </url>
+  <url>
+    <loc>https://wpchanwork.github.io/wei-ping_chan/research/paired-butterfly-wings.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wpchanwork.github.io/wei-ping_chan/research/paired-butterfly-wings.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://wpchanwork.github.io/wei-ping_chan/zh/research/paired-butterfly-wings.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wpchanwork.github.io/wei-ping_chan/research/paired-butterfly-wings.html"/>
+  </url>
+  <url>
+    <loc>https://wpchanwork.github.io/wei-ping_chan/zh/research/paired-butterfly-wings.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wpchanwork.github.io/wei-ping_chan/research/paired-butterfly-wings.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://wpchanwork.github.io/wei-ping_chan/zh/research/paired-butterfly-wings.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wpchanwork.github.io/wei-ping_chan/research/paired-butterfly-wings.html"/>
+  </url>
+  <url>
+    <loc>https://wpchanwork.github.io/wei-ping_chan/research/rain-isotopes.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wpchanwork.github.io/wei-ping_chan/research/rain-isotopes.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://wpchanwork.github.io/wei-ping_chan/zh/research/rain-isotopes.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wpchanwork.github.io/wei-ping_chan/research/rain-isotopes.html"/>
+  </url>
+  <url>
+    <loc>https://wpchanwork.github.io/wei-ping_chan/zh/research/rain-isotopes.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wpchanwork.github.io/wei-ping_chan/research/rain-isotopes.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://wpchanwork.github.io/wei-ping_chan/zh/research/rain-isotopes.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wpchanwork.github.io/wei-ping_chan/research/rain-isotopes.html"/>
   </url>
   <url>
     <loc>https://wpchanwork.github.io/wei-ping_chan/blog/when-success-becomes-a-constraint.html</loc>

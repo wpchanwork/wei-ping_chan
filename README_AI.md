@@ -54,8 +54,8 @@ file anyway.
 | `lang` | yes | Spoken language: `"en"` (English), `"zh"` (Mandarin), `"mix"` (Mandarin and English, mixed), or an array such as `["zh","en"]`. |
 | `speakers` | no | `["Name", "Wei-Ping Chan"]` for shared talks; "Wei-Ping Chan" is bolded and shown as 詹偉平 in 中文. `speakersAffil`: `{"en","zh"}`. |
 | `video` | no | YouTube URL (`https://youtu.be/<11-char id>`). Gives the mini video tile (silent preview, "Play" with sound, "Watch on YouTube ↗") and the "Recording" chip. Without it the card says "No recording". |
+| `videoUploadDate` | yes if `video` | `YYYY-MM-DD`, the date the video was **published on YouTube** (not the talk date). Google Search requires `uploadDate` for VideoObject; the build fails without it. |
 | `videoTitle` | no | The exact YouTube title when the recording is more than this talk (for example a whole event). Used in JSON-LD only. |
-| `videoUploadDate` | no | `YYYY-MM-DD` from YouTube, only if known. Added to the VideoObject JSON-LD. |
 | `clips` | no | `[{"id": "<URL>", "label": {"en","zh"}}]`, extra plain text links. |
 | `poster` | no | `imgs/web/talk-<name>-<year>-poster.jpg`. Lead image of the card. With `posterWh: [w, h]` (pixels), `posterAlt: {"en","zh"}`, optional `posterRatio: "16 / 9"`. Adds the "Poster" chip. |
 | `slide` | no | Used as the lead image when there is no poster: `{"src", "wh": [w,h], "alt": {"en","zh"}}` (photo of the title slide). |
@@ -77,6 +77,7 @@ Example (Ecotone Vol. 01, whole-event recording; Ping's talk is Talk 2 in it):
  "sessions": [{"date": "2026-11-16", "time": "18:30–21:00", "place": {"en": "NTU Gongguan campus", "zh": "臺大公館校區"}}],
  "lang": "mix",
  "video": "https://youtu.be/Efm3Bb0Nysc",
+ "videoUploadDate": "2026-12-02",
  "eventShot": {"src": "imgs/web/ecotone-vol01-en.jpg", "wh": [1440, 900], "alt": {"en": "...", "zh": "..."}},
  "photos": [{"src": "imgs/web/talk-ecotone-2026-1.jpg", "wh": [1600, 1066], "cap": {"en": "...", "zh": "..."}, "alt": {"en": "...", "zh": "..."}}]
 }
@@ -235,8 +236,19 @@ Field photos for the marquee: add `{caption: {en, zh}, photoId: "<file name with
   H.264, no audio, ≤ 2 MB) and poster (`assets/video/<name>-poster.jpg`, 1280×720 to 1600×900,
   ≤ 250 KB). Self-hosted full films: 720p H.264 + AAC, `+faststart`, ≤ 10 MB, captions as WebVTT
   (`<name>.en.vtt`, `<name>.zh-Hant.vtt`); HD stays on YouTube.
-- Add the video to `data/site.json` → `videos` (VideoObject JSON-LD) and, if it matters for AI
+- Add the video to `data/site.json` → `videos` (VideoObject JSON-LD; `uploadDate` = the YouTube publish date `YYYY-MM-DD` is required, the build fails without it) and, if it matters for AI
   assistants, to `tools/llms-template.md`. Build.
+
+### 3.x Paper pages (`research/<slug>.html`), publication list and project film cards
+
+- All text is in `data/papers.json` (one entry per paper, EN and 中文; `~` in 中文 = line-break mark). `tools/render_papers.py` renders the
+  paper pages, the publication list on the home page and the film cards on `projects.html`. Never edit the output.
+- Media: `assets/research/<slug>/` with `poster.jpg` (1280×720), `teaser.mp4` (8 s, silent), `audio.mp3`, `comic-1.jpg` ...,
+  `infographic.jpg`, `infographic-sm.jpg`. The full film stays on YouTube: put its id in `yt` and the publish date in `ytDate`, then build.
+  Until then the page says the film is coming; on localhost it plays from `_archive/`.
+- Preprints carry `"preprint": true`. Slugs never change.
+- The publication leads: the main heading of a paper page, list entry or link is always the published title, with journal, year and
+  peer-review status. Film, comic, infographic, audio and quiz are supporting material; film names are never headings.
 
 ## 4. Writing rules (any text you write: copy, captions, alt, meta, data)
 

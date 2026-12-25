@@ -41,6 +41,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import render_talks  # noqa: E402
+import render_papers  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 CHECK_ONLY = '--check' in sys.argv
@@ -52,7 +53,7 @@ MON = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'No
 HTML_LANG = {'en': 'en', 'zh': 'zh-Hant'}
 OG_LOCALE = {'en': 'en_US', 'zh': 'zh_TW'}
 PERSON_ID = SITE + '#person'
-written, problems, warnings = [], [], []
+written, problems, warnings, no_film = [], [], [], []
 
 
 # ------------------------------------------------------------------ helpers
@@ -269,7 +270,14 @@ def load_posts():
 
 POSTS, TAG_ZH = load_posts()
 TALKS = json.loads(read('data/talks.json'))
-ZH_PATHS = set(PAGES) | {p['url'] for p in POSTS}
+PAPERS = render_papers.load(ROOT)
+PAPER_PAGES = [p['page'] for p in PAPERS]
+ZH_PATHS = set(PAGES) | {p['url'] for p in POSTS} | set(PAPER_PAGES)
+for _p in PAPERS:   # title, description and share image of the paper pages (used by page_head)
+    SITE_DATA['pages'][_p['page']] = {
+        'type': 'WebPage', 'priority': '0.8', 'image': _p['dir'] + ('poster.jpg' if _p.get('film') else 'infographic-sm.jpg'),
+        'title': {'en': _p['title'] + ' | Wei-Ping Chan', 'zh': _p['title'] + '｜詹偉平 Wei-Ping Chan'},
+        'description': {'en': _p['msg']['en'], 'zh': _p['msg']['zh'].replace('~', '')}}
 
 
 # ------------------------------------------------------------------ shared head parts
@@ -302,6 +310,7 @@ def alternates(path):
 
 
 def page_head(page, lang):
+    up = '../' * page.count('/')
     meta = SITE_DATA['pages'][page]
     title, desc = meta['title'][lang], meta['description'][lang]
     img = meta.get('image') or (POSTS[0]['cover'] if page == 'blog.html' else SITE_DATA['image'])
@@ -310,8 +319,8 @@ def page_head(page, lang):
     return (f'\n  <title>{esc(title)}</title>'
             f'\n  <meta name="description" content="{esc(desc)}">'
             f'\n  <link rel="canonical" href="{url(lang, page)}">' + alternates(page) +
-            '\n  <link rel="icon" href="favicon.ico" sizes="any">'
-            '\n  <link rel="apple-touch-icon" href="apple-touch-icon.png">'
+            f'\n  <link rel="icon" href="{up}favicon.ico" sizes="any">'
+            f'\n  <link rel="apple-touch-icon" href="{up}apple-touch-icon.png">'
             '\n  <meta name="author" content="Wei-Ping Chan">'
             f'\n  <meta property="og:type" content="{og_type}">'
             '\n  <meta property="og:site_name" content="Wei-Ping Chan 詹偉平">'
@@ -408,6 +417,8 @@ def video_node(v, lang):
         n['duration'] = v['duration']
     if v.get('uploadDate'):
         n['uploadDate'] = v['uploadDate']
+    else:
+        problems.append(f"data/site.json: video {v['id']} has no uploadDate (YYYY-MM-DD, the YouTube publish date; Google requires uploadDate)")
     return n
 
 
@@ -442,6 +453,9 @@ def talk_events(lang):
                  'embedUrl': 'https://www.youtube-nocookie.com/embed/' + vid, 'thumbnailUrl': f'https://i.ytimg.com/vi/{vid}/hqdefault.jpg'}
             if t.get('videoUploadDate'):
                 v['uploadDate'] = t['videoUploadDate']
+            else:
+                problems.append(f"data/talks.json: talk {t.get('id') or title!r} has a video but no videoUploadDate (YYYY-MM-DD, the YouTube publish date; Google requires uploadDate)")
+            v['description'] = (title + (' · ' + evtxt if evtxt else ''))[:300]
             n['recordedIn'] = v
         out.append(n)
     return out
@@ -480,6 +494,23 @@ def page_jsonld(page, lang):
         graph += [webpage, person_full() if page == 'about.html' else person_brief(), breadcrumb(page, lang, names[0 if lang == 'en' else 1])]
         if page == 'about.html':
             graph += organizations()
+    return jsonld_script({'@context': 'https://schema.org', '@graph': graph})
+
+
+def paper_jsonld(p, lang):
+    u, il = url(lang, p['page']), HTML_LANG[lang]
+    meta = SITE_DATA['pages'][p['page']]
+    art = {'@type': 'ScholarlyArticle', '@id': p['url'], 'headline': p['title'], 'datePublished': p['year'], 'url': p['url'], 'author': person_ref(),
+           'isPartOf': {'@type': 'Periodical', 'name': p['journal']}}
+    graph = [{'@type': 'WebPage', '@id': u + '#webpage', 'url': u, 'name': meta['title'][lang], 'description': meta['description'][lang], 'inLanguage': il,
+              'isPartOf': {'@id': SITE + '#website'}, 'primaryImageOfPage': SITE + meta['image'], 'about': {'@id': p['url']}, 'author': person_ref()},
+             art, person_brief(), breadcrumb(p['page'], lang, p['title'])]
+    if p.get('yt'):
+        m, sec = p['dur'].split(':')
+        graph.append(video_node({'id': p['yt'], 'name': 'Explainer film: ' + p['title'], 'description': p['msg']['en'], 'thumbnail': p['dir'] + 'poster.jpg',
+                                 'duration': f'PT{m}M{sec}S', 'uploadDate': p.get('ytDate')}, lang))
+    elif p.get('film'):
+        no_film.append(p['slug'])
     return jsonld_script({'@context': 'https://schema.org', '@graph': graph})
 
 
@@ -578,6 +609,7 @@ def build_index(s):
         return s[:m.start()] + '        ' + block + '\n' + s[m.end():]
     s = fill(s, 'talks', talks, wrap_talks)
     s = fill(s, 'latest-posts', latest_posts_html(), wrap_posts)
+    s = fill(s, 'pubs', render_papers.pubs_html(PAPERS))
     return s
 
 
@@ -594,9 +626,26 @@ def build_page(page):
         s = build_index(s)
     elif page == 'blog.html':
         s = build_blog(s)
+    elif page == 'projects.html':
+        for p in PAPERS:
+            if p.get('plate'):
+                s = fill(s, 'film-' + p['plate'], render_papers.card_media(p))
+                s = fill(s, 'more-' + p['plate'], render_papers.card_more(p))
     s = set_page_head(s, page, 'en')
     s = fill(s, 'jsonld', page_jsonld(page, 'en'), insert_before_head_end)
     return s
+
+
+def build_paper(p):
+    s = render_papers.page(p, PAPERS, read('projects.html'), image_size)
+    s = set_page_head(s, p['page'], 'en')
+    return fill(s, 'jsonld', paper_jsonld(p, 'en'))
+
+
+def zh_paper(en_src, p):
+    s = set_page_head(en_src, p['page'], 'zh')
+    s = fill(s, 'jsonld', paper_jsonld(p, 'zh'))
+    return zh_html_tag(zh_paths(s, p['page']), '../../')
 
 
 def build_post(p):
@@ -709,7 +758,7 @@ def sitemap(changed):
     if (ROOT / 'sitemap.xml').exists():
         for m in re.finditer(r'<loc>([^<]+)</loc>\s*<lastmod>([^<]+)</lastmod>', read('sitemap.xml')):
             old[m.group(1)] = m.group(2)
-    entries = [(pg, SITE_DATA['pages'][pg]['priority']) for pg in PAGES] + [(p['url'], '0.7') for p in POSTS]
+    entries = [(pg, SITE_DATA['pages'][pg]['priority']) for pg in PAGES + PAPER_PAGES] + [(p['url'], '0.7') for p in POSTS]
     out = ['<?xml version="1.0" encoding="UTF-8"?>',
            '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">']
     for path, prio in entries:
@@ -749,6 +798,7 @@ def llms():
     tpl = re.sub(r'<!--.*?-->\n?', '', tpl, flags=re.S)
     posts = '\n'.join(f"- [{plain(p['title']['en'])}]({SITE + p['url']}) ({p['date']}; 中文: {plain(p['title']['zh'])}, {url('zh', p['url'])}): {plain(p['excerpt']['en'])}" for p in POSTS)
     pubs = '\n'.join(f"- {p['authors']} ({p['year']}). {p['title']}. {p['citation']}. {p['url']}" for p in SITE_DATA['publications'])
+    pubs += '\n\nOne page per publication, with supporting material (film, comic, infographic, audio):\n\n' + '\n'.join(f"- [{p['title']}]({SITE + p['page']}): {p['msg']['en']}" + (' (preprint, not yet peer reviewed)' if p.get('preprint') else '') for p in PAPERS)
     talks = []
     for t in render_talks.sort_talks(TALKS):
         ev = t.get('event')
@@ -882,6 +932,14 @@ def main():
             changed.add(page)
         if write('zh/' + page, zh_page(s, page)):
             changed.add('zh/' + page)
+    for p in PAPERS:
+        s = build_paper(p)
+        if write(p['page'], s):
+            changed.add(p['page'])
+        if write('zh/' + p['page'], zh_paper(s, p)):
+            changed.add('zh/' + p['page'])
+    if no_film:
+        warnings.append('data/papers.json: no YouTube id yet (the page says the film is coming): ' + ', '.join(dict.fromkeys(no_film)))
     for p in POSTS:
         s = build_post(p)
         if write(p['url'], s):
@@ -896,7 +954,7 @@ def main():
     write('llms-full.txt', full)
 
     # checks
-    for page in PAGES + ['zh/' + p for p in PAGES] + [p['url'] for p in POSTS] + ['zh/' + p['url'] for p in POSTS]:
+    for page in PAGES + PAPER_PAGES + ['zh/' + p for p in PAGES + PAPER_PAGES] + [p['url'] for p in POSTS] + ['zh/' + p['url'] for p in POSTS]:
         check_file(page)
     for src in SITE_DATA['redirects']:
         check_file(src, public=False)
@@ -909,7 +967,7 @@ def main():
     # permanent URLs: every address ever published must keep working (page or redirect stub)
     perm_path = ROOT / 'data' / 'permanent-urls.txt'
     perm = [l.strip() for l in perm_path.read_text(encoding='utf-8').splitlines() if l.strip() and not l.startswith('#')]
-    current = PAGES + ['zh/' + p for p in PAGES] + [p['url'] for p in POSTS] + ['zh/' + p['url'] for p in POSTS]
+    current = PAGES + PAPER_PAGES + ['zh/' + p for p in PAGES + PAPER_PAGES] + [p['url'] for p in POSTS] + ['zh/' + p['url'] for p in POSTS]
     new_urls = [u for u in current if u not in perm]
     if new_urls and not CHECK_ONLY:
         with perm_path.open('a', encoding='utf-8') as f:

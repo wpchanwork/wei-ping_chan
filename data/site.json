@@ -232,7 +232,8 @@
       "thumbnail": "assets/video/intro-poster.jpg",
       "duration": "PT60S",
       "inLanguage": "en",
-      "page": "index.html"
+      "page": "index.html",
+      "uploadDate": "2026-07-25"
     },
     {
       "id": "KIPXeXCH_yo",
@@ -241,14 +242,16 @@
       "description": "Film, new project. English.",
       "thumbnail": "assets/video/green-blue-poster.jpg",
       "inLanguage": "en",
-      "page": "index.html"
+      "page": "index.html",
+      "uploadDate": "2026-11-29"
     },
     {
       "id": "kWCWdwaD0Ts",
       "name": "What Sustainability Means to Different People | SOS Nature Salon Boston Interviews",
       "description": "Completed interview series. English.",
       "inLanguage": "en",
-      "page": "index.html"
+      "page": "index.html",
+      "uploadDate": "2026-07-25"
     }
   ],
   "redirects": {
